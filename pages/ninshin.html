@@ -409,7 +409,7 @@ paint();
 document.addEventListener("click",e=>{const c=e.target.closest(".cl");if(c){const d=c.closest("details");d.open=false;d.scrollIntoView({block:"nearest",behavior:"smooth"});return}
   const g=e.target.closest("[data-go]");if(!g)return;e.preventDefault();const v=g.dataset.go,inW=window.parent!==window;
   if(v.startsWith("view:")){if(inW)parent.postMessage({type:"wolly-view",view:v.slice(5),vt:g.textContent.replace(/\u200b/g,"").replace(" ›","")},"*");else location.href="https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/"+v.slice(5).replace(/^([^?]+)/,"$1.html")}
-  else{if(inW)parent.postMessage({type:"wolly-go",hash:v},"*");else location.href="https://liff.line.me/2007823365-Ckc0dnQW"+v}});
+  else{if(inW)parent.postMessage({type:"wolly-go",hash:v},"*");else location.href="https://liff.line.me/2007823365-uKMWUp75"+v}});
 /* くわしいページ（同じページの中で、右からふわっと） */
 function whenText(w){const due=parse(inp.value);if(!due||!w)return null;const start=new Date(due-280*DAY),[kind,r]=w.split(":"),[a,b]=r.split("-");let s,en;
   if(kind==="w"){s=new Date(+start+(+a)*7*DAY);en=b?new Date(+start+(+b)*7*DAY):null}else{s=new Date(+due+(+a)*DAY);en=b?new Date(+due+(+b)*DAY):null}
@@ -424,7 +424,7 @@ document.addEventListener("click",e=>{const m=e.target.closest("[data-dp]");if(m
 addEventListener("popstate",()=>closeDp(true));
 /* 街ナビの中なら、健診・病院へ */
 document.addEventListener("click",e=>{const g=e.target.closest("[data-wgo]");if(!g)return;e.preventDefault();
-  if(window.parent!==window)parent.postMessage({type:"wolly-go",hash:g.dataset.wgo},"*");else location.href="https://liff.line.me/2007823365-Ckc0dnQW"+g.dataset.wgo});
+  if(window.parent!==window)parent.postMessage({type:"wolly-go",hash:g.dataset.wgo},"*");else location.href="https://liff.line.me/2007823365-uKMWUp75"+g.dataset.wgo});
 
 document.addEventListener("click",e=>{const g=e.target.closest(".gl");const old=document.querySelector(".glpop");if(old)old.remove();if(!g)return;e.preventDefault();
   const p=document.createElement("div");p.className="glpop";p.innerHTML="<b>"+g.firstChild.textContent+"</b>"+g.dataset.m;document.body.appendChild(p);setTimeout(()=>p.remove(),6000)});

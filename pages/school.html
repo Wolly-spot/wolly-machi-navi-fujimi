@@ -1022,7 +1022,7 @@ document.addEventListener("click",e=>{
   const fv=e.target.closest("[data-fav]");if(fv){const on=toggleFav(fv.dataset.fav);fv.setAttribute("aria-pressed",on);fv.textContent=on?"★ 保存しました":"☆ "+(fv.dataset.fav.startsWith("school:")?"この学校を保存":"このページを保存");toast(on?"保存しました（ジャンルの下に出ます）":"保存をやめました");return}
   if(e.target.closest("[data-chat]")){toast("Wollyチャットは準備中だよ。できたらここから地域の人に聞けるようになるんだ");return}
   const wv=e.target.closest("[data-wview]");if(wv){if(!wollyGo({type:"wolly-view",view:wv.dataset.wview,vt:wv.dataset.vt}))location.href=wv.dataset.wview.replace(/^([^?]+)/,"$1.html");return}
-  const wg=e.target.closest("[data-wgo]");if(wg){if(!wollyGo({type:"wolly-go",hash:wg.dataset.wgo}))location.href="https://liff.line.me/2007823365-Ckc0dnQW"+wg.dataset.wgo;return}
+  const wg=e.target.closest("[data-wgo]");if(wg){if(!wollyGo({type:"wolly-go",hash:wg.dataset.wgo}))location.href="https://liff.line.me/2007823365-uKMWUp75"+wg.dataset.wgo;return}
   const wl=e.target.closest("[data-wlesson]");if(wl){if(!wollyGo({type:"wolly-go",lesson:wl.dataset.wlesson}))toast("街ナビの習い事で見られます");return}
 });
 document.addEventListener("change",e=>{const c=e.target.closest("[data-ck]");if(!c)return;const st=LS("wolly.prepcheck")||{};st[c.dataset.ck]=c.checked;LS("wolly.prepcheck",st);const p=gstack[gstack.length-1];if(p&&p[0]==="i"){const sc=$("#gdB").scrollTop;showItem(p[1],false);$("#gdB").scrollTop=sc}});
