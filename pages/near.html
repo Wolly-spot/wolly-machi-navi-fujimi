@@ -144,7 +144,7 @@ h1{margin:4px 0 2px;font:400 clamp(22px,6.4vw,30px)/1.25 var(--font-display);col
 #wmap{display:block;width:100%;max-width:520px;margin:0 auto;height:auto}
 .ward{cursor:pointer;transform-box:fill-box;transform-origin:center;animation:wpop .7s cubic-bezier(.3,1.6,.5,1) both;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .ward path{stroke:#fff;stroke-width:5;stroke-linejoin:round;transition:opacity .2s}
-@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){.ward:hover{transform:translateY(-5px)}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}
+@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){@media (hover:hover){.ward:hover{transform:translateY(-5px)}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}}.ward:focus{outline:none}.ward:focus-visible path{stroke:#E59700}
 .ward.on{transform:translateY(-8px) scale(1.04)}
 .ward.on path{stroke:#2E2B4F;stroke-width:4}
 .ward.dim path{opacity:.35}
@@ -497,7 +497,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
 @media (prefers-reduced-motion:reduce){.hl-beam,.hl-ring,.hl-num,.hl-open,.hl-sweep,.maplibregl-popup .maplibregl-popup-content,.maplibregl-popup .maplibregl-popup-content::before{animation:none!important}.hl-sweep{display:none}}
 
 /* ==== /holo-map ==== */
-</style><style id="wolly-btnu">
+</style><style>/*fujimi-audit-css*/body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}</style><style id="wolly-btnu">
 /* 11/26 とじる（×）は 32px の小さい丸にそろえる（写真や色の上でも見えるように白い丸） */
 .x,.hx,.px,.wpk-x,.vx,.fs-x,.sx{width:32px!important;height:32px!important;min-width:32px!important;padding:0!important;border:0!important;border-radius:50%!important;
   background:rgba(255,255,255,.92)!important;box-shadow:0 1px 5px rgba(0,0,0,.18)!important;color:#55597A!important;font-size:18px!important;font-weight:500!important;line-height:32px!important;
@@ -799,7 +799,7 @@ function hero(){
   if(HBG[g]){const h=$("#hero");h.classList.add("ph","ph-"+HBG[g][0]);h.style.setProperty("--phimg",`url("near-img/${g}.jpg")`);h.style.setProperty("--phc",HBG[g][1])}
   $("#hero").innerHTML=(th?th+(g==="odekake"?`<svg class="wave" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22q25-14 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0V40H0z" fill="#BFE6FF" opacity=".75"/><path d="M0 30q25-10 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0V40H0z" fill="#8FD0F5" opacity=".6"/></svg>`:""):`<div class="deco" aria-hidden="true">${deco}</div>`)+`
     <div class="hrow"><div class="hic">${svg(NIC[G.ic],40)}</div><div><div class="eyebrow">NEAR HOME MAP</div><h1><span class="mk">${esc(G.t).replace(/（/g,"<wbr>（").replace(/・/g,"・<wbr>")}</span><small class="h1m">マップ</small></h1><p class="hsub">${esc(G.sub)}</p></div></div>
-    <div class="hstat"><span>3市町に <b id="hn">…</b> か所</span><span>近い順に <b>20</b> か所をピンで</span></div>`;
+    <div class="hstat"><span>3市町に <b id="hn">…</b> か所</span><span>近い順に <b id="hp">…</b> か所をピンで</span></div>`;
 }
 /* ---------- 中心 ---------- */
 const town=()=>String(prof&&prof.town||"").replace(/[0-9０-９].*$/,"");
@@ -1351,7 +1351,7 @@ function renderRegions(){
   }
   el.innerHTML=`<div class="rb">${btns}</div>${sub}<small>${S.region.startsWith("far")?"里帰りの先の都道府県をえらぶと、その県の"+G.word+"が出るよ（全国 "+((PIDX||[]).reduce((a,x)=>a+x[2],0))+" か所）。":S.region==="city"?"ふだんは富士見・ふじみ野・三芳の地図だよ。":"いまいる場所からも近い順にできるよ。"}</small>`;
 }
-function setData(rows){DATA=rows;$("#hn").textContent=rows.length;const hs=$(".hstat span");if(hs)hs.firstChild.textContent=REGN()+" ";S.shown=N;renderRegions();renderAreas();refresh(true)}
+function setData(rows){DATA=rows;$("#hn").textContent=rows.length;$("#hp").textContent=Math.min(30,rows.length);const hs=$(".hstat span");if(hs)hs.firstChild.textContent=REGN()+" ";S.shown=N;renderRegions();renderAreas();refresh(true)}
 function applyRegion(){
   if(G.regions){const k=S.region;setData(ALL.filter(r=>k==="city"?r.pr==="city":k==="pref"?(r.pr==="city"||r.pr==="pref"):r.pr==="tokyo"));return}
   if(S.region==="city"){setData(ALL);return}
@@ -1364,7 +1364,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-rg]");if(!
   applyRegion()});
 document.addEventListener("change",e=>{if(e.target.id==="rgPref"){S.prefCode=e.target.value;S.prefName=(PIDX.find(x=>x[0]===S.prefCode)||[])[1]||"";S.muni="";applyRegion()}
   if(e.target.id==="rgMuni"){S.muni=e.target.value;S.shown=N;renderRegions();refresh(true)}});
-fetch("near-data/"+g+".json").then(r=>r.json()).then(d=>{ALL=d;if(G.regions||G.far){applyRegion();loadStamps();return}DATA=d;$("#hn").textContent=d.length;refresh(true);loadStamps()}).catch(()=>{$("#list").innerHTML='<li class="empty">データを読みこめなかったよ。</li>'});
+fetch("near-data/"+g+".json").then(r=>r.json()).then(d=>{ALL=d;if(G.regions||G.far){applyRegion();loadStamps();return}DATA=d;$("#hn").textContent=d.length;$("#hp").textContent=Math.min(30,d.length);refresh(true);loadStamps()}).catch(()=>{$("#list").innerHTML='<li class="empty">データを読みこめなかったよ。</li>'});
 </script>
 <script>/* 外へのリンクは新しい画面で開く（街ナビの中で開いたとき） */document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";if(h.charAt(0)==="#"||/^(javascript|tel|mailto):/i.test(h))return;a.target="_blank";a.rel="noopener"},true);</script>
 <style>
