@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ja"><head><!--wollyF-storage--><script>(function(){try{var P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;
+function m(x){return typeof x==="string"&&x.indexOf("wolly.")===0?"wollyF."+x.slice(6):x}
+var L=window.localStorage;if(L&&!g.call(L,"wollyF._init")){try{var p=JSON.parse(g.call(L,"wolly.profile")||"null");
+if(p&&/^(富士見市|ふじみ野市|三芳町)$/.test(p.ward||"")){for(var i=0;i<L.length;i++){var k=L.key(i);if(k&&k.indexOf("wolly.")===0&&g.call(L,"wollyF."+k.slice(6))===null)s.call(L,"wollyF."+k.slice(6),g.call(L,k))}}}catch(e){}s.call(L,"wollyF._init","1")}
+P.getItem=function(x){return g.call(this,m(x))};P.setItem=function(x,v){return s.call(this,m(x),v)};P.removeItem=function(x){return r.call(this,m(x))}}catch(e){}})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>こども医療費｜Wolly街ナビ 富士見・ふじみ野・三芳</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap">
 <style>
