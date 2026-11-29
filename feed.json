@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T19:20:00+09:00",
+ "updatedAt": "2026-11-30T09:00:00+09:00",
  "events": [
   {
    "id": "e-fujimino-nyugaku-r9",
@@ -140,7 +140,7 @@
    "area": "富士見市",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/soudanin24boshuu.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -290,7 +290,7 @@
    "date": "2026-12-08",
    "src": "ららぽーと富士見",
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3686237.html",
-   "img": "",
+   "img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -302,8 +302,8 @@
    "date": "2026-11",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/work/news/miyoshiyasaiichi.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-miyoshi-yasaiichi.jpg",
+   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -314,7 +314,7 @@
    "date": "2026-12-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/03bussan/2013-1210-1234-127.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -341,6 +341,42 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/24970066_m.jpg",
    "ai": false,
    "added": "2026-11-29T19:20:00+09:00"
+  },
+  {
+   "id": "s-yoshihei-fujimino",
+   "kind": "open",
+   "title": "新駒林に「とんかつ よし平」オープン",
+   "desc": "厚切りとんかつのお店だよ。ごはんは食べ放題、家族で行ってみてね。",
+   "date": "2026-11-04",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/04/yoshihei-2/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/sub7.jpg",
+   "ai": false,
+   "added": "2026-11-30T09:00:00+09:00"
+  },
+  {
+   "id": "s-saikazen-aeon",
+   "kind": "open",
+   "title": "イオンタウンふじみ野に「菜果善」",
+   "desc": "11/11にオープンしたよ。お買い物のついでにのぞいてみてね。",
+   "date": "2026-11-11",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/12/saikazen/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3327-e1794464680976.jpeg",
+   "ai": false,
+   "added": "2026-11-30T09:00:00+09:00"
+  },
+  {
+   "id": "s-lalaport-yamamochi",
+   "kind": "event",
+   "title": "和菓子「やま餅」が期間限定出店（〜12/6）",
+   "desc": "ららぽーと富士見に和菓子のお店が来てるよ。おやつにどうぞ。",
+   "date": "2026-12-06",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696348.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696348/image1.jpg",
+   "ai": false,
+   "added": "2026-11-30T09:00:00+09:00"
   }
  ],
  "news": [
@@ -378,7 +414,7 @@
    "date": "2026-12-02",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/nanbatajo_shobo.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -391,7 +427,7 @@
    "date": "2026-11-27",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -404,7 +440,7 @@
    "date": "2026-11-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/07zeikin/kakushu_shomei/kazei_konbini.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -417,7 +453,7 @@
    "date": "2026-12-23",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/syougatu.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -430,7 +466,7 @@
    "date": "2026-11-25",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/gakushu0120221019.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -457,7 +493,7 @@
    "date": "2026-12-13",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/toshikeikakuka/kotsuseisakukakari/basu/11417.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
@@ -470,7 +506,7 @@
    "date": "2026-12-30",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/bunnbetuapuri/16091.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
