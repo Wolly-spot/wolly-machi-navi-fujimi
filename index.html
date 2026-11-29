@@ -3040,7 +3040,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11292032";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11292132";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5146,18 +5146,6 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#bymOv"))closeBy
 /* ===== 一時保育（一時預かり）：市「一時保育・実施施設一覧」（令和8年6月1日現在）。[名前, 区, 住所, 電話, 公私, 対象年齢, 時間, 料金, 休止中, 緯度, 経度] ===== */
 const ICHIJI=[];/* 11/29 富士見版：一時保育の園の一覧はまだ（市町のページへ） */
 const ICHIJI_FT={};/* 11/29 富士見版：さいたま市の園の特徴は外した */
-/* 習い事ごとのキャラ（その習い事の格好・ポーズ。assets/char_talk/l_<slug>.webp。まだないものは c_jump） */
-const LTALK={"少年野球":["l_baseball","まずは体験練習へ。グローブがなくても大丈夫なチームが多いよ！"],"書道":["l_shodo","筆の持ち方から、ていねいに教えてもらえるよ。"],
-  "音楽リトミック":["l_rhy_music","ピアノに合わせて、歩いて止まって。音を体で感じよう！"],"英語リトミック":["l_rhy_eng","英語の歌で、体を動かしてみよう！"],"知育リトミック":["l_rhy_chiiku","音楽と、かたちや色のあそび。親子でいっしょにね！"],"運動・ダンスリトミック":["l_rhy_dance","音楽にのって、走って、とんで、おどろう！"],"アートリトミック":["l_rhy_art","音を聞いて、絵の具でぺたぺた。よごれてもいい服でね！"],"総合リトミック":["l_rhy_all","歌に体操に絵本。いろいろなあそびがあるよ！"],
-  "ピアノ":["l_piano","楽譜が読めなくても大丈夫。体験レッスンで音を出してみよう！"],"水泳":["l_swim","水がこわくても大丈夫。顔つけから始められるよ！"],
-  "バスケットボール":["l_basket","体育館シューズを持って、体験に行ってみよう！"],"バレーボール":["l_volley","ボールにさわるところから。体験練習に行ってみよう！"],
-  "ソフトボール":["l_softball","大きめのボールで、はじめてでも打ちやすいよ！"],"テニス":["l_tennis","ラケットは貸してもらえる教室が多いよ。"],
-  "スカッシュ":["l_squash","かべに打つから、ひとりでもラリーが続くよ！"],"バドミントン":["l_badminton","シャトルを打つところから、楽しく始められるよ。"],
-  "体操":["l_gym","マット運動から、少しずつできることがふえるよ！"],"チアリーディング":["l_cheer","笑顔とかけ声で、みんなを元気にしよう！"],
-  "バレエ":["l_ballet","まずは体験クラスで、レオタードなしでも大丈夫な所も！"],"バイオリン":["l_violin","小さな子用の小さなバイオリンがあるよ。"],
-  "そろばん":["l_soroban","パチパチ音を楽しみながら、計算が得意になるよ！"],"剣道":["l_kendo","礼から始まる剣道。見学から行ってみよう！"],
-  "柔道":["l_judo","受け身から教えてもらえるから安心だよ。"],"合気道":["l_aikido","相手と合わせる武道。体験で動きを感じてみよう！"],
-  "囲碁":["l_igo","ルールはかんたん。白と黒で陣地をとりあうよ！"],"将棋":["l_shogi","駒の動かし方から教えてもらえるよ！"],"ダンス":["l_dance","ヒップホップにチア、フラも。まずは体験レッスンへ！"],"英会話":["l_english","歌やゲームで、楽しく英語にふれられるよ。"],"パソコン":["l_pc","ロボットを動かしながら、プログラミングを学べるよ！"],"空手":["l_karate","礼にはじまり礼におわる。まずは見学からだよ！"],"学習塾":["l_juku","集団指導塾・個別指導塾など、合うタイプを比べてみてね。"],"華道":["l_kado","お花にふれて、心がふわっとおちつくよ。"],"茶道":["l_sado","お作法を、やさしく教えてもらえるよ。"],"eスポーツ":["l_esports","チームで考える力もつくよ！"],"自然・農業体験":["l_nature","どろんこになって、季節を感じよう！"],"ボルダリング":["l_climb","手と足の置き場所を考える、頭のスポーツだよ。"],"ゴルフ":["l_golf","ジュニアコースがあるところもあるよ。"],"卓球":["l_tabletennis","ラケット1本ではじめられるよ。体験できるところも！"]};
 function talkFor(kind){
   const [k,n]=kind.split("-");const i=+n;
   if(k==="h"){const h=HOKATSU[i];if(!h||h.guide)return null;return HK_TALK[HK_CV[h.t]]||null}
@@ -5314,7 +5302,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11292032");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11292132");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -7426,8 +7414,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11292032").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11292032").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11292132").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11292132").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
