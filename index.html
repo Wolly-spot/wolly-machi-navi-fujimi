@@ -149,9 +149,10 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 
 
 /* ============ APP SHELL ============ */
-.page{opacity:0;transform:translateY(16px);transition:opacity .8s ease .15s,transform .9s cubic-bezier(.2,.8,.2,1) .15s;
+.page{opacity:0;transition:opacity .6s ease .1s;/*calm-home*/
   padding-bottom:calc(var(--tabbar) + 40px + env(safe-area-inset-bottom,0px))}
 body.is-ready .page{opacity:1;transform:none}
+body.calm-start .view.on{animation:none}/*calm-home*/
 .wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent)}
 
@@ -6995,6 +6996,7 @@ let seen=false;try{seen=localStorage.getItem(SPL_KEY)===today;localStorage.setIt
 if(seen&&!location.hash.includes("splash")){done=true;splash.hidden=true;document.body.classList.add("is-ready")}
 else{document.body.classList.add("is-loading");leafShine();raf=requestAnimationFrame(tick)}
 })();
+/*calm-home*/(function(){var b=document.body;b.classList.add("calm-start");function off(){b.classList.remove("calm-start");removeEventListener("pointerdown",off,true);removeEventListener("keydown",off,true)}addEventListener("pointerdown",off,true);addEventListener("keydown",off,true);setTimeout(off,8000)})();
 </script>
 
 
@@ -7474,7 +7476,29 @@ else{document.body.classList.add("is-loading");leafShine();raf=requestAnimationF
   border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--rb) border-box}
 #vtel .vt-mapb svg,#vtel .vt-li a svg{width:16px;height:16px;fill:currentColor}
 
-</style><!--/vtel-css-->
+/*btnu-css*/
+/* とじる（×）：32px の小さい丸 */
+#sheetClose,#vClose,.rm-x,.spn-x,.hsp-x,.ky-x,.afp-x,.sch-x{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;padding:0!important;border:0!important;border-radius:50%!important;
+  background:rgba(120,120,150,.14)!important;box-shadow:none!important;outline:0;color:#55597A!important;font-size:18px!important;font-weight:500!important;line-height:1!important;
+  display:inline-grid!important;place-items:center!important;gap:0!important;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#sheetClose::before,#sheetClose::after,#vClose::before,#vClose::after{content:none!important;display:none!important}
+#sheetClose svg,#vClose svg,#sheet:has(.sch-cal) #sheetClose svg{width:16px!important;height:16px!important;padding:0!important;margin:0!important;background:none!important;border-radius:0!important;box-shadow:none!important;stroke:currentColor!important;stroke-width:2.6!important}
+#sheet:has(.sch-cal) #sheetClose{width:32px!important;height:32px!important;padding:0!important;border:0!important}
+#sheetClose:active,#vClose:active,.rm-x:active,.spn-x:active,.hsp-x:active,.ky-x:active,.afp-x:active,.sch-x:active{transform:scale(.92)}
+.sheet .close,#sheetClose{top:14px!important;right:max(14px,env(safe-area-inset-right,0px))!important}
+.rm-x{top:12px!important;right:12px!important}
+html[data-theme="dark"] #sheetClose,html[data-theme="dark"] #vClose,html[data-theme="dark"] .rm-x,html[data-theme="dark"] .spn-x,html[data-theme="dark"] .hsp-x,html[data-theme="dark"] .ky-x,html[data-theme="dark"] .afp-x,html[data-theme="dark"] .sch-x{background:rgba(255,255,255,.14)!important;color:#E6E7F5!important}
+#sheetClose:focus:not(:focus-visible),#vClose:focus:not(:focus-visible),.rm-x:focus:not(:focus-visible){outline:0!important;box-shadow:none!important}
+/* 暗い画面（声で探す）の × は半透明の白 */
+.vt-x{width:32px!important;height:32px!important;font-size:18px!important;box-shadow:none!important;border:0!important;background:rgba(255,255,255,.18)!important;color:#fff!important}
+/* もどる：高さ32px の小さい「‹ もどる」 */
+.pgback,#sheetBackBtn,#vBack{height:32px!important;padding:0 12px 0 8px!important;gap:2px!important;border-radius:999px!important;background:rgba(120,120,150,.14)!important;color:#55597A!important;box-shadow:none!important;border:0!important;font-size:13px!important;font-weight:800!important}
+.pgback span{font-size:18px;line-height:1}
+.sheet .pgback{top:14px!important}
+.sheet:has(#sheetBackBtn:not([hidden])) #sheetBody{padding-top:40px!important}
+/* パネルやポップアップを開いている間は、上の帯の ‹（もどる）を隠す（もどるが2つ並ばないように） */
+body.sheet-open #back,body.rm-open #back{visibility:hidden!important}
+/*/btnu-css*/</style><!--/vtel-css-->
 <!--vtel-js--><script>
 /* ===== 声で電話をさがす（voice_tel.py） ===== */
 (function(){
