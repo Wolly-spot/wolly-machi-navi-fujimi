@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:30:00+09:00",
+ "updatedAt": "2026-11-29T19:20:00+09:00",
  "events": [
   {
    "id": "e-fujimino-nyugaku-r9",
@@ -49,8 +49,8 @@
    "area": "ふじみ野市",
    "src": "イオンタウンふじみ野",
    "url": "https://www.aeontown.co.jp/fujimino-cotokoto/",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-snowball.jpg",
+   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -184,17 +184,17 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "e-fujimi-sanjuso",
-   "kind": "free",
-   "title": "三重奏のコンサート（11/29）無料",
-   "desc": "ふじみ野交流センターで14時から。「星に願いを」なども聞けるよ。",
-   "date": "2026-11-29",
-   "area": "富士見市",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/23/ongakudeiitomo/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/35378459_m.jpg",
+   "id": "e-fujimino-xmas-photo",
+   "kind": "kids",
+   "title": "クリスマス撮影会（12/13）",
+   "desc": "ふじみ野市産業文化センター。フォトブースは2,000円から・予約制だよ。",
+   "date": "2026-12-13",
+   "area": "ふじみ野市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/events/610812",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/event_photos/photos/1777410/normal.jpg?1793105739",
    "ai": false,
-   "added": "2026-11-29T08:30:00+09:00"
+   "added": "2026-11-29T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -329,6 +329,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3257.jpeg",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
+  },
+  {
+   "id": "s-hajimetenotakkyu",
+   "kind": "open",
+   "title": "イオンタウンふじみ野に卓球教室 12/5オープン",
+   "desc": "「はじめての卓球」。12/5は無料の記念講習会（先着30名）があるよ。",
+   "date": "2026-12-05",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/17/hajimetenotakkyuu/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/24970066_m.jpg",
+   "ai": false,
+   "added": "2026-11-29T19:20:00+09:00"
   }
  ],
  "news": [
