@@ -2636,7 +2636,7 @@ svg .a-ring{animation:ring 2.4s ease-in-out infinite;transform-box:fill-box;tran
 /*smooth-css*/
 /* 11/27 横スライド：はしまで行っても画面全体がゆれない */
 body *{overscroll-behavior-x:contain}
-/*/smooth-css*/.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
+/*/smooth-css*//*wx-hourly-css*/.kq-now{display:inline-flex;align-items:baseline;gap:3px;margin-left:2px;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.9);color:#1F2250;text-shadow:none;white-space:nowrap}.kq-now small{font-size:12px;font-weight:800;color:#6B6F8E}.kq-now b{font-size:26px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}.kq-tm.kq-hr{padding:8px 0 6px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:none;backdrop-filter:none}.kq-hh{display:flex;align-items:baseline;justify-content:space-between;margin:0 12px 4px;font-size:12px;font-weight:900;color:#1F2250}.kq-hh span{font-size:10.5px;font-weight:700;color:#8A8DA8}.kq-hrs{display:flex;gap:2px;overflow-x:auto;overflow-y:hidden;padding:2px 10px 4px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none;scroll-snap-type:none;contain:content}.kq-hrs::-webkit-scrollbar{display:none}.kq-h1{flex:0 0 50px;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 0 4px;border-radius:14px}.kq-h1.now{background:linear-gradient(180deg,#EEF0FF,#F7F3FF);box-shadow:inset 0 0 0 1.5px #CFC8FF}.kq-h1 small{font-size:11px;font-weight:800;color:#6B6F8E;white-space:nowrap}.kq-h1.now small{color:#5A5AEF}.kq-hi{font-size:22px;line-height:1.25}.kq-h1 b{font-size:17px;font-weight:900;line-height:1.2;font-variant-numeric:tabular-nums}.kq-h1 em{font-style:normal;font-size:9.5px;font-weight:800;color:#3A7BD5;white-space:nowrap;line-height:1.3}.kq-h1 em.no{color:transparent}.kq-hday{flex:0 0 auto;align-self:stretch;display:flex;align-items:center;writing-mode:vertical-rl;font-size:10.5px;font-weight:900;letter-spacing:.1em;color:#5A5AEF;background:#F1ECFF;border-radius:999px;padding:6px 3px;margin:4px 2px}.kq-tm.kq-hr .kq-cr{margin:3px 12px 0}.kq-tm.kq-hr a.kml-tip{margin:6px 12px 2px;width:auto}.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
 /* ==== holo-map ==== */
@@ -3040,7 +3040,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11290831";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11291311";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5407,7 +5407,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11290831");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11291311");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -6120,9 +6120,9 @@ function todayPop(){const h=new Date().getHours(),b=h<12?"am":h<18?"pm":"night";
 const WX2_URL="https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.8574&lon=139.5483";
 function wx2Get(){const o=LS.get("wolly.wx2");return o&&o.d?o:{at:0,d:{}}}
 let wx2Busy=false;
-function wx2Load(){const o=wx2Get();if(Date.now()-o.at<2*3600e3&&o.v===3)return;if(wx2Busy)return;wx2Busy=true;
-  fetch(WX2_URL).then(r=>r.json()).then(j=>{const A={},HR={};
-    (j.properties.timeseries||[]).forEach(q=>{const t=new Date(Date.parse(q.time)+9*3600e3),k=t.toISOString().slice(0,10),h=t.getUTCHours(),b=h>=6&&h<12?"am":h>=12&&h<18?"pm":h>=18?"night":"";/* 0〜5時も1時間ごとの気温はのこす（メーター用） */if(!b){const x0=(q.data.instant||{}).details||{};if(x0.air_temperature!=null)(HR[k]=HR[k]||[]).push([h,x0.air_temperature,x0.relative_humidity!=null?x0.relative_humidity:null]);return}
+function wx2Load(){const o=wx2Get();if(Date.now()-o.at<2*3600e3&&o.v===4)return;if(wx2Busy)return;wx2Busy=true;
+  fetch(WX2_URL).then(r=>r.json()).then(j=>{const A={},HR={},HS={};
+    (j.properties.timeseries||[]).forEach(q=>{const t=new Date(Date.parse(q.time)+9*3600e3),k=t.toISOString().slice(0,10),h=t.getUTCHours(),_n1=q.data.next_1_hours;if(_n1&&_n1.summary)(HS[k]=HS[k]||{})[h]=[_n1.summary.symbol_code,_n1.details&&_n1.details.precipitation_amount||0];const b=h>=6&&h<12?"am":h>=12&&h<18?"pm":h>=18?"night":"";/* 0〜5時も1時間ごとの気温はのこす（メーター用） */if(!b){const x0=(q.data.instant||{}).details||{};if(x0.air_temperature!=null)(HR[k]=HR[k]||[]).push([h,x0.air_temperature,x0.relative_humidity!=null?x0.relative_humidity:null]);return}
       const D=A[k]=A[k]||{},a=D[b]=D[b]||{t:[],h:[],w:[],m1:0,h1:0,m6:0,h6:0},x=(q.data.instant||{}).details||{},n1=q.data.next_1_hours,n6=q.data.next_6_hours;
       if(x.air_temperature!=null){a.t.push(x.air_temperature);(HR[k]=HR[k]||[]).push([h,x.air_temperature,x.relative_humidity!=null?x.relative_humidity:null])}if(x.relative_humidity!=null)a.h.push(x.relative_humidity);if(x.wind_speed!=null)a.w.push(x.wind_speed);
       if(n1&&n1.details){a.m1+=n1.details.precipitation_amount||0;a.h1++}else if(n6&&n6.details&&!a.h6){a.m6+=n6.details.precipitation_amount||0;a.h6=6}});
@@ -6130,7 +6130,7 @@ function wx2Load(){const o=wx2Get();if(Date.now()-o.at<2*3600e3&&o.v===3)return;
       d[k][b]={hi:Math.round(Math.max(...a.t)),lo:Math.round(Math.min(...a.t)),hu:a.h.length?Math.round(a.h.reduce((p,v)=>p+v,0)/a.h.length):null,ws:a.w.length?Math.round(Math.max(...a.w)*10)/10:null,mm:Math.round(mm*10)/10,r:Math.round(mm/hr*10)/10}})});
     /* 11/26 きょうのすぎた時間は新しい予報に入らないので、前に覚えた分をのこす（きょう以降の日だけ） */
     const td=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),OH=(wx2Get().h)||{};Object.keys(OH).forEach(k=>{if(k<td)return;const have=new Set((HR[k]||[]).map(r=>r[0]));(OH[k]||[]).forEach(r=>{if(!have.has(r[0]))(HR[k]=HR[k]||[]).push(r)});HR[k]&&HR[k].sort((a,b)=>a[0]-b[0])});
-    LS.set("wolly.wx2",{at:Date.now(),d,h:HR,v:3});wx2Busy=false;wx2Paint()}).catch(()=>{wx2Busy=false})}
+    LS.set("wolly.wx2",{at:Date.now(),d,h:HR,s:HS,v:4});wx2Busy=false;wx2Paint()}).catch(()=>{wx2Busy=false})}
 function wx2(k,b){const d=wx2Get().d[k];return d&&d[b]||null}
 /* 雨の強さ：0＝雨じゃない 1＝小雨・にわか雨 2＝しっかり雨（気象庁が雨のときだけ。量は MET Norway） */
 function wxRain(k,b){if(wxBand(k,b)!=="rain")return 0;const x=wx2(k,b),w=wxGet().d[k]||{};if(/強い|激しい|大雨|雷/.test(w.t||""))return 2;if(x&&(x.r>=1||x.mm>=3))return 2;return 1}
@@ -6261,7 +6261,7 @@ function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return
     if(x2&&x2.hu!=null){if(wet)tips.push("🧺 洗濯物は部屋干しに");else if(x2.hu>70)tips.push("🧺 洗濯物が乾きにくいかも");else if(x2.hu<=50&&w.c==="sun")tips.push("🧺 洗濯物がよく乾きそう")}
     if(x2&&x2.ws>=6)tips.push("💨 風が強め");
     if(!tips.length&&hi!=null)tips.push(hi>=28?"🥤 水分をこまめにね":lo!=null&&lo<=5?"🧣 朝は冷えるよ。上着をわすれずに":"🙂 すごしやすそう");
-    wxh=`<a class="kq-wx" href="#sched"><span class="kq-wi">${ic}</span><span class="kq-ww"><b>${esc(nm)}</b></span></a>`+kqMeter(k,eve,hi,lo);
+    const tnow=kqNowT(k,hi,lo);wxh=`<a class="kq-wx" href="#sched"><span class="kq-wi">${ic}</span><span class="kq-ww"><b>${esc(nm)}</b></span>${tnow!=null?`<span class="kq-now"><small>いま</small><b>${tnow}°</b></span>`:""}</a>`+kqMeter(k,eve,hi,lo);
     tip=(typeof kmTip==="function"&&kmTip())||`<p class="kq-tip">${tips.map(t=>`<i>${wbr(t)}</i>`).join("")}</p>`}
   else wxh=`<a class="kq-wx" href="#sched"><span class="kq-wi">🌤️</span><span class="kq-ww"><b>天気をよみこみ中…</b></span></a>`;
   /* ゴミ（いちばん大きく） */
@@ -6285,10 +6285,10 @@ function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return
   if(LS.get("wolly.kesafold")){let wi="🌤️",wt="";try{const wd=wxWord(k,wb);if(wd){wi=c==="moon"?kqMoonAge(now)[2]:wd[0];wt=wd[1].replace(/（.*?）/,"")}}catch(e){}
     const hi=w&&(w.th!=null?w.th:w.hi),gm=g&&g.length?`<span class="km-g">${g[0][1]} ${gtom?"あした ":""}${esc(g.map(x=>x[2]).join("・"))}</span>`:g?`<span>🗑️ ${gtom?"あしたは":""}ゴミなし</span>`:"",
       wk=(wn&&wn.k&&wn.k.length)?`<span class="km-w">${WARN_ICON[wn.k[0]]||"⚠️"} ${esc(WARN_N[wn.k[0]]||"注意報")}</span>`:"";
-    const mh=`<div class="kesa-mini wt wt-${c} wb-${band}${cls}${c==="moon"?" kq-ph":""}${dawn?" kq-dawn":""}${dusk?" kq-dusk":""}"><span class="wt-fx"><i></i><i></i><i></i>${c==="moon"?kqMoon(now):""}</span><div class="km"><span class="km-i">${wi}</span><span class="km-t"><span>${eve?"あした ":""}${esc(wt)}${hi!=null?` ${hi}°`:""}</span>${gm}${kqMiniKn()}${kqMiniTr()}</span><button type="button" class="kq-fold km-open" data-kesa-fold aria-expanded="false" aria-label="ひらく">▼</button></div></div>`;
+    const mh=`<div class="kesa-mini wt wt-${c} wb-${band}${cls}${c==="moon"?" kq-ph":""}${dawn?" kq-dawn":""}${dusk?" kq-dusk":""}"><span class="wt-fx"><i></i><i></i><i></i>${c==="moon"?kqMoon(now):""}</span><div class="km"><span class="km-i">${wi}</span><span class="km-t"><span>${eve?"あした ":""}${esc(wt)}${(()=>{const tn=kqNowT(k,hi,w&&(w.tl!=null?w.tl:w.lo));return tn!=null?` いま${tn}°`:""})()}</span>${gm}${kqMiniKn()}${kqMiniTr()}</span><button type="button" class="kq-fold km-open" data-kesa-fold aria-expanded="false" aria-label="ひらく">▼</button></div></div>`;
     if(el.dataset.h===mh&&!el.hidden)return;el.dataset.h=mh;el.innerHTML=mh;el.hidden=false;const tl0=document.getElementById("wxTelop");if(tl0)tl0.classList.add("kesa-off");return}
   const html=`<div class="kesa-sq wt wt-${c} wb-${band}${cls}${c==="moon"?" kq-ph":""}${dawn?" kq-dawn":""}${dusk?" kq-dusk":""}"><span class="wt-fx"><i></i><i></i><i></i>${c==="moon"?kqMoon(now):""}</span><div class="kq"><p class="kq-top"><span class="kq-tag">${eve?"🌙 あした ":""}${day}</span><button type="button" class="kq-x" data-kesa-fold aria-expanded="true" aria-label="たたむ">✕</button></p>${tip&&wxh.indexOf('<p class="kq-cr">')>=0?wxh.replace('<p class="kq-cr">',tip+'<p class="kq-cr">'):wxh+tip}${gh}<div class="kq-chips">${ch}</div>${kqTrainRow()}${kqKnLine()}</div></div>`;
-  if(el.dataset.h===html&&!el.hidden)return;el.dataset.h=html;el.innerHTML=html;
+  if(el.dataset.h===html&&!el.hidden)return;el.dataset.h=html;const _hs=el.querySelector(".kq-hrs"),_sl=_hs?_hs.scrollLeft:0;el.innerHTML=html;if(_sl){const n=el.querySelector(".kq-hrs");if(n)n.scrollLeft=_sl}
   el.hidden=false;const tl=document.getElementById("wxTelop");if(tl)tl.classList.add("kesa-off");kqInitMeter()}
 /* ===== 11/26 朝・日中・夜の気温とスライドメーター ===== */
 /* 11/26 すぎた時間は、気象庁が実際に測った気温・湿度（アメダス さいたま 43241。3時間ごとのファイル、20分ごとに読みなおし） */
@@ -6315,7 +6315,7 @@ function kqHiCol(hi){if(hi>=23)return [255,48,64];const f=Math.max(0,Math.min(1,
 const KQ_ABS=[[-5,[46,58,158]],[0,[52,84,214]],[4,[61,128,255]],[8,[64,168,240]],[11,[92,196,236]],[14,[150,190,240]],[17,[196,170,236]],[20,[240,160,206]],[23,[255,128,140]],[27,[255,74,94]],[31,[214,32,78]],[35,[150,20,70]]];
 function kqAbs(t){const A=KQ_ABS;if(t<=A[0][0])return A[0][1];for(let i=1;i<A.length;i++){if(t<=A[i][0]){const f=(t-A[i-1][0])/(A[i][0]-A[i-1][0]);return A[i-1][1].map((v,j)=>v+(A[i][1][j]-v)*f)}}return A[A.length-1][1]}
 function kqCol(t,lo,hi){const f=hi>lo?Math.max(0,Math.min(1,(t-lo)/(hi-lo))):1,H=kqHiCol(hi),R=KQ_BLUE.map((v,i)=>v+(H[i]-v)*f),A=kqAbs(t),w=.3+.5*Math.abs(f-.5)*2;return `rgb(${A.map((v,i)=>Math.round(v*(1-w)+R[i]*w)).join(",")})`}
-function kqMeter(k,eve,hi0,lo0){const H=kqTemps(k,hi0,lo0);if(!H)return "";const X0=0,X1=24;/* 11/26 0〜24時のリアルタイム */
+function kqMeterOld(k,eve,hi0,lo0){const H=kqTemps(k,hi0,lo0);if(!H)return "";const X0=0,X1=24;/* 11/26 0〜24時のリアルタイム */
   const xs=[];for(let x=X0;x<=X1;x+=.5)xs.push(kqT(H,x));const lo=Math.min(...xs),hi=Math.max(...xs);
   const pos=x=>((x-X0)/(X1-X0)*100).toFixed(2);
   let dh=11,dv=-99;for(let x=10;x<=16;x+=.5){const v=kqT(H,x);if(v>dv){dv=v;dh=x}}
@@ -6328,6 +6328,27 @@ function kqMeter(k,eve,hi0,lo0){const H=kqTemps(k,hi0,lo0);if(!H)return "";const
    <div class="kq-t3">${P3.map(([ic,n,x])=>{const v=kqT(H,x);if(no(x))return `<button type="button" data-kqh="${x}" class="kq-past"><small>${ic} ${n}</small><b>—</b><span class="kq-pst">すぎたよ</span></button>`;return `<button type="button" data-kqh="${x}"><small>${ic} ${n}</small><b style="color:${kqCol(v,lo,hi)}">${Math.round(v)}°</b>${isOb(x)?`<span class="kq-pst">じっさい</span>`:""}${huAt(x)!=null?`<span class="kq-hu${huAt(x)>70?" wet":""}">💧${huAt(x)}%</span>`:""}</button>`}).join("")}</div>
    <div class="kq-mt" role="slider" tabindex="0" aria-label="時間ごとの気温" aria-valuemin="0" aria-valuemax="24" aria-valuenow="${Math.round(cur)}"><div class="kq-trk" style="background:linear-gradient(90deg,${stops.join(",")})"></div><div class="kq-th" data-x="${cur}" style="left:${pos(cur)}%"><span class="kq-bub"></span><i></i></div></div>
    <div class="kq-tl"><span>0時</span><span>6時</span><span>12時</span><span>18時</span><span>24時</span></div><p class="kq-cr">すぎた時間：気象庁の観測（いちばん近い さいたま観測所）／これから：MET Norway（最高・最低は気象庁の予報）</p></div>`}
+/*wx-hourly*/
+/* 11/29 1時間ごとの天気（MET Norway の記号）→ 絵と ことば */
+function kqSym(s,nt){s=String(s||"");const n=nt!=null?nt:/_night/.test(s);
+  if(/thunder/.test(s))return ["⛈️","雷雨"];if(/snow/.test(s))return ["⛄","雪"];if(/sleet/.test(s))return ["🌨️","みぞれ"];
+  if(/heavyrain/.test(s))return ["☔","強い雨"];if(/lightrain/.test(s))return ["🌂","小雨"];if(/rainshowers/.test(s))return ["🌦️","にわか雨"];if(/rain/.test(s))return ["☔","雨"];
+  if(/fog/.test(s))return ["🌫️","きり"];if(/partlycloudy/.test(s))return [n?"☁️":"⛅","くもりがち"];if(/cloudy/.test(s))return ["☁️","くもり"];
+  if(/fair/.test(s))return [n?"🌙":"🌤️",n?"はれ":"ほぼはれ"];if(/clearsky/.test(s))return [n?"🌙":"☀️","はれ"];return null}
+function kqAdd(k,n){const d=new Date(k+"T00:00:00");d.setDate(d.getDate()+n);return ymd(d)}
+function kqDayHL(k){let w=null;try{w=(wxGet().d||{})[k]}catch(e){}if(!w)return [null,null];const hi=w.th!=null?w.th:w.hi,lo=(w.tl!=null&&w.th!=null&&w.tl<w.th)?w.tl:w.lo;return [hi,lo]}
+/* いまの気温（すぎた時間は気象庁の観測、これからは予報） */
+function kqNowT(k,hi,lo){try{const H=kqTemps(k,hi,lo);if(!H)return null;const n=new Date();return Math.round(kqT(H,n.getHours()+n.getMinutes()/60))}catch(e){return null}}
+function kqMeter(k,eve,hi0,lo0){const S=wx2Get().s||{},now=new Date(),h0=now.getHours(),k2=kqAdd(k,1);
+  const HT={};HT[k]=kqTemps(k,hi0,lo0);{const [a,b]=kqDayHL(k2);HT[k2]=kqTemps(k2,a,b)}
+  const symAt=(kk,h)=>{const s=S[kk]||{};for(let d=0;d<=3;d++){if(s[h-d])return s[h-d];if(s[h+d])return s[h+d]}return null};
+  const cells=[];for(let i=0;i<=24;i++){const t=h0+i,kk=t>=24?k2:k,h=t%24,H=HT[kk];
+    const v=H?Math.round(i===0?kqT(H,h0+now.getMinutes()/60):kqT(H,h)):null,sy=symAt(kk,h),nt=(()=>{try{const hc=i===0?h0+now.getMinutes()/60:h;return !(hc>=kqSunrise(now)-.25&&hc<kqSunrise(now,true))}catch(e){return null}})(),wd=sy?kqSym(sy[0],nt):null;
+    let ic=wd?wd[0]:null;if(!ic){try{const b=h<6?"mn":h<12?"am":h<18?"pm":"night",x=wxWord(kk,b);ic=x?x[0]:"🌤️"}catch(e){ic="🌤️"}}
+    cells.push({i,kk,h,v,ic,nm:wd?wd[1]:"",mm:sy?Math.round(sy[1]*10)/10:0})}
+  const vs=cells.filter(c=>c.v!=null).map(c=>c.v);if(!vs.length)return "";const lo=Math.min(...vs),hi=Math.max(...vs);
+  const row=cells.map(c=>(c.h===0&&c.i>0?`<span class="kq-hday">あした</span>`:"")+`<div class="kq-h1${c.i===0?" now":""}" role="listitem" aria-label="${c.i===0?"いま":c.h+"時"} ${esc(c.nm)} ${c.v!=null?c.v+"度":""}"><small>${c.i===0?"いま":c.h+"時"}</small><span class="kq-hi">${c.ic}</span><b${c.v!=null?` style="color:${kqCol(c.v,lo,hi)}"`:""}>${c.v!=null?c.v+"°":"—"}</b><em${c.mm>=.1?"":' class="no"'}>${c.mm>=.1?"☔"+c.mm+"mm":"・"}</em></div>`).join("");
+  return `<div class="kq-tm kq-hr" data-kqk="${k}"><p class="kq-hh">1時間ごとの天気<span>← 横にスライド</span></p><div class="kq-hrs" role="list" aria-label="1時間ごとの天気">${row}</div><p class="kq-cr">いま：気象庁の観測（いちばん近い さいたま観測所）／これから：MET Norway（最高・最低は気象庁の予報）</p></div>`}
 function kqSet(tm,x,anim){const H=tm._H||(tm._H=JSON.parse(tm.dataset.h)),lo=+tm.dataset.lo,hi=+tm.dataset.hi,th=tm.querySelector(".kq-th"),mt=tm.querySelector(".kq-mt");if(!th)return;
   x=Math.max(0,Math.min(24,x));const draw=v=>{const p=v/24*100,t=kqT(H,v),c=kqCol(t,lo,hi);th.style.left=p+"%";th.dataset.x=v;th.style.setProperty("--c",c);
     const hh=Math.floor(v),mm=Math.round((v-hh)*6)*10;const lab=(mm===60?hh+1:hh)+":"+String(mm===60?0:mm).padStart(2,"0");
@@ -6335,7 +6356,7 @@ function kqSet(tm,x,anim){const H=tm._H||(tm._H=JSON.parse(tm.dataset.h)),lo=+tm
     tm.querySelectorAll("[data-kqh]").forEach(q=>q.classList.toggle("on",Math.abs(+q.dataset.kqh-v)<1.6))};
   cancelAnimationFrame(tm._raf);if(!anim)return draw(x);const x0=+th.dataset.x||x,t0=performance.now(),D=420;
   const step=n=>{const f=Math.min(1,(n-t0)/D),e=1-Math.pow(1-f,3);draw(x0+(x-x0)*e);if(f<1)tm._raf=requestAnimationFrame(step)};tm._raf=requestAnimationFrame(step)}
-function kqInitMeter(){document.querySelectorAll("#kesaCard .kq-tm").forEach(tm=>{if(tm._ok)return;tm._ok=1;const th=tm.querySelector(".kq-th");kqSet(tm,+th.dataset.x,false)})}
+function kqInitMeter(){document.querySelectorAll("#kesaCard .kq-tm").forEach(tm=>{if(tm._ok||!tm.querySelector(".kq-th"))return;tm._ok=1;const th=tm.querySelector(".kq-th");kqSet(tm,+th.dataset.x,false)})}
 (function(){let drag=null;
   const xAt=(mt,cx)=>{const r=mt.getBoundingClientRect();return Math.max(0,Math.min(1,(cx-r.left)/r.width))*24};
   /* 11/26 さわった所へすぐ動く・指についてくる（動かしている間は1フレームに1回だけ描く） */
@@ -7495,8 +7516,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11290831").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11290831").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11291311").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11291311").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
