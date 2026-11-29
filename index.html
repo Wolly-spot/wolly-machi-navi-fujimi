@@ -3040,7 +3040,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11291958";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11292002";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -3826,10 +3826,25 @@ function sheetHokatsuMenu(){
     <a class="az-b" href="#" data-view="hk-list" data-vt="あずかりリスト"><span class="az-i" style="background:#E5F4FF">${svg(GIC.map,40)}</span><span><b>保育園・こども園をさがす</b><small>3市町の認可の保育施設（あずかりリスト）</small></span><i>›</i></a>
     <a class="az-b" href="#hokatsu"><span class="az-i" style="background:#F1E8FF">${svg(CH.hokatsu)}</span><span><b>保育園に入りたい</b><small>保活ナビ（点数・書類・締切）</small></span><i>›</i></a></div>
     <p class="secttl">一時保育（保育園に通っていない子を1日だけ）</p>
-    <div class="az">
-    <a class="az-b" href="https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/yochien_hoikusho/hoikusho/itijiazukarijigyou.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>富士見市の一時預かり</b><small>市のページがひらくよ</small></span><i>›</i></a>
-    <a class="az-b" href="https://www.city.fujimino.saitama.jp/lifescenekarasagasu/kosodate/itiji_hoiku/index.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>ふじみ野市の一時的な保育</b><small>市のページがひらくよ</small></span><i>›</i></a>
-    <a class="az-b" href="https://www.town.saitama-miyoshi.lg.jp/kosodate/mokuteki/hoikusho/ichiji-hoiku.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>三芳町の一時保育</b><small>町のページがひらくよ</small></span><i>›</i></a></div>
+    <style>.ichi-l{list-style:none;margin:2px 0 4px;padding:0}.ichi-l li{background:#fff;border-radius:12px;padding:8px 10px;margin:6px 0;box-shadow:0 1px 4px rgba(60,40,120,.08)}.ichi-l b{display:block;font-size:14px}.ichi-l small{display:block;color:#6B6F8E;font-size:12px;margin:2px 0 4px}.ichi-s{font-size:11px;color:#8A8DA8;margin:0 0 12px}</style>
+    <div class="az az-ichi">
+    <a class="az-b" href="https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/yochien_hoikusho/hoikusho/itijiazukarijigyou.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>富士見市の一時預かり</b><small>市のページがひらくよ</small></span><i>›</i></a><ul class="ichi-l">
+    <li><b>第三保育所</b><small>山室2-26-20・10か月〜就学前・平日。1日2,500円</small>${callA("049-252-4811","call mini")}</li>
+    <li><b>第四保育所</b><small>西みずほ台1-7・10か月〜就学前・平日。1日2,500円</small>${callA("049-251-9785","call mini")}</li>
+    <li><b>泉の森ふじみ</b><small>鶴馬3305-1・10か月〜就学前・平日。1日2,500円（0歳3,000円）</small>${callA("049-293-2717","call mini")}</li></ul>
+    <p class="ichi-s">出典：<a href="https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/yochien_hoikusho/hoikusho/itijiazukarijigyou.html" target="_blank" rel="noopener">富士見市の一時預かり事業（2026年2月20日更新）。第一保育所は令和8年4月から、ふじみ野保育園・勝瀬こばと保育園は休止中</a></p>
+    <a class="az-b" href="https://www.city.fujimino.saitama.jp/lifescenekarasagasu/kosodate/itiji_hoiku/index.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>ふじみ野市の一時的な保育</b><small>市のページがひらくよ</small></span><i>›</i></a><ul class="ichi-l">
+    <li><b>上野台保育所</b><small>上野台1-1-1・短時間 1時間500円</small>${callA("049-261-2841","call mini")}</li>
+    <li><b>霞ケ丘保育所</b><small>霞ケ丘1-5-5・1日1,500円</small>${callA("049-261-0612","call mini")}</li>
+    <li><b>ふじみ野どろんこ保育園</b><small>亀久保1256-6</small>${callA("049-257-4162","call mini")}</li>
+    <li><b>上福岡おひさま保育園</b><small>上福岡5-1-2</small>${callA("049-261-3000","call mini")}</li>
+    <li><b>たんぽぽ第二保育園</b><small>西2-12-25</small>${callA("049-256-5778","call mini")}</li>
+    <li><b>鶴ケ岡すまいる保育園</b><small>鶴ヶ岡3-19-80</small>${callA("049-265-5123","call mini")}</li>
+    <li><b>たんぽぽ保育園</b><small>駒林79-2</small></li></ul>
+    <p class="ichi-s">出典：<a href="https://www.city.fujimino.saitama.jp/material/files/group/26/R8itijihoikusisetu.pdf" target="_blank" rel="noopener">ふじみ野市「各種保育事業一覧」（令和7年9月1日現在）。料金・年齢は園でちがう</a></p>
+    <a class="az-b" href="https://www.town.saitama-miyoshi.lg.jp/kosodate/mokuteki/hoikusho/ichiji-hoiku.html" target="_blank" rel="noopener"><span class="az-i" style="background:#FFE6F2">${svg(GIC.bus,40)}</span><span><b>三芳町の一時保育</b><small>町のページがひらくよ</small></span><i>›</i></a><ul class="ichi-l">
+    <li><b>幼保連携型認定こども園 こすず幼稚園</b><small>9時〜15時・満1歳〜就学前・3名</small></li></ul>
+    <p class="ichi-s">出典：<a href="https://www.town.saitama-miyoshi.lg.jp/kosodate/mokuteki/hoikusho/ichiji-hoiku.html" target="_blank" rel="noopener">三芳町の一時保育サービス。桑の実三芳保育園は休止中、あずさ保育園・三芳元氣保育園は受け入れを停止中</a></p></div>
     <p class="note">一時保育は、園によって受け付けの方法や空きがちがうよ。利用したい園に電話でたしかめてね。</p>`+spotCta("azuke");
 }
 /* ===== さがす（地域・施設・お悩みから）：ページの中の情報を、ことばでさがす ===== */
@@ -5303,7 +5318,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11291958");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11292002");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -7415,8 +7430,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11291958").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11291958").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11292002").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11292002").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
