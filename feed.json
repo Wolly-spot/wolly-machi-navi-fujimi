@@ -23,8 +23,8 @@
    "area": "三芳町",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/mokuteki/gakko/shugaku-enjo.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
+   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
