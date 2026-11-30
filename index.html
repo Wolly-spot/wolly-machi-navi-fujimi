@@ -950,27 +950,70 @@ html.hnew .kn-bell .ri{width:34px;height:34px;filter:drop-shadow(0 2px 2px rgba(
 @keyframes knBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.kn-talk img{animation:none}}
 /*lala*/
-.lala{margin:4px 0 16px;padding:14px 0 10px;border-radius:24px;background:linear-gradient(160deg,#fff,#f3f8ff);box-shadow:0 10px 26px -20px rgba(0,80,160,.5);overflow:hidden}
-.lala-hd{display:flex;align-items:end;justify-content:space-between;gap:10px;padding:0 14px;margin-bottom:10px}
-.lala-hd h2{font-size:18px;margin:2px 0 0}
-.lala-hd .more{font-size:12px;font-weight:700;white-space:nowrap}
-.lala .filt{margin:0 0 10px;padding:2px 14px}
-.lala .chip small{font-size:11px;opacity:.7;margin-left:3px}
-.lala-row{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:2px 14px 10px;scroll-padding-inline:14px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y}
+.lala{position:relative;margin:4px 0 18px;padding:16px 0 12px;border-radius:26px;color:#fff;overflow:hidden;
+ background:radial-gradient(circle at 88% 8%,rgba(255,255,255,.35) 0 34px,transparent 35px),radial-gradient(circle at 6% 92%,rgba(255,255,255,.22) 0 46px,transparent 47px),linear-gradient(135deg,#ff3d7f 0%,#ff6a5c 50%,#ffb02e 100%);
+ box-shadow:0 18px 34px -18px rgba(255,61,127,.75)}
+.lala-hd{display:flex;align-items:end;justify-content:space-between;gap:10px;padding:0 16px;margin-bottom:10px}
+.lala-hd .eyebrow{color:#fff;opacity:.95;letter-spacing:.2em}
+.lala-hd h2{font-size:20px;margin:3px 0 0;color:#fff;text-shadow:0 2px 0 rgba(180,20,70,.25)}
+.lala-hd .wi,.lala-hd h2 svg{filter:brightness(0) invert(1)}
+.lala-hd .more{font-size:12px;font-weight:800;white-space:nowrap;color:#ff3d7f;background:#fff;border-radius:999px;padding:6px 11px;text-decoration:none;box-shadow:0 4px 10px -6px rgba(0,0,0,.4)}
+.lala .filt{margin:0 0 12px;padding:2px 16px}
+.lala .chip{background:rgba(255,255,255,.22);color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.lala .chip[aria-pressed="true"]{background:#fff;color:#ff3d7f;border-color:#fff}
+.lala .chip small{font-size:11px;opacity:.8;margin-left:3px}
+.lala .chip .wi,.lala .chip svg{display:none}
+.lala-row{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 16px 12px;scroll-padding-inline:16px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y}
 .lala-row::-webkit-scrollbar{display:none}
-.lc{flex:0 0 38%;max-width:170px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);transform:translateZ(0)}
-.lc-img{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--lk,#e8f1ff);box-shadow:0 6px 14px -10px rgba(0,0,0,.45)}
+.lc{flex:0 0 62%;max-width:260px;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;text-decoration:none;color:#fff;transform:translateZ(0)}
+.lc-img{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--lk,#fff);border:3px solid #fff;box-shadow:0 12px 22px -12px rgba(120,0,40,.6)}
 .lc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .lc-img.fit img{object-fit:contain}
 .lc-bg{position:absolute;inset:-12px;background:center/cover no-repeat;filter:blur(12px) saturate(1.2);opacity:.75}
-.lc-img .lc-ic{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:34px;padding:10px;text-align:center}
-.lc-img .lc-ic span{font-size:11px;font-weight:700;color:#55657e;line-height:1.4}
-.lc-lab{position:absolute;left:6px;top:6px;background:rgba(255,255,255,.94);color:#2b3a55;font-size:10.5px;font-weight:800;border-radius:999px;padding:3px 8px;max-width:calc(100% - 12px);white-space:nowrap!important;word-break:keep-all;overflow:hidden;text-overflow:ellipsis}
-.lc-new{position:absolute;right:6px;bottom:6px;background:#ff4d7d;color:#fff;font-size:10px;font-weight:800;border-radius:999px;padding:2px 7px}
-.lc b{font-size:12.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.lc small{font-size:11px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lc-img .lc-ic{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:48px;padding:14px;text-align:center}
+.lc-img .lc-ic span{font-size:13px;font-weight:800;color:#55657e;line-height:1.4}
+.lc-lab{position:absolute;left:8px;top:8px;background:#fff;color:#ff3d7f;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;max-width:calc(100% - 16px);white-space:nowrap!important;word-break:keep-all;overflow:hidden;text-overflow:ellipsis;box-shadow:0 3px 8px -4px rgba(0,0,0,.35)}
+.lc-new{position:absolute;right:8px;bottom:8px;background:#ffde3b;color:#c2185b;font-size:11.5px;font-weight:900;border-radius:999px;padding:3px 9px;box-shadow:0 3px 8px -4px rgba(0,0,0,.4)}
+.lc b{font-size:14.5px;line-height:1.4;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 0 rgba(160,20,60,.25)}
+.lc small{font-size:11.5px;color:rgba(255,255,255,.92);line-height:1.35;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .lala-more{flex:0 0 1px}
-.lala .stamp{padding:0 14px;margin-top:2px}
+.lala .stamp{padding:0 16px;margin-top:2px;color:rgba(255,255,255,.92)}
+.lala .stamp i{background:#fff}
+/* 11/30 クリスマスの時期（11/15〜12/25）は クリスマス風（まなさん）。JS が .xmas をつける */
+.lala.xmas{background:linear-gradient(165deg,#d3122f 0%,#b10c2b 52%,#0e6b3b 100%);border:2px solid #f6cf5a;box-shadow:0 18px 34px -16px rgba(170,10,40,.75),inset 0 0 0 2px rgba(255,255,255,.15)}
+.lala.xmas::before{content:"";position:absolute;inset:-40px 0 0;pointer-events:none;opacity:.85;
+ background-image:radial-gradient(circle,#fff 0 1.6px,transparent 2.4px),radial-gradient(circle,rgba(255,255,255,.8) 0 1.1px,transparent 1.9px),radial-gradient(circle,rgba(255,255,255,.65) 0 2.2px,transparent 3px);
+ background-size:58px 58px,37px 37px,91px 91px;background-position:0 0,18px 22px,40px 10px;animation:lalaSnow 14s linear infinite}
+@keyframes lalaSnow{to{background-position:0 58px,18px 59px,40px 101px}}
+@media (prefers-reduced-motion:reduce){.lala.xmas::before{animation:none}}
+.lala.xmas>*{position:relative}
+.lala.xmas .lala-hd .eyebrow{color:#ffe08a}
+.lala.xmas .lala-hd h2{text-shadow:0 2px 0 rgba(90,0,20,.35)}
+.lala-xm{display:none}
+.lala.xmas .lala-xm{display:inline-block;margin-right:4px;animation:lalaSway 3s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes lalaSway{50%{transform:rotate(-8deg)}}
+.lala.xmas .lala-gar{display:flex}
+.lala-gar{display:none;justify-content:space-around;margin:-4px 16px 8px;font-size:15px;letter-spacing:2px;opacity:.95}
+.lala.xmas .more{color:#c8102e}
+.lala.xmas .chip{background:rgba(255,255,255,.14);border-color:rgba(255,224,138,.8)}
+.lala.xmas .chip[aria-pressed="true"]{background:#fff;color:#c8102e;border-color:#fff}
+.lala.xmas .lc-img{border-color:#f6cf5a;box-shadow:0 12px 22px -12px rgba(60,0,10,.7)}
+.lala.xmas .lc-lab{color:#c8102e}
+.lala.xmas .lc-new{background:#f6cf5a;color:#8a0b22}
+.lala.xmas .lc b{text-shadow:0 1px 0 rgba(60,0,15,.35)}
+.lala.xmas .stamp i{background:#f6cf5a}
+/* 11/30 今週のイベント・お店情報は小さめ（ららぽーとを目立たせる。まなさん） */
+#chiikiCard .sec-lead,#chiikiCard .fc p,#chiikiCard .evage{display:none!important}
+#chiikiCard .feedrow .evw,#chiikiCard #shopRow .fc{flex:0 0 min(33%,140px)!important}
+#chiikiCard .fc{gap:3px}
+#chiikiCard .fc b{font-size:12px!important;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#chiikiCard .fc small{font-size:10px!important;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+#chiikiCard .flab{font-size:9.5px!important;padding:2px 6px!important}
+#chiikiCard .block h2{font-size:15px!important}
+#chiikiCard .block .eyebrow,#chiikiCard .thp{display:none!important}
+#chiikiCard .ev-act{gap:4px!important;margin-top:4px}
+#chiikiCard .ev-act>*{font-size:10.5px!important;padding:4px 6px!important;min-height:0!important;border-width:1px!important}
+#chiikiCard .chip{font-size:11.5px!important;padding:4px 10px!important}
 /* Wollyからのお知らせ */
 .kn{margin:6px 0 14px;border-radius:24px;background:linear-gradient(135deg,#FFF0F6,#F1ECFF 60%,#E8F4FF);border:2px solid #fff;box-shadow:0 6px 18px rgba(90,90,239,.12);overflow:hidden}
 .kn-h,.kn-inv{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:0;background:transparent;font:inherit;color:var(--ink);text-align:left;cursor:pointer;text-decoration:none}
@@ -2793,12 +2836,13 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="members" id="membersStrip"></div>
       </div>
       <!--wguide--><section class="wg" id="wGuide"></section>
-      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--chiiki-html--><section class="ck" id="chiikiCard" hidden aria-label="きょうの地域"></section><!--/chiiki-html--><section class="kn" id="kidNotice" hidden></section><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
-  <div class="lala-hd"><div><div class="eyebrow">LALAPORT FUJIMI</div><h2>ららぽーと富士見のお知らせ</h2></div><a class="more" href="https://mitsui-shopping-park.com/lalaport/fujimi/" target="_blank" rel="noopener">公式サイト ↗</a></div>
+      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
+  <div class="lala-hd"><div><div class="eyebrow">LALAPORT FUJIMI</div><h2><span class="lala-xm" aria-hidden="true">🎄</span>ららぽーと富士見のお知らせ</h2></div><a class="more" href="https://mitsui-shopping-park.com/lalaport/fujimi/" target="_blank" rel="noopener">公式サイト ↗</a></div>
+  <div class="lala-gar" aria-hidden="true"><span>❄️</span><span>🎁</span><span>⭐</span><span>🔔</span><span>🎅</span><span>❄️</span></div>
   <div class="filt lala-tabs" role="group" aria-label="お知らせの種類" id="lalaTabs"></div>
   <div class="lala-row" id="lalaRow"></div>
   <div class="stamp"><i></i><span id="lalaStamp">毎日 自動更新</span></div>
-</section><!--/lala--><!--wxt--><div class="wxt" id="wxTelop" hidden></div><!--/wxt--><!--wgrow--><section class="gr" id="wGrow" hidden></section><!--/wgrow-->
+</section><!--/lala--><!--chiiki-html--><section class="ck" id="chiikiCard" hidden aria-label="きょうの地域"></section><!--/chiiki-html--><section class="kn" id="kidNotice" hidden></section><!--wxt--><div class="wxt" id="wxTelop" hidden></div><!--/wxt--><!--wgrow--><section class="gr" id="wGrow" hidden></section><!--/wgrow-->
 
       <!-- いちばん上：Wolly spot ＋ さがす -->
       <section class="hero2">
@@ -3068,7 +3112,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11300958";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11301051";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5451,7 +5495,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11300958");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11301051");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -6971,7 +7015,7 @@ function lalaCard(x){const k=LALA_K[x.kind]||LALA_K.info,fit=(x.kind==="pickup"|
 function lalaMore(){const l=lalaList(),row=$("#lalaRow");if(!row)return;const n=Math.min(l.length,lalaN+24);if(n<=lalaN)return;
   const s=row.querySelector(".lala-more");if(s)s.remove();row.insertAdjacentHTML("beforeend",l.slice(lalaN,n).map(lalaCard).join("")+(n<l.length?'<span class="lala-more"></span>':""));lalaN=n;
   const m=row.querySelector(".lala-more");if(m&&lalaIO)lalaIO.observe(m)}
-function renderLala(){const box=$("#lalaBox");if(!box||!LALA||!(LALA.items||[]).length)return;box.hidden=false;
+function renderLala(){const box=$("#lalaBox");if(!box||!LALA||!(LALA.items||[]).length)return;box.hidden=false;const _d=new Date(),_m=_d.getMonth()+1,_dd=_d.getDate();if((_m===11&&_dd>=15)||(_m===12&&_dd<=25)){box.classList.add("xmas");const e=box.querySelector(".lala-hd .eyebrow");if(e)e.textContent="MERRY CHRISTMAS"}
   const a=LALA.items,c={};LALA._min=a.reduce((m,y)=>!m||y.added<m?y.added:m,"");a.forEach(x=>c[x.kind]=(c[x.kind]||0)+1);
   $("#lalaTabs").innerHTML=[["all","すべて",a.length]].concat(Object.keys(LALA_K).filter(k=>c[k]).map(k=>[k,LALA_K[k][0],c[k]])).map(([k,n,m])=>`<button class="chip" type="button" data-lk="${k}" aria-pressed="${lalaKind===k}">${n}<small>${m}</small></button>`).join("");
   const row=$("#lalaRow");row.innerHTML="";row.scrollLeft=0;lalaN=0;
@@ -7609,8 +7653,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11300958").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11300958").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11301051").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11301051").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
