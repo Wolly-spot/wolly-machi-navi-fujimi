@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T03:08:52+09:00",
+ "updatedAt": "2026-12-01T08:13:42+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -159,6 +159,30 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696956/image1.jpg",
    "date": "2026-11-20",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3696691,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696691.html",
+   "title": "店舗限定！一部アイテムが20%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696691/image1.jpg",
+   "date": "2026-12-01",
+   "added": "2026-12-01T08:13:42+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3696687,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696687.html",
+   "title": "12/2(水)～ 韓国で人気のキャラクター 「DINOTAENG（ダイノテン）」が Afternoon Teaに初登場！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696687/image1.jpg",
+   "date": "2026-12-01",
+   "added": "2026-12-01T08:13:42+09:00",
    "rank": 0
   },
   {
@@ -647,18 +671,6 @@
    "cat": "施設のお知らせ",
    "img": "",
    "date": "2024-11-01",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/pot",
-   "title": "デザインや機能性で選ぶ！おすすめ鍋の人気ブランド＆アイテム18選",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/b15da1fe-fb2e-4586-8b98-873779ab91bc.jpg?width=984&height=628",
-   "date": "2026-11-25",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1932,18 +1944,6 @@
   {
    "kind": "pickup",
    "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/2026112601",
-   "title": "2026 CHRISTMAS COLLECTION",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/82302bff-ee7d-4de7-85d8-d1dfa41d5596.jpg?width=984&height=628",
-   "date": "2026-11-24",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/stylista315",
    "title": "よく歩く日もおしゃれに♪スニーカーで叶える秋冬のお出かけコーデ4選",
    "shop": "",
@@ -2004,6 +2004,18 @@
   {
    "kind": "pickup",
    "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/12degrees_outfits",
+   "title": "何を着るかもう迷わない！気温12度の服装ガイド｜最高・最低気温別の正解コーデ【レディース・メンズ】",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/a0a13c10-0c0d-4732-ad4f-91ed9529a4d4.jpg?width=984&height=628",
+   "date": "2026-11-30",
+   "added": "2026-12-01T08:13:42+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/14degrees_outfits",
    "title": "最高気温・最低気温14度の服装は？ アウター選びでオシャレに差をつける！基本知識と最適コーディネートをシーン別・年代別に紹介",
    "shop": "",
@@ -2011,6 +2023,18 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/e7e7b941-524d-46e4-8f75-5d670fe3437a.jpg?width=984&height=628",
    "date": "2026-11-26",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2026113001",
+   "title": "着るだけでスタイルアップ！体型カバーも叶える、大人の冬ワンピース特集",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/36e0c296-cc1f-45cd-a0dc-2b2bb3dc4ab8.jpg?width=984&height=628",
+   "date": "2026-11-29",
+   "added": "2026-12-01T08:13:42+09:00",
    "rank": 2
   },
   {
