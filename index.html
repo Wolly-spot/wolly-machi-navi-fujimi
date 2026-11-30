@@ -963,13 +963,15 @@ html.hnew .kn-bell .ri{width:34px;height:34px;filter:drop-shadow(0 2px 2px rgba(
 .lala .chip[aria-pressed="true"]{background:#fff;color:#ff3d7f;border-color:#fff}
 .lala .chip small{font-size:11px;opacity:.8;margin-left:3px}
 .lala .chip .wi,.lala .chip svg{display:none}
-.lala-row{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 16px 12px;scroll-padding-inline:16px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y}
+/* 11/30 もっとスルスル（まなさん）：止まる位置の吸いつき（snap）をやめ、指をはなしたあとも慣性ですべる。重い効果（ぼかし・雪の描き直し）を減らす */
+.lala-row{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 16px 12px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;will-change:scroll-position}
 .lala-row::-webkit-scrollbar{display:none}
-.lc{flex:0 0 62%;max-width:260px;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;text-decoration:none;color:#fff;transform:translateZ(0)}
-.lc-img{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--lk,#fff);border:3px solid #fff;box-shadow:0 12px 22px -12px rgba(120,0,40,.6)}
+.lc{flex:0 0 62%;max-width:260px;display:flex;flex-direction:column;gap:5px;text-decoration:none;color:#fff;contain:layout paint;-webkit-tap-highlight-color:transparent;-webkit-user-drag:none}
+.lc img{-webkit-user-drag:none;user-select:none}
+.lc-img{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--lk,#fff);border:3px solid #fff;box-shadow:0 8px 14px -10px rgba(120,0,40,.55)}
 .lc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .lc-img.fit img{object-fit:contain}
-.lc-bg{position:absolute;inset:-12px;background:center/cover no-repeat;filter:blur(12px) saturate(1.2);opacity:.75}
+.lc-bg{position:absolute;inset:0;background:center/cover no-repeat;opacity:.28;transform:scale(1.6)}
 .lc-img .lc-ic{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:48px;padding:14px;text-align:center}
 .lc-img .lc-ic span{font-size:13px;font-weight:800;color:#55657e;line-height:1.4}
 .lc-lab{position:absolute;left:8px;top:8px;background:#fff;color:#ff3d7f;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;max-width:calc(100% - 16px);white-space:nowrap!important;word-break:keep-all;overflow:hidden;text-overflow:ellipsis;box-shadow:0 3px 8px -4px rgba(0,0,0,.35)}
@@ -981,10 +983,10 @@ html.hnew .kn-bell .ri{width:34px;height:34px;filter:drop-shadow(0 2px 2px rgba(
 .lala .stamp i{background:#fff}
 /* 11/30 クリスマスの時期（11/15〜12/25）は クリスマス風（まなさん）。JS が .xmas をつける */
 .lala.xmas{background:linear-gradient(165deg,#d3122f 0%,#b10c2b 52%,#0e6b3b 100%);border:2px solid #f6cf5a;box-shadow:0 18px 34px -16px rgba(170,10,40,.75),inset 0 0 0 2px rgba(255,255,255,.15)}
-.lala.xmas::before{content:"";position:absolute;inset:-40px 0 0;pointer-events:none;opacity:.85;
+.lala.xmas::before{content:"";position:absolute;left:0;right:0;top:-120px;bottom:0;pointer-events:none;opacity:.85;will-change:transform;
  background-image:radial-gradient(circle,#fff 0 1.6px,transparent 2.4px),radial-gradient(circle,rgba(255,255,255,.8) 0 1.1px,transparent 1.9px),radial-gradient(circle,rgba(255,255,255,.65) 0 2.2px,transparent 3px);
- background-size:58px 58px,37px 37px,91px 91px;background-position:0 0,18px 22px,40px 10px;animation:lalaSnow 14s linear infinite}
-@keyframes lalaSnow{to{background-position:0 58px,18px 59px,40px 101px}}
+ background-size:60px 60px,40px 40px,120px 120px;background-position:0 0,18px 22px,40px 10px;animation:lalaSnow 18s linear infinite}
+@keyframes lalaSnow{to{transform:translate3d(0,120px,0)}}
 @media (prefers-reduced-motion:reduce){.lala.xmas::before{animation:none}}
 .lala.xmas>*{position:relative}
 .lala.xmas .lala-hd .eyebrow{color:#ffe08a}
@@ -997,7 +999,7 @@ html.hnew .kn-bell .ri{width:34px;height:34px;filter:drop-shadow(0 2px 2px rgba(
 .lala.xmas .more{color:#c8102e}
 .lala.xmas .chip{background:rgba(255,255,255,.14);border-color:rgba(255,224,138,.8)}
 .lala.xmas .chip[aria-pressed="true"]{background:#fff;color:#c8102e;border-color:#fff}
-.lala.xmas .lc-img{border-color:#f6cf5a;box-shadow:0 12px 22px -12px rgba(60,0,10,.7)}
+.lala.xmas .lc-img{border-color:#f6cf5a;box-shadow:0 8px 14px -10px rgba(60,0,10,.65)}
 .lala.xmas .lc-lab{color:#c8102e}
 .lala.xmas .lc-new{background:#f6cf5a;color:#8a0b22}
 .lala.xmas .lc b{text-shadow:0 1px 0 rgba(60,0,15,.35)}
@@ -3112,7 +3114,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11301051";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11301310";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5495,7 +5497,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11301051");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11301310");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -7012,14 +7014,14 @@ function lalaNew(x){const t=Date.now()-4*864e5;return (Date.parse(x.date||"")||0
 function lalaCard(x){const k=LALA_K[x.kind]||LALA_K.info,fit=(x.kind==="pickup"||x.kind==="open")?" fit":"";
   const sub=[x.shop,x.period||(x.date?fDate(x.date)+(x.kind==="event"?"":" 更新"):"")].filter(Boolean).join("・");
   return `<a class="lc" href="${esc(x.url)}" target="_blank" rel="noopener" style="--lk:${k[1]}"><div class="lc-img${fit}">${x.img&&fit?`<i class="lc-bg" style="background-image:url(&quot;${esc(x.img)}&quot;)"></i>`:""}${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:`<div class="lc-ic">${k[2]}<span>${esc(k[0])}</span></div>`}<span class="lc-lab">${esc(x.cat||k[0])}</span>${lalaNew(x)?'<span class="lc-new">NEW</span>':""}</div><b>${esc(x.title)}</b>${sub?`<small>${esc(sub)}</small>`:""}</a>`}
-function lalaMore(){const l=lalaList(),row=$("#lalaRow");if(!row)return;const n=Math.min(l.length,lalaN+24);if(n<=lalaN)return;
+function lalaMore(){const l=lalaList(),row=$("#lalaRow");if(!row)return;const n=Math.min(l.length,lalaN+30);if(n<=lalaN)return;
   const s=row.querySelector(".lala-more");if(s)s.remove();row.insertAdjacentHTML("beforeend",l.slice(lalaN,n).map(lalaCard).join("")+(n<l.length?'<span class="lala-more"></span>':""));lalaN=n;
   const m=row.querySelector(".lala-more");if(m&&lalaIO)lalaIO.observe(m)}
 function renderLala(){const box=$("#lalaBox");if(!box||!LALA||!(LALA.items||[]).length)return;box.hidden=false;const _d=new Date(),_m=_d.getMonth()+1,_dd=_d.getDate();if((_m===11&&_dd>=15)||(_m===12&&_dd<=25)){box.classList.add("xmas");const e=box.querySelector(".lala-hd .eyebrow");if(e)e.textContent="MERRY CHRISTMAS"}
   const a=LALA.items,c={};LALA._min=a.reduce((m,y)=>!m||y.added<m?y.added:m,"");a.forEach(x=>c[x.kind]=(c[x.kind]||0)+1);
   $("#lalaTabs").innerHTML=[["all","すべて",a.length]].concat(Object.keys(LALA_K).filter(k=>c[k]).map(k=>[k,LALA_K[k][0],c[k]])).map(([k,n,m])=>`<button class="chip" type="button" data-lk="${k}" aria-pressed="${lalaKind===k}">${n}<small>${m}</small></button>`).join("");
   const row=$("#lalaRow");row.innerHTML="";row.scrollLeft=0;lalaN=0;
-  if(!lalaIO&&"IntersectionObserver" in window)lalaIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){lalaIO.unobserve(e.target);lalaMore()}}),{root:row,rootMargin:"0px 600px 0px 0px"});
+  if(!lalaIO&&"IntersectionObserver" in window)lalaIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){lalaIO.unobserve(e.target);lalaMore()}}),{root:row,rootMargin:"0px 1500px 0px 0px"});
   lalaMore();if(!lalaIO)while(lalaN<lalaList().length)lalaMore();
   const t=new Date(LALA.updatedAt);$("#lalaStamp").textContent=(isNaN(t)?"毎日 自動更新":`毎日 自動更新（最終 ${t.getMonth()+1}/${t.getDate()} ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")}）`)+"・出典 ららぽーと富士見 公式サイト"}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-lk]");if(b){lalaKind=b.dataset.lk;renderLala()}});
@@ -7653,8 +7655,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11301051").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11301051").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11301310").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11301310").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
