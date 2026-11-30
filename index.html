@@ -949,6 +949,28 @@ html.hnew .kn-bell .ri{width:34px;height:34px;filter:drop-shadow(0 2px 2px rgba(
 .kn-talk p::before{content:"";position:absolute;left:-7px;bottom:12px;width:11px;height:11px;background:#fff;border-left:1.5px solid #E7DEFF;border-bottom:1.5px solid #E7DEFF;transform:rotate(45deg)}
 @keyframes knBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.kn-talk img{animation:none}}
+/*lala*/
+.lala{margin:4px 0 16px;padding:14px 0 10px;border-radius:24px;background:linear-gradient(160deg,#fff,#f3f8ff);box-shadow:0 10px 26px -20px rgba(0,80,160,.5);overflow:hidden}
+.lala-hd{display:flex;align-items:end;justify-content:space-between;gap:10px;padding:0 14px;margin-bottom:10px}
+.lala-hd h2{font-size:18px;margin:2px 0 0}
+.lala-hd .more{font-size:12px;font-weight:700;white-space:nowrap}
+.lala .filt{margin:0 0 10px;padding:2px 14px}
+.lala .chip small{font-size:11px;opacity:.7;margin-left:3px}
+.lala-row{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:2px 14px 10px;scroll-padding-inline:14px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y}
+.lala-row::-webkit-scrollbar{display:none}
+.lc{flex:0 0 38%;max-width:170px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);transform:translateZ(0)}
+.lc-img{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--lk,#e8f1ff);box-shadow:0 6px 14px -10px rgba(0,0,0,.45)}
+.lc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lc-img.fit img{object-fit:contain}
+.lc-bg{position:absolute;inset:-12px;background:center/cover no-repeat;filter:blur(12px) saturate(1.2);opacity:.75}
+.lc-img .lc-ic{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:34px;padding:10px;text-align:center}
+.lc-img .lc-ic span{font-size:11px;font-weight:700;color:#55657e;line-height:1.4}
+.lc-lab{position:absolute;left:6px;top:6px;background:rgba(255,255,255,.94);color:#2b3a55;font-size:10.5px;font-weight:800;border-radius:999px;padding:3px 8px;max-width:calc(100% - 12px);white-space:nowrap!important;word-break:keep-all;overflow:hidden;text-overflow:ellipsis}
+.lc-new{position:absolute;right:6px;bottom:6px;background:#ff4d7d;color:#fff;font-size:10px;font-weight:800;border-radius:999px;padding:2px 7px}
+.lc b{font-size:12.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lc small{font-size:11px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lala-more{flex:0 0 1px}
+.lala .stamp{padding:0 14px;margin-top:2px}
 /* Wollyからのお知らせ */
 .kn{margin:6px 0 14px;border-radius:24px;background:linear-gradient(135deg,#FFF0F6,#F1ECFF 60%,#E8F4FF);border:2px solid #fff;box-shadow:0 6px 18px rgba(90,90,239,.12);overflow:hidden}
 .kn-h,.kn-inv{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:0;background:transparent;font:inherit;color:var(--ink);text-align:left;cursor:pointer;text-decoration:none}
@@ -2771,7 +2793,12 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="members" id="membersStrip"></div>
       </div>
       <!--wguide--><section class="wg" id="wGuide"></section>
-      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--chiiki-html--><section class="ck" id="chiikiCard" hidden aria-label="きょうの地域"></section><!--/chiiki-html--><section class="kn" id="kidNotice" hidden></section><!--wxt--><div class="wxt" id="wxTelop" hidden></div><!--/wxt--><!--wgrow--><section class="gr" id="wGrow" hidden></section><!--/wgrow-->
+      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--chiiki-html--><section class="ck" id="chiikiCard" hidden aria-label="きょうの地域"></section><!--/chiiki-html--><section class="kn" id="kidNotice" hidden></section><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
+  <div class="lala-hd"><div><div class="eyebrow">LALAPORT FUJIMI</div><h2>ららぽーと富士見のお知らせ</h2></div><a class="more" href="https://mitsui-shopping-park.com/lalaport/fujimi/" target="_blank" rel="noopener">公式サイト ↗</a></div>
+  <div class="filt lala-tabs" role="group" aria-label="お知らせの種類" id="lalaTabs"></div>
+  <div class="lala-row" id="lalaRow"></div>
+  <div class="stamp"><i></i><span id="lalaStamp">毎日 自動更新</span></div>
+</section><!--/lala--><!--wxt--><div class="wxt" id="wxTelop" hidden></div><!--/wxt--><!--wgrow--><section class="gr" id="wGrow" hidden></section><!--/wgrow-->
 
       <!-- いちばん上：Wolly spot ＋ さがす -->
       <section class="hero2">
@@ -3041,7 +3068,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="11300845";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="11300958";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5424,7 +5451,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11300845");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=11300958");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -6932,6 +6959,29 @@ if(local&&local.name){S.profile={name:local.name,icon:local.icon|0,ward:local.wa
 geocodeHome();
 renderAll();applyRoute();
 loadFeed();loadCoupons();
+/*lala*/
+const LALA_URL="https://wolly-spot.github.io/wolly-machi-navi-fujimi/lalaport.json";
+const LALA_K={event:["イベント","#fff1d6","🎪"],shop:["ショップ","#ffe8f0","🛍️"],pickup:["特集","#e6f6ff","✨"],open:["新店・リニューアル","#eafbe9","🎉"],info:["施設のお知らせ","#f1edff","📢"]};
+let LALA=null,lalaKind="all",lalaN=0,lalaIO=null;
+function lalaList(){const a=(LALA&&LALA.items)||[];return lalaKind==="all"?a:a.filter(x=>x.kind===lalaKind)}
+function lalaNew(x){const t=Date.now()-4*864e5;return (Date.parse(x.date||"")||0)>t||((Date.parse(x.added||"")||0)>t&&x.added!==LALA._min)}
+function lalaCard(x){const k=LALA_K[x.kind]||LALA_K.info,fit=(x.kind==="pickup"||x.kind==="open")?" fit":"";
+  const sub=[x.shop,x.period||(x.date?fDate(x.date)+(x.kind==="event"?"":" 更新"):"")].filter(Boolean).join("・");
+  return `<a class="lc" href="${esc(x.url)}" target="_blank" rel="noopener" style="--lk:${k[1]}"><div class="lc-img${fit}">${x.img&&fit?`<i class="lc-bg" style="background-image:url(&quot;${esc(x.img)}&quot;)"></i>`:""}${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:`<div class="lc-ic">${k[2]}<span>${esc(k[0])}</span></div>`}<span class="lc-lab">${esc(x.cat||k[0])}</span>${lalaNew(x)?'<span class="lc-new">NEW</span>':""}</div><b>${esc(x.title)}</b>${sub?`<small>${esc(sub)}</small>`:""}</a>`}
+function lalaMore(){const l=lalaList(),row=$("#lalaRow");if(!row)return;const n=Math.min(l.length,lalaN+24);if(n<=lalaN)return;
+  const s=row.querySelector(".lala-more");if(s)s.remove();row.insertAdjacentHTML("beforeend",l.slice(lalaN,n).map(lalaCard).join("")+(n<l.length?'<span class="lala-more"></span>':""));lalaN=n;
+  const m=row.querySelector(".lala-more");if(m&&lalaIO)lalaIO.observe(m)}
+function renderLala(){const box=$("#lalaBox");if(!box||!LALA||!(LALA.items||[]).length)return;box.hidden=false;
+  const a=LALA.items,c={};LALA._min=a.reduce((m,y)=>!m||y.added<m?y.added:m,"");a.forEach(x=>c[x.kind]=(c[x.kind]||0)+1);
+  $("#lalaTabs").innerHTML=[["all","すべて",a.length]].concat(Object.keys(LALA_K).filter(k=>c[k]).map(k=>[k,LALA_K[k][0],c[k]])).map(([k,n,m])=>`<button class="chip" type="button" data-lk="${k}" aria-pressed="${lalaKind===k}">${n}<small>${m}</small></button>`).join("");
+  const row=$("#lalaRow");row.innerHTML="";row.scrollLeft=0;lalaN=0;
+  if(!lalaIO&&"IntersectionObserver" in window)lalaIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){lalaIO.unobserve(e.target);lalaMore()}}),{root:row,rootMargin:"0px 600px 0px 0px"});
+  lalaMore();if(!lalaIO)while(lalaN<lalaList().length)lalaMore();
+  const t=new Date(LALA.updatedAt);$("#lalaStamp").textContent=(isNaN(t)?"毎日 自動更新":`毎日 自動更新（最終 ${t.getMonth()+1}/${t.getDate()} ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")}）`)+"・出典 ららぽーと富士見 公式サイト"}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-lk]");if(b){lalaKind=b.dataset.lk;renderLala()}});
+function loadLala(){fetch(LALA_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.items){LALA=d;renderLala()}}).catch(()=>{})}
+loadLala();
+
 
 (async()=>{
   const use=window.claude&&window.claude.use;
@@ -7559,8 +7609,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=11300845").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=11300845").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=11300958").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=11300958").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
