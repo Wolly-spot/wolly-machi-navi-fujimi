@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:47:05+09:00",
+ "updatedAt": "2026-12-02T20:55:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -218,8 +218,8 @@
    "area": "富士見市",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/soudanin24boshuu.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-undokai.jpg",
+   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -329,7 +329,7 @@
    "date": "2026-12-08",
    "src": "ららぽーと富士見",
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3686237.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
+   "img": "",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -353,7 +353,7 @@
    "date": "2026-12-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/03bussan/2013-1210-1234-127.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
+   "img": "",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -433,19 +433,6 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "n-nanbata-shobo",
-   "kind": "safety",
-   "title": "難波田城公園で消防訓練（12/2）",
-   "desc": "12/2に公園で消防訓練。消防車が来ても心配しないでね。",
-   "date": "2026-12-02",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/nanbatajo_shobo.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
-   "important": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "n-fujimi-bus-ukai",
    "kind": "mama",
    "title": "市内循環バス（老人センター線）が迂回",
@@ -453,7 +440,7 @@
    "date": "2026-11-27",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
+   "img": "",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -466,7 +453,7 @@
    "date": "2026-11-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/07zeikin/kakushu_shomei/kazei_konbini.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
+   "img": "",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -479,7 +466,7 @@
    "date": "2026-12-23",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/syougatu.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
+   "img": "",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -492,7 +479,7 @@
    "date": "2026-11-25",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/gakushu0120221019.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
+   "img": "",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -519,7 +506,7 @@
    "date": "2026-12-13",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/toshikeikakuka/kotsuseisakukakari/basu/11417.html",
-   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
+   "img": "",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
@@ -532,7 +519,7 @@
    "date": "2026-12-30",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/bunnbetuapuri/16091.html",
-   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
+   "img": "",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
