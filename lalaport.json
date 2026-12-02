@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T19:49:10+09:00",
+ "updatedAt": "2026-12-02T09:57:39+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -188,6 +188,18 @@
   },
   {
    "kind": "shop",
+   "id": 3696721,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696721.html",
+   "title": "12/2(水)～ 韓国で人気のキャラクター 「DINOTAENG（ダイノテン）」が Afternoon Teaに初登場！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696721/image1.jpg",
+   "date": "2026-12-02",
+   "added": "2026-12-02T09:57:39+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3696691,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696691.html",
    "title": "店舗限定！一部アイテムが20%OFF！",
@@ -199,24 +211,12 @@
    "rank": 0
   },
   {
-   "kind": "shop",
-   "id": 3696687,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696687.html",
-   "title": "12/2(水)～ 韓国で人気のキャラクター 「DINOTAENG（ダイノテン）」が Afternoon Teaに初登場！",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696687/image1.jpg",
-   "date": "2026-12-01",
-   "added": "2026-12-01T08:13:42+09:00",
-   "rank": 0
-  },
-  {
    "kind": "event",
    "id": 3696361,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696361.html",
    "title": "【期間限定】架空のパティスリー 「しろいし洋菓子店」とナッツ菓子専門店「caica」が期間限定で登場！",
    "shop": "",
-   "cat": "お得情報",
+   "cat": "終了間近",
    "period": "2026/11/24(火)～12/9(水)",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3696361/image1.jpg",
    "date": "",
@@ -294,18 +294,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3693988/image1.jpg",
    "date": "2026-11-18",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3692788,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3692788.html",
-   "title": "AZUL BLACK FRIDAY!!",
-   "shop": "AZUL BY MOUSSY",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3692788/image1.jpg",
-   "date": "2026-11-17",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -475,18 +463,6 @@
    "cat": "限定",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3679654/image1.jpg",
    "date": "2026-11-03",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3679585,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3679585.html",
-   "title": "『ティファールストア ブラックフライデー』 開催！",
-   "shop": "ティファールストア",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3679585/image1.jpg",
-   "date": "2026-11-06",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1145,6 +1121,18 @@
    "img": "",
    "date": "2026-11-18",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3693347,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3693347.html",
+   "title": "2026/12/5(土)発売 スヌーピータウンショップ オリジナル 『YEAR OF THE SHEEP』",
+   "shop": "キデイランド",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3693347/image1.jpg",
+   "date": "2026-12-02",
+   "added": "2026-12-02T09:57:39+09:00",
    "rank": 2
   },
   {
@@ -2017,6 +2005,18 @@
   {
    "kind": "pickup",
    "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2026120101",
+   "title": "2026年最後の最強開運日！金運・仕事運を上げる財布＆通勤バッグ",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/64297b2b-fe27-4399-b8f0-20f23f986a79.jpg?width=984&height=628",
+   "date": "2026-11-30",
+   "added": "2026-12-02T09:57:39+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/stylista315",
    "title": "よく歩く日もおしゃれに♪スニーカーで叶える秋冬のお出かけコーデ4選",
    "shop": "",
@@ -2058,18 +2058,6 @@
    "shop": "",
    "cat": "特集",
    "img": "https://mitsui-shopping-park.com/ec/medias/d273a7d6-6dd8-4326-8117-d9f475572f38.jpg?width=984&height=628",
-   "date": "2026-11-25",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/ladiescoat",
-   "title": "レディースコートの種類を比較｜暖かさ・軽さ・丈で選ぶ冬コートの選び方",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/5698ba22-a97e-43e8-bd36-b8a1b8cc833f.jpg?width=984&height=628",
    "date": "2026-11-25",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 2
