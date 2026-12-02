@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:55:00+09:00",
+ "updatedAt": "2026-12-03T08:30:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -54,19 +54,6 @@
    "added": "2026-11-30T19:40:00+09:00"
   },
   {
-   "id": "e-lalaport-1500pt",
-   "kind": "point",
-   "title": "お店と通販の両方で1,500ptもらえる（〜1/31）",
-   "desc": "エントリーして、お店とオンラインでそれぞれ3,000円以上の買い物をするともらえるよ。",
-   "date": "2026-12-01",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466/image1.jpg",
-   "ai": false,
-   "added": "2026-12-01T08:12:00+09:00"
-  },
-  {
    "id": "e-lalaport-licca",
    "kind": "mall",
    "title": "リカちゃんおしゃれパーティー（12/5・6）",
@@ -119,17 +106,17 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "e-lalaport-suimin",
-   "kind": "mall",
-   "title": "睡眠キャンペーンでAED体験（12/6）",
-   "desc": "市の健康増進センターのブースだよ。心肺蘇生やAEDを体験できるよ。",
-   "date": "2026-12-06",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975/image1.jpg",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3846-1.jpeg",
    "ai": false,
-   "added": "2026-11-30T19:40:00+09:00"
+   "added": "2026-12-03T08:30:00+09:00",
+   "id": "e-stella-mandolin",
+   "kind": "free",
+   "title": "マンドリンの演奏会（12/6）無料",
+   "desc": "ステラ・ウェストで5つの団体が演奏するよ。14時から、気軽に聞きに行ってね。",
+   "date": "2026-12-06",
+   "area": "ふじみ野市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/03/mandorinfesta/"
   },
   {
    "id": "e-aeon-payday",
@@ -156,6 +143,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-hataori.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
+  },
+  {
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-mizuko-wreath.jpg",
+   "ai": true,
+   "added": "2026-12-03T08:30:00+09:00",
+   "id": "e-mizuko-wreath",
+   "kind": "facility",
+   "title": "水子貝塚でクリスマスリース作り（12/12）",
+   "desc": "材料費100円、当日先着15人ずつだよ。小学生から、未就学児は大人といっしょにね。",
+   "date": "2026-12-12",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/event/muse-land.html"
   },
   {
    "id": "e-dagashiya-fujimikko",
@@ -274,18 +274,6 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "s-cafe-mano",
-   "kind": "open",
-   "title": "鶴瀬西に「cafe mano」オープン",
-   "desc": "住宅地の中の小さなカフェ。11/4にオープンしたよ。",
-   "date": "2026-11-04",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/25/cafemano/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3540-1.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "s-seven-tsurusenishi",
    "kind": "info",
    "title": "セブン鶴瀬西2丁目店 12/1〜一時お休み",
@@ -368,18 +356,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/24970066_m.jpg",
    "ai": false,
    "added": "2026-11-29T19:20:00+09:00"
-  },
-  {
-   "id": "s-yoshihei-fujimino",
-   "kind": "open",
-   "title": "新駒林に「とんかつ よし平」オープン",
-   "desc": "厚切りとんかつのお店だよ。ごはんは食べ放題、家族で行ってみてね。",
-   "date": "2026-11-04",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/04/yoshihei-2/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/sub7.jpg",
-   "ai": false,
-   "added": "2026-11-30T09:00:00+09:00"
   },
   {
    "id": "s-saikazen-aeon",
@@ -561,6 +537,45 @@
    "img": "",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
+  },
+  {
+   "id": "n-fujimi-music-hanabi",
+   "kind": "kids",
+   "title": "びん沼でミュージック花火（12/26）",
+   "desc": "宝探しやステージのあと、17時半から花火が上がるよ。",
+   "date": "2026-12-26",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/sangyo/hanabi2026.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-03T08:30:00+09:00"
+  },
+  {
+   "id": "n-miyoshi-chosenkyo",
+   "kind": "mama",
+   "title": "三芳町長選挙は12/20だよ",
+   "desc": "期日前投票は12/16〜19。役場や公民館でできるよ。",
+   "date": "2026-12-20",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/election/r8_miyosityotyosenkyo.html",
+   "img": "",
+   "ai": false,
+   "important": true,
+   "added": "2026-12-03T08:30:00+09:00"
+  },
+  {
+   "id": "n-miyoshi-madoguchi",
+   "kind": "mama",
+   "title": "三芳町役場の窓口時間が短くなるよ",
+   "desc": "2/1から9時〜16時半に。手続きは早めにね。",
+   "date": "2027-02-01",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/town/yakuba/261130_kaityoujikantansyuku.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-03T08:30:00+09:00"
   }
  ]
 }
