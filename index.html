@@ -3114,7 +3114,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12020957";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12021620";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5497,7 +5497,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12020957");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12021620");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
@@ -6800,7 +6800,7 @@ function kmNightRest(w2){return kmPick(["きょうもおつかれさま。あた
 function kmBoke(w,mode,salt){salt=salt||0;const n=mode==="night",t=n?w.night:w.am;
   if(w.thunder)return kmPick(["雷さん、きょうはお休みしてほしい…","おへそはしっかり隠してね。"],salt);
   if(w.c==="snow")return kmPick(["雪だるま、作れるかな？","白い世界にテンション上がる日。"],salt);
-  if(n&&w.popN>=50||!n&&(w.c==="rain"||w.pop>=50)&&!(mode==="day"&&/(のち|から)(くもり|晴)/.test(w.w||"")))return n?kmPick(["雨音BGMでおやすみの夜。","しとしと雨の夜。","カエルさんが合唱してそうな夜。"],salt):kmPick(["かさの出番です！","カエルさんは大よろこびの日。","水たまりジャンプ日和（子ども目線）。"],salt);
+  /*muse-1128*/if(n&&w.popN>=50||!n&&(w.c==="rain"||w.pop>=50)&&!(mode==="day"&&/(のち|から)(くもり|晴)/.test(w.w||""))){const kmMo=new Date().getMonth()+1,kmFrog=kmMo>=4&&kmMo<=10;return n?kmPick(kmFrog?["雨音BGMでおやすみの夜。","しとしと雨の夜。","カエルさんが合唱してそうな夜。"]:["雨音BGMでおやすみの夜。","しとしと雨の夜。","雨の音を聞きながらおやすみ。"],salt):kmPick(kmFrog?["かさの出番です！","カエルさんは大よろこびの日。","水たまりジャンプ日和（子ども目線）。"]:["かさの出番です！","雨だから、洗濯物の外干しはできないね。","水たまりジャンプ日和（子ども目線）。"],salt)}
   if(!n&&w.ws>=8)return kmPick(["前髪の命運が試される日。","自転車がトレーニングモードに。","洗濯物が空を飛びたがる日。"],salt);
   if(!n&&w.hi>=33)return kmPick(["アイスが正義の日。","とけそう…人間も。","太陽さん、張りきりすぎ。"],salt);
   if(n&&t>=25)return kmPick(["寝苦しさ、本気出してる夜。","扇風機が大活躍の夜。"],salt);
@@ -6809,6 +6809,7 @@ function kmBoke(w,mode,salt){salt=salt||0;const n=mode==="night",t=n?w.night:w.a
   if(mode==="day"&&w.hi<=10)return kmPick(["お昼でもひんやり〜。","日なたが特等席の日。","ポケットに手を入れたくなる日。"],salt);
   if(!n&&w.huMin<30)return kmPick(["お肌がカサカサ警報。","のどがイガイガしやすい日。"],salt);
   if(n)return kmPick(["ほっとひと息の夜。","のんびりタイムの夜。","おつかれさまの夜。"],salt);
+  /*muse-1128*/if(w.c==="sun"&&mode==="day"&&new Date().getHours()>=12)return kmPick(["午後はおひさまの時間帯。","午後は外干しのチャンスの時間帯かも。","午後は青空が広がる時間帯。"],salt);
   if(w.c==="sun")return kmPick(["おひさま、ごきげんな日。","洗濯物がよろこぶ日。","青空がまぶしい〜！"],salt);
   return kmPick(["空はちょっとおやすみモード。","おひさまはかくれんぼ中。","グレーの空でも気分は晴れで。"],salt)}
 function kmTipText(){const h=new Date().getHours(),ks=kmOrder();
@@ -7655,8 +7656,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12020957").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12020957").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12021620").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12021620").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
