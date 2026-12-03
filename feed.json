@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T19:20:00+09:00",
+ "updatedAt": "2026-12-04T08:30:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -77,19 +77,6 @@
    "url": "https://www.aeontown.co.jp/fujimino-cotokoto/",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-snowball.jpg",
    "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-lalaport-pokeca",
-   "kind": "mall",
-   "title": "ポケモンカードストアPOP UP（〜12/6）",
-   "desc": "ららぽーと富士見1階。無料のポケカ教室も毎日あるよ。",
-   "date": "2026-12-06",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360/image1.jpg",
-   "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -234,6 +221,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
+  },
+  {
+   "id": "e-lalaport-kenko-sleep",
+   "kind": "mall",
+   "title": "ららぽーとで健康イベント（12/6）",
+   "desc": "3市町合同だよ。AEDや心肺蘇生の体験もできるから寄ってみてね。",
+   "date": "2026-12-06",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975/image1.jpg",
+   "ai": false,
+   "added": "2026-12-04T08:30:00+09:00"
   }
  ],
  "shops": [
@@ -404,6 +404,30 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880/image1.jpg",
    "ai": false,
    "added": "2026-12-03T19:20:00+09:00"
+  },
+  {
+   "id": "s-kakigoya-aeon",
+   "kind": "event",
+   "title": "イオンタウンふじみ野に出張カキ小屋（〜12/23）",
+   "desc": "炭火で焼く牡蠣だよ。未就学児は席代無料だって。",
+   "date": "2026-12-23",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/15/kakigoya/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/sub2.png",
+   "ai": false,
+   "added": "2026-12-04T08:30:00+09:00"
+  },
+  {
+   "id": "s-chocozap-mizuhodai",
+   "kind": "open",
+   "title": "「chocoZAP みずほ台二丁目」11/25オープン",
+   "desc": "東みずほ台の24時間ジムだよ。すきま時間に通えるね。",
+   "date": "2026-11-25",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/16/chocozapmizuhodai2cyoume-3/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/10/IMG_2468.jpeg",
+   "ai": false,
+   "added": "2026-12-04T08:30:00+09:00"
   }
  ],
  "news": [
@@ -454,19 +478,6 @@
    "date": "2026-12-23",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/syougatu.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
-   "important": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "n-fujimi-chugakusei-shucho",
-   "kind": "kids",
-   "title": "中学生の主張大会をひらくよ",
-   "desc": "富士見市の中学生が、思っていることを発表する大会。",
-   "date": "2026-11-25",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/gakushu0120221019.html",
    "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
@@ -588,6 +599,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-03T08:30:00+09:00"
+  },
+  {
+   "id": "n-fujimi-oshaberi-place",
+   "kind": "kosodate",
+   "title": "ひとり親のおしゃべり会（12/20）〆12/14",
+   "desc": "無料で軽食つき、託児もあるよ。子ども服の配布もあるって。",
+   "date": "2026-12-20",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/2017-1208-1547-97/hinkon_taisaku/2017-1003-1305-126.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-oshaberi-place.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-04T08:30:00+09:00"
   }
  ]
 }
