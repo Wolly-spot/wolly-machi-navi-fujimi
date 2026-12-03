@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T08:30:00+09:00",
+ "updatedAt": "2026-12-03T19:20:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -317,7 +317,7 @@
    "date": "2026-12-08",
    "src": "ららぽーと富士見",
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3686237.html",
-   "img": "",
+   "img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -341,7 +341,7 @@
    "date": "2026-12-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/03bussan/2013-1210-1234-127.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -392,6 +392,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3465-1.jpeg",
    "ai": false,
    "added": "2026-12-01T08:12:00+09:00"
+  },
+  {
+   "id": "s-lalaport-gap-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見にGapのPOP UP（〜12/15）",
+   "desc": "Gapの期間限定ショップが出てるよ。のぞいてみてね。",
+   "date": "2026-12-15",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880/image1.jpg",
+   "ai": false,
+   "added": "2026-12-03T19:20:00+09:00"
   }
  ],
  "news": [
@@ -416,7 +428,7 @@
    "date": "2026-11-27",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -429,7 +441,7 @@
    "date": "2026-11-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/07zeikin/kakushu_shomei/kazei_konbini.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -442,7 +454,7 @@
    "date": "2026-12-23",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/syougatu.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -455,7 +467,7 @@
    "date": "2026-11-25",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/gakushu0120221019.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
@@ -482,7 +494,7 @@
    "date": "2026-12-13",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/toshikeikakuka/kotsuseisakukakari/basu/11417.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
@@ -495,7 +507,7 @@
    "date": "2026-12-30",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/bunnbetuapuri/16091.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "added": "2026-11-29T08:30:00+09:00"
   },
@@ -521,8 +533,8 @@
    "date": "2027-01-23",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/bunka_sportsshinkoka/bunkashinkogakari/artfesta/202601240125_1/17441.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-artfesta-ws.jpg",
+   "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
   {
@@ -546,7 +558,7 @@
    "date": "2026-12-26",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/sangyo/hanabi2026.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2026-12-03T08:30:00+09:00"

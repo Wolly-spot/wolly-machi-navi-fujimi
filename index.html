@@ -2711,7 +2711,14 @@ body *{overscroll-behavior-x:contain}
 .lr-go:active{transform:translateY(2px);box-shadow:0 2px 0 #04A646}
 .lr-n{margin:10px 0 0;font-size:12px;line-height:1.55;color:#5B6B61}
 .lr.pulse{animation:lrP 1.2s ease 2}@keyframes lrP{50%{box-shadow:0 0 0 8px rgba(6,199,85,.22)}}
-@media (min-width:420px){.lr-br{display:none}}/*/lr-css*/.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
+@media (min-width:420px){.lr-br{display:none}}/*/lr-css*//*lk-css*/.lk-dock{position:sticky;bottom:0;z-index:6;margin:14px -2px 0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-radius:20px 20px 0 0;background:linear-gradient(160deg,#E9FBEF,#F6FFF8);border:2px solid #06C755;border-bottom:0;text-align:center;box-shadow:0 -8px 22px rgba(6,199,85,.16)}
+.lk-dock b{display:block;font-size:15.5px;font-weight:900;line-height:1.4;color:#0B5B2C}
+.lk-dock p{margin:3px 0 9px;font-size:12px;line-height:1.5;color:#2E4A39}
+.lk-go{display:block;padding:12px 10px;border-radius:999px;background:#06C755;color:#fff!important;font-weight:900;font-size:16px;text-decoration:none;box-shadow:0 4px 0 #04A646}
+.lk-go:active{transform:translateY(2px);box-shadow:0 2px 0 #04A646}
+.lk-dock.pulse{animation:lkP .5s ease 3}@keyframes lkP{50%{transform:translateY(-6px);box-shadow:0 -4px 0 6px rgba(6,199,85,.25)}}
+.lk-dock.abs{position:absolute;left:0;right:0;bottom:0;margin:0;border-radius:20px 20px 0 0}
+#viewer .vbody{position:relative}/*/lk-css*/.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
 /* ==== holo-map ==== */
@@ -2942,7 +2949,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="head"><div><div class="eyebrow">MY PAGE</div><h2 id="myTitle">マイページ登録</h2></div></div>
         <div class="profile-card" id="profileCard"></div>
         <!--rv-html--><div class="rv" id="rvBox" hidden><p class="rv-h">マイページを登録すると、<br class="rv-br">こんなことができるよ</p><p class="rv-s">お子さんの生まれた年月を入れるだけで、いまやることと締め切りをお知らせするよ。</p><p class="rv-t">💡 もらい損ねがなくなるよ</p><div class="rv-loss"><div><i>💴</i><span><b>児童手当</b><small>生まれて15日以内に申請</small><em>おくれると、さかのぼってもらえないことがあるよ</em></span></div><div><i>🎁</i><span><b>妊婦のための支援給付（2回目）</b><small>子ども1人 5万円・生まれて4か月まで</small><em>申請しないと、もらえないよ</em></span></div><div><i>🎒</i><span><b>小学校の入学準備金</b><small>年長さんの秋に申請</small><em>時期が来たらお知らせするよ</em></span></div></div><p class="rv-more"><b>ここにのせたのは、ほんの一部だよ。</b>ぜんぶは登録したあと、ホームの<span class="rv-nb">「🔔 Wollyからのお知らせ」</span>と<span class="rv-nb">「💰 もらえるお金」</span>で確認できるよ。</p><p class="rv-t">✨ こんなページが見やすくなるよ</p><ul class="rv-ls"><li><i>🔔</i><span><b>お子さんの名前つきのお知らせ</b><small>予防接種<span class="rv-nb">（インフルエンザ・</span><span class="rv-nb">おたふくかぜも）</span>・健診・申込みの時期と締め切り</small></span></li><li><i>📍</i><span><b>ぜんぶ家から近い順に</b><small>病院・歯医者・薬局・保育園・公園・習い事…が、市全体 → 家から近い順に</small></span></li><li><i>💰</i><span><b>もらえるお金</b><small>お子さんの時期のページから開く</small></span></li><li><i>📏</i><span><b>すくすくメモ</b><small>いまの身長・体重のめやすと服のサイズ</small></span></li><li><i>📅</i><span><b>きょうの予定と天気</b><small>朝・昼・夜にホログラムでお知らせ</small></span></li></ul><button type="button" class="rv-go" data-rvtry>いちどやってみよう（30秒）</button><p class="rv-n">名前は空でもOK。入れたことは、あとからいつでも変えられるよ。</p></div><!--/rv-html-->
-        <!--lr-html--><div class="lr" id="lrBox" hidden><p class="lr-h"><span class="lr-ic" aria-hidden="true">💬</span>Wollyへの登録は<br class="lr-br">LINEでするよ</p><p class="lr-s">LINEで登録すると、スマホを変えても登録が消えないよ。Wollyからのお知らせも届くんだ。</p><a class="lr-go" id="lrGo" href="https://liff.line.me/2007823365-uKMWUp75?reg=1" rel="noopener">LINEで登録する</a><p class="lr-n">下の区やお子さんの年齢は、LINEなしでも「このスマホに保存」して使えるよ。</p></div><!--/lr-html--><form class="form" id="myForm" novalidate>
+        <!--lr-html--><div class="lr" id="lrBox" hidden><p class="lr-h"><span class="lr-ic" aria-hidden="true">💬</span>LINEで友だちになって<br class="lr-br">登録してね</p><p class="lr-s">Wollyの公式LINEと友だちになると、スマホを変えても登録が消えないよ。Wollyからのお知らせも届くんだ。</p><a class="lr-go" id="lrGo" href="https://liff.line.me/2007823365-uKMWUp75?reg=1" rel="noopener">LINEで友だちになって登録</a><p class="lr-n">下の区やお子さんの年齢は、LINEなしでも「このスマホに保存」して使えるよ。</p></div><!--/lr-html--><form class="form" id="myForm" novalidate>
           <div class="field"><label for="fName">ニックネーム（任意）</label><input id="fName" maxlength="16" placeholder="例：さくらママ（空でもOK）" autocomplete="nickname"><small>空のときは、えらんだアイコンの名前で呼ぶよ。</small></div>
           <div class="field"><span class="lab">アイコンをえらぶ</span><div class="icons" id="iconPick"></div></div>
           <div class="field rv-here"><button type="button" class="rv-hb" data-rvhere>📍 いま家にいる<small>タップで市町と町名が入るよ</small></button><span class="rv-hs" id="rvHereSt" role="status"></span></div><div class="field"><label for="fWard">お住まいの市町</label><select id="fWard"></select><small>習い事は、登録した市町の近くの教室をさがせるよ。</small></div>
@@ -3121,7 +3128,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12031024";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12031914";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5462,7 +5469,7 @@ function openSheet(kind){
   closeViewer();sheetKind=kind;
   if(kind==="news")fillNewsSheet();else if(kind==="near")fillNearSheet();else{const h=sheetHtml(kind);$("#sheetBody").innerHTML=h+relHtml(kind,h)}
   addTalk(kind);kwDecorate(kind);try{fitTitles($("#sheetBody"))}catch(e){}
-  const sh=$("#sheet");sh.scrollTop=0;
+  const sh=$("#sheet");sh.scrollTop=0;/*lk*/try{lkSheet(kind)}catch(e){}
   sh.classList.remove("on");void sh.offsetWidth;
   /*sh-open*/try{const A=sh.getAnimations({subtree:true}).filter(a=>a.playState==="running"&&a.effect.getTiming().iterations===Infinity);A.forEach(a=>a.pause());clearTimeout(sh._op);sh._op=setTimeout(()=>A.forEach(a=>{if(!a.__sp)try{a.play()}catch(e){}}),560)}catch(e){}requestAnimationFrame(()=>{$("#scrim").classList.add("on");sh.classList.add("on")});
   document.body.classList.add("sheet-open");
@@ -5504,10 +5511,10 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12031024");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12031914");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
-  v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;
+  v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
   setTimeout(()=>$("#vClose").focus({preventScroll:true}),60);
 }
 /*ready-pages*/const READY_PAGES=new Set(["MpfmmxyxegrpSPYYF69Gqw", "hk-calendar", "hk-list", "hk-motimono", "hk-points", "hk-urawaza", "money-choukaku", "money-famisapo", "money-fuyou", "money-hitori", "money-ichiji", "money-ikkagetsu", "money-iryo", "money-jidou", "money-ninken", "money-ninpu", "money-sango", "money-sanpu", "money-shugaku", "near", "ninshin", "nintei", "parkmap", "school"]),NEAR_READY=new Set(["dent", "ent", "eye", "funin", "gakudo", "hub", "jidou", "kansen", "obgyn", "odekake", "ortho", "park", "ped", "pharm", "plastic", "search", "shokudo", "skin", "tel", "tel-kana", "yomi"]);{const _ov=openViewer;openViewer=function(id,title){const b=String(id).split(/[?#]/)[0],ng=(String(id).match(/[?&]g=([a-z]+)/)||[])[1];if(!READY_PAGES.has(b)||(b==="near"&&ng&&!NEAR_READY.has(ng))){const o=document.querySelector(".wiptoast");o&&o.remove();const t=document.createElement("div");t.className="wiptoast";t.textContent="「"+(title||"このページ")+"」は制作中だよ。もうしばらく待ってね";document.body.appendChild(t);setTimeout(()=>t.remove(),2600);return}return _ov(id,title)}}/*/ready-pages*/
@@ -6210,7 +6217,7 @@ async function lrSetup(){const box=$("#lrBox");if(!box)return;const ok=await lrC
   if(!ok&&!lrSetup.seen){lrSetup.seen=1;try{wTap("LINE登録：カードを見た（"+naviApp()+"）")}catch(e){}}}
 async function lrAfterSave(){const ok=await lrCheck();const st=$("#saveStatus");
   if(ok){const r=await naviMemberSend();if(r){st.textContent="登録しました";try{wTap("LINE登録：LINEで登録した")}catch(e){}}return}
-  st.textContent="このスマホに保存したよ。Wollyへの登録は上の［LINEで登録する］からしてね";
+  st.textContent="このスマホに保存したよ。Wollyへの登録は、上の［LINEで友だちになって登録］からしてね";
   const box=$("#lrBox");if(box){box.hidden=false;box.classList.remove("pulse");void box.offsetWidth;box.classList.add("pulse");box.scrollIntoView({behavior:"smooth",block:"center"})}}
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#lrGo")){try{wTap("LINE登録：ボタンを押した（"+naviApp()+"）")}catch(x){}}},true);
 /* マイページを開いたら用意する。LIFF から reg=1 で来たらマイページを開く */
@@ -6219,7 +6226,51 @@ document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#lr
   if(reg&&!/mypage/.test(location.hash))setTimeout(()=>{location.hash="#mypage"},400);
   addEventListener("hashchange",()=>{if(/mypage/.test(location.hash))lrSetup()});
   setTimeout(lrSetup,1200)})();
-/*/lr-js*/
+/*/lr-js*//*lk-js*/
+/* 12/03 中身は動いて見られる。押すと「LINEで友だちに」（scripts/line_peek.py） */
+/* 止めるのは「次のページへ行くもの」だけ（リンク・中のページ・習い事の一覧と各教室）。切りかえボタン・横スライドなどは動く */
+const LK_GO="a[href]:not([data-lf]),[data-view],[data-lgrid],[data-lgo],[data-room]";
+const LK_FREE=/^(news|anshin|near|kyubyo|byouji|hdent|sched|gomi|s-\d+)$/;
+function lkFree(kind){if(LK_FREE.test(kind||""))return true;const m=/^x-(\d+)$/.exec(kind||"");return !!(m&&typeof HEALTH!=="undefined"&&HEALTH[+m[1]]&&HEALTH[+m[1]].kyu)}
+/* LINEのログインありなら全部さわれる。LINEの中でまだ確かめている間は、とめない */
+function lkLocked(){if(typeof LR_LINE!=="undefined"&&LR_LINE===true)return false;if(/\bLine\//i.test(navigator.userAgent||""))return typeof LR_LINE!=="undefined"&&LR_LINE===false;return true}
+function lkUrl(go){const f=(typeof NAVI_FROM==="string"&&NAVI_FROM)||"";return "https://liff.line.me/2007823365-uKMWUp75?"+(f?"from="+encodeURIComponent(f)+"&":"")+(go?"go="+encodeURIComponent(go):"")}
+function lkDock(go,abs){const d=document.createElement("div");d.className="lk-dock"+(abs?" abs":"");
+  d.innerHTML=`<b>LINEで友だちになると<br>さわって見られるよ</b><p>Wollyの公式LINEと友だちになると、ぜんぶ無料。マイページの登録も消えないよ。</p><a class="lk-go" data-lkgo href="${lkUrl(go)}" rel="noopener">LINEで友だちになる</a>`;return d}
+function lkSeen(t){try{wTap("LINEで見る：カベを見た（"+String(t||"").slice(0,14)+"）")}catch(e){}}
+function lkPoke(dock){if(!dock)return;dock.classList.remove("pulse");void dock.offsetWidth;dock.classList.add("pulse");try{wTap("LINEで見る：中をさわった")}catch(e){}}
+/* 押せない（見るのはスクロールで自由）。ボタン・リンク・カードを押したら、LINEの案内をゆらす */
+function lkBlock(root,dock,allow){const h=e=>{if(!root.classList.contains("lk-on"))return;root.__lkT=Date.now();const t=e.target;if(!t.closest)return;
+    if(t.closest("[data-lkgo],.lk-dock"))return;if(allow&&t.closest(allow)){root.__lkT=0;return}
+    if(t.closest(LK_GO)){e.preventDefault();e.stopPropagation();e.stopImmediatePropagation&&e.stopImmediatePropagation();lkPoke(dock||root.__lkDockEl)}};
+  root.addEventListener("click",h,true);return h}
+function lkSheet(kind){const sh=$("#sheet");
+  /* ボタンから別のページへ進もうとしたとき（リンクでないもの）も、もどして案内をゆらす */
+  if(sh.classList.contains("lk-on")&&Date.now()-(sh.__lkT||0)<900&&!lkFree(kind)&&lkLocked()){sh.__lkT=0;setTimeout(()=>{history.back();setTimeout(()=>lkPoke(sh.__lkDockEl),350)},0)}
+  sh.classList.remove("lk-on");sh.querySelectorAll(":scope>.lk-dock").forEach(x=>x.remove());
+  if(lkFree(kind)||!lkLocked())return;
+  sh.classList.add("lk-on");const d=lkDock(kind);sh.appendChild(d);
+  if(!sh.__lkH)sh.__lkH=lkBlock(sh,null,"#sheetClose,#sheetBackBtn");
+  sh.__lkDockEl=d;const h=$("#sheetBody #sheetTitle");lkSeen(h?h.textContent:kind)}
+function lkViewer(id){const vb=$("#viewer .vbody");if(!vb)return;{const sh=$("#sheet");if(sh.classList.contains("lk-on")&&Date.now()-(sh.__lkT||0)<900&&!/^near(\?|$)/.test(id||"")){sh.__lkT=0;setTimeout(()=>{closeViewer();lkPoke(sh.__lkDockEl)},0);return}}vb.querySelectorAll(".lk-dock,.lk-cover").forEach(x=>x.remove());
+  if(/^near(\?|$)/.test(id||"")||!lkLocked())return;
+  const d=lkDock(typeof sheetKind==="string"&&sheetKind?sheetKind:"",true);vb.appendChild(d);
+  const f=$("#vFrame");const hook=()=>{try{const doc=f.contentDocument;if(!doc||doc.__lk)return;doc.__lk=1;
+      doc.addEventListener("click",e=>{const t=e.target;if(t.closest&&t.closest("a[href]:not([href^=\"#\"]),a[href=\"#\"][data-go],[data-view],[data-go]")){e.preventDefault();e.stopPropagation();lkPoke(d)}},true);
+      const pad=doc.createElement("div");pad.style.height="150px";doc.body&&doc.body.appendChild(pad)}catch(e){}};
+  f.addEventListener("load",hook);hook();
+  lkSeen($("#vTitle").textContent||id)}
+/* 習い事の一覧（大きいカード） */
+if(typeof openLessonGrid==="function"){const _olg=openLessonGrid;openLessonGrid=function(){const r=_olg.apply(this,arguments);
+  try{const ov=$("#rmOv"),card=ov&&ov.querySelector(".rm-card");if(card&&lkLocked()){ov.classList.add("lk-on");const d=lkDock("th-lesson");card.appendChild(d);lkBlock(ov,d,"[data-rmx]");lkSeen("習い事の一覧")}}catch(e){}return r}}
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-lkgo]")){try{wTap("LINEで見る：ボタンを押した（"+naviApp()+"）")}catch(x){}}},true);
+/* LINEで開いて ?go= があれば、そのカテゴリーを開く */
+(function(){const q=new URLSearchParams(location.search);let go=q.get("go")||"";
+  if(!go){try{go=new URLSearchParams((q.get("liff.state")||"").replace(/^[^?]*\?/,"")).get("go")||""}catch(e){}}
+  if(go&&typeof SHEETS!=="undefined"&&SHEETS.test(go))setTimeout(()=>{location.hash="#"+go},700)})();
+/* LINEのログインがわかったら、案内を外す */
+setTimeout(async()=>{try{await lrCheck();if(!lkLocked()){document.querySelectorAll(".lk-on").forEach(x=>x.classList.remove("lk-on"));document.querySelectorAll(".lk-dock").forEach(x=>x.remove())}}catch(e){}},300);
+/*/lk-js*/
 /*lv-js*/
 /* 通知の記録の中身：記録にあればそれ、なければいまのお知らせの一覧からさがす */
 function logFull(o){if(o.d)return o;let L=[];try{const r=kidNotices();L=r.concat(r.soft||[],r.reco||[])}catch(e){}
@@ -7693,8 +7744,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12031024").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12031024").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12031914").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12031914").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");

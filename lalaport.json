@@ -1,8 +1,32 @@
 {
- "updatedAt": "2026-12-03T10:25:17+09:00",
+ "updatedAt": "2026-12-03T19:14:21+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3709065,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709065.html",
+   "title": "2027年福袋予約開始",
+   "shop": "MEYER",
+   "cat": "福袋",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709065/image1.jpg",
+   "date": "2026-12-01",
+   "added": "2026-12-03T19:14:21+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3708718,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708718.html",
+   "title": "MEMBERS PRE SALE 開催！",
+   "shop": "RODEO CROWNS WIDE BOWL",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708718/image1.png",
+   "date": "2026-12-03",
+   "added": "2026-12-03T19:14:21+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3708207,
@@ -29,6 +53,18 @@
   },
   {
    "kind": "shop",
+   "id": 3707540,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707540.html",
+   "title": "【1FメガネのOWNDAYS】2本以上の同時購入でフレームが“半額”! 今年最後の「みんなメガネ割」開催",
+   "shop": "OWNDAYS",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707540/image1.jpg",
+   "date": "2026-12-03",
+   "added": "2026-12-03T19:14:21+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3707496,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707496.html",
    "title": "Xmas限定バリュアブルカード数量限定で登場♪",
@@ -49,6 +85,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707489/image1.png",
    "date": "2026-12-02",
    "added": "2026-12-02T20:51:45+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3707186,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707186.html",
+   "title": "ハンズクラブポイント10倍キャンペーン",
+   "shop": "ハンズ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707186/image1.jpg",
+   "date": "2026-12-03",
+   "added": "2026-12-03T19:14:21+09:00",
    "rank": 0
   },
   {
@@ -464,18 +512,6 @@
    "cat": "キャンペーン・セール",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3690680/image1.jpg",
    "date": "2026-11-15",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3690675,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3690675.html",
-   "title": "「Zoff BLACK FRIDAY」 対象商品が限定価格でお買い得!",
-   "shop": "Zoff",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3690675/image1.jpg",
-   "date": "2026-11-28",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1055,6 +1091,18 @@
   },
   {
    "kind": "shop",
+   "id": 3709400,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709400.html",
+   "title": "「VERY」にて、AZUL BY MOUSSYの掲載ページを毎月お届け。",
+   "shop": "AZUL BY MOUSSY",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709400/image1.jpg",
+   "date": "2026-12-03",
+   "added": "2026-12-03T19:14:21+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3708190,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708190.html",
    "title": "\"【ジャケットinでもOK！】 冬の通勤を快適にする”オフィスダウン”\"",
@@ -1063,6 +1111,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708190/image1.jpg",
    "date": "2026-12-02",
    "added": "2026-12-02T20:51:45+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3707870,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707870.html",
+   "title": "メンテナンス不要！Zoffのくもり止めレンズ",
+   "shop": "Zoff",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707870/image1.jpg",
+   "date": "2026-12-03",
+   "added": "2026-12-03T19:14:21+09:00",
    "rank": 2
   },
   {
@@ -1196,6 +1256,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702662/image1.jpg",
    "date": "2026-11-27",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3702213,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3702213.html",
+   "title": "雨にも、街にも、ちょうどいい一足。",
+   "shop": "クラークス",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702213/image1.jpg",
+   "date": "2026-11-26",
+   "added": "2026-12-03T19:14:21+09:00",
    "rank": 2
   },
   {
