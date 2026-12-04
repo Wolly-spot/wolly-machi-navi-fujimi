@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:30:00+09:00",
+ "updatedAt": "2026-12-04T19:15:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -286,18 +286,6 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "s-machouse-close",
-   "kind": "coupon",
-   "title": "イオンタウンふじみ野「Mac-House」閉店セール",
-   "desc": "閉店セール中。服をおトクに買うチャンス。",
-   "date": "2026-11",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/20/post-65973/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_5449.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "s-lalaport-shiroishi",
    "kind": "event",
    "title": "ららぽーと富士見に期間限定のお菓子店（〜12/9）",
@@ -428,6 +416,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/10/IMG_2468.jpeg",
    "ai": false,
    "added": "2026-12-04T08:30:00+09:00"
+  },
+  {
+   "id": "s-lalaport-pokeca-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見にポケカのお店（〜12/6）",
+   "desc": "1階でカード教室も無料だよ。小学生以下は先着の整理券制だから早めにね。",
+   "date": "2026-12-06",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360/image1.jpg",
+   "ai": false,
+   "added": "2026-12-04T19:15:00+09:00"
   }
  ],
  "news": [
@@ -557,8 +557,8 @@
    "date": "2026-12-07",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/work/news/2025-0326-sukepar-.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-skatepark.jpg",
+   "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
   {
