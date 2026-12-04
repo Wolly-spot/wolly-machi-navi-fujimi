@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:15:00+09:00",
+ "updatedAt": "2026-12-05T08:20:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -223,17 +223,17 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "e-lalaport-kenko-sleep",
-   "kind": "mall",
-   "title": "ららぽーとで健康イベント（12/6）",
-   "desc": "3市町合同だよ。AEDや心肺蘇生の体験もできるから寄ってみてね。",
-   "date": "2026-12-06",
+   "id": "e-binuma-kidsfes",
+   "kind": "free",
+   "title": "びん沼で親子の体験イベント（12/19・20）無料",
+   "desc": "ものづくりなどの体験ブースがあるよ。親子で遊びに行ってね。",
+   "date": "2026-12-19",
    "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975/image1.jpg",
+   "src": "さんたつ",
+   "url": "https://san-tatsu.jp/pressrelease/578027/",
+   "img": "https://prtimes.jp/img/96737/143/resize/d96737-143-f421dc0b989c2950c578-7.jpg",
    "ai": false,
-   "added": "2026-12-04T08:30:00+09:00"
+   "added": "2026-12-05T08:20:00+09:00"
   }
  ],
  "shops": [
@@ -346,18 +346,6 @@
    "added": "2026-11-29T19:20:00+09:00"
   },
   {
-   "id": "s-saikazen-aeon",
-   "kind": "open",
-   "title": "イオンタウンふじみ野に「菜果善」",
-   "desc": "11/11にオープンしたよ。お買い物のついでにのぞいてみてね。",
-   "date": "2026-11-11",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/12/saikazen/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3327-e1794464680976.jpeg",
-   "ai": false,
-   "added": "2026-11-30T09:00:00+09:00"
-  },
-  {
    "id": "s-lalaport-yamamochi",
    "kind": "event",
    "title": "和菓子「やま餅」が期間限定出店（〜12/6）",
@@ -406,18 +394,6 @@
    "added": "2026-12-04T08:30:00+09:00"
   },
   {
-   "id": "s-chocozap-mizuhodai",
-   "kind": "open",
-   "title": "「chocoZAP みずほ台二丁目」11/25オープン",
-   "desc": "東みずほ台の24時間ジムだよ。すきま時間に通えるね。",
-   "date": "2026-11-25",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/16/chocozapmizuhodai2cyoume-3/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/10/IMG_2468.jpeg",
-   "ai": false,
-   "added": "2026-12-04T08:30:00+09:00"
-  },
-  {
    "id": "s-lalaport-pokeca-popup",
    "kind": "event",
    "title": "ららぽーと富士見にポケカのお店（〜12/6）",
@@ -428,6 +404,30 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360/image1.jpg",
    "ai": false,
    "added": "2026-12-04T19:15:00+09:00"
+  },
+  {
+   "id": "s-cafe-materia",
+   "kind": "open",
+   "title": "西みずほ台に「cafe MATERIA」12/8プレオープン",
+   "desc": "みずほ台駅から歩いて5分くらい。12月は決まった日に開くよ。",
+   "date": "2026-12-08",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/05/cafemateria/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/B5E2DB6E-AC2B-4DCD-94EE-3E43CC5D0278.jpeg",
+   "ai": false,
+   "added": "2026-12-05T08:20:00+09:00"
+  },
+  {
+   "id": "s-manekiya-aeon",
+   "kind": "open",
+   "title": "イオンタウンふじみ野に「まねきや」12/15予定",
+   "desc": "買取専門店がオープンする予定だよ。",
+   "date": "2026-12-15",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/04/aeontown-4/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/5e508cd736a63d2cbdc6b3ca70ed21a9.jpg",
+   "ai": false,
+   "added": "2026-12-05T08:20:00+09:00"
   }
  ],
  "news": [
@@ -582,8 +582,8 @@
    "date": "2026-12-20",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/election/r8_miyosityotyosenkyo.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-chosenkyo.jpg",
+   "ai": true,
    "important": true,
    "added": "2026-12-03T08:30:00+09:00"
   },
