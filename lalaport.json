@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-04T08:15:50+09:00",
+ "updatedAt": "2026-12-04T12:18:48+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3709554,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709554.html",
+   "title": "話題の「ブレインスリープ ピロー」お取り扱いスタート",
+   "shop": "ハンズ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709554/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3709367,
@@ -89,6 +101,18 @@
   },
   {
    "kind": "shop",
+   "id": 3707196,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707196.html",
+   "title": "ハンズ2026年人気・おすすめアイテムをランキングでご紹介",
+   "shop": "ハンズ",
+   "cat": "チラシ情報",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707196/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3707186,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707186.html",
    "title": "ハンズクラブポイント10倍キャンペーン",
@@ -135,6 +159,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3706744/image1.jpg",
    "date": "2026-12-01",
    "added": "2026-12-02T16:20:55+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3706710,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3706710.html",
+   "title": "セカストウィーク開催！",
+   "shop": "セカンドストリート",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3706710/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
    "rank": 0
   },
   {
@@ -517,6 +553,18 @@
   },
   {
    "kind": "shop",
+   "id": 3690704,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3690704.html",
+   "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3690704/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3690680,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3690680.html",
    "title": "プレミアムハードレンズが期間限定で20%OFF！",
@@ -846,18 +894,6 @@
    "rank": 0
   },
   {
-   "kind": "info",
-   "id": 1548138,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/1548138.html",
-   "title": "グルメクーポン対象店舗のご案内",
-   "shop": "",
-   "cat": "施設のお知らせ",
-   "img": "",
-   "date": "2024-11-01",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
    "kind": "pickup",
    "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/2026120301",
@@ -1114,6 +1150,18 @@
    "rank": 2
   },
   {
+   "kind": "info",
+   "id": 3708552,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3708552.html",
+   "title": "年末年始の特殊営業店舗について",
+   "shop": "",
+   "cat": "施設のお知らせ",
+   "img": "",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
+   "rank": 2
+  },
+  {
    "kind": "shop",
    "id": 3708190,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708190.html",
@@ -1260,6 +1308,18 @@
   },
   {
    "kind": "shop",
+   "id": 3702689,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3702689.html",
+   "title": "HUNTER ITEM COLLECTION",
+   "shop": "LaLaport CLOSET",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702689/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3702662,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3702662.html",
    "title": "秋冬のおしゃれを楽しむアイテムが勢ぞろい‼",
@@ -1280,6 +1340,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702213/image1.jpg",
    "date": "2026-11-26",
    "added": "2026-12-03T19:14:21+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3702191,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3702191.html",
+   "title": "REGAL Happy Holidays ＆ BOOTEE 30th ANNIVERSARY",
+   "shop": "REGAL SHOES a.k.a",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702191/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-04T12:18:48+09:00",
    "rank": 2
   },
   {
