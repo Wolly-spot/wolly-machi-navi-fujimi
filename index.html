@@ -3128,7 +3128,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12050814";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12051821";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5511,7 +5511,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12050814");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12051821");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -6421,6 +6421,7 @@ function kqMoonAge(t){const S=29.530588853,p=((((t-Date.UTC(2000,0,6,18,14))/864
 function kqMoon(t){const [p]=kqMoonAge(t),r=50,c=Math.cos(2*Math.PI*p),rx=Math.abs(r*c).toFixed(1),wax=p<.5,gib=c<0;
   const d=p<.02||p>.98?"":`M0,-${r} A${r},${r} 0 0 ${wax?1:0} 0,${r} A${rx},${r} 0 0 ${wax?(gib?1:0):(gib?0:1)} 0,-${r}Z`;
   return `<svg class="kq-moon" viewBox="-56 -56 112 112" aria-hidden="true"><defs><radialGradient id="kqmg" cx=".38" cy=".38" r=".7"><stop offset="0" stop-color="#FFFDF0"/><stop offset=".7" stop-color="#F3EBC6"/><stop offset="1" stop-color="#E2D7A8"/></radialGradient></defs><circle r="${r}" fill="rgba(200,205,240,.16)"/>${d?`<path d="${d}" fill="url(#kqmg)"/>`:""}</svg>`}
+/*kqkey*/function kqKey(h){/* 12/05 アイコンの中の番号（id）だけちがうときは「同じ」とみなす＝作り直さない（ひらいたときに天気の枠がバンバン変わるのを止める） */return String(h).replace(/(id="|url\(#|href="#)([A-Za-z_-]*?)\d+/g,"$1$2")}/*/kqkey*/
 function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return;
   /* 11/26 天気と時間は、いつも「いま」（前は18時からあしたを出していた） */const now=new Date(),h=now.getHours(),eve=false,d=new Date(now);
   const k=ymd(d),day=`${d.getMonth()+1}月${d.getDate()}日（${WD[d.getDay()]}）`;
@@ -6467,9 +6468,9 @@ function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return
     const hi=w&&(w.th!=null?w.th:w.hi),gm=g&&g.length?`<span class="km-g">${g[0][1]} ${gtom?"あした ":""}${esc(g.map(x=>x[2]).join("・"))}</span>`:g?`<span>🗑️ ${gtom?"あしたは":""}ゴミなし</span>`:"",
       wk=(wn&&wn.k&&wn.k.length)?`<span class="km-w">${WARN_ICON[wn.k[0]]||"⚠️"} ${esc(WARN_N[wn.k[0]]||"注意報")}</span>`:"";
     const mh=`<div class="kesa-mini wt wt-${c} wb-${band}${cls}${c==="moon"?" kq-ph":""}${dawn?" kq-dawn":""}${dusk?" kq-dusk":""}"><span class="wt-fx"><i></i><i></i><i></i>${c==="moon"?kqMoon(now):""}</span><div class="km"><span class="km-i">${wi}</span><span class="km-t"><span>${eve?"あした ":""}${esc(wt)}${(()=>{const tn=kqNowT(k,hi,w&&(w.tl!=null?w.tl:w.lo));return tn!=null?` いま${tn}°`:""})()}</span>${gm}${kqMiniKn()}${kqMiniTr()}</span><button type="button" class="kq-fold km-open" data-kesa-fold aria-expanded="false" aria-label="ひらく">▼</button></div></div>`;
-    if(el.dataset.h===mh&&!el.hidden)return;el.dataset.h=mh;el.innerHTML=mh;el.hidden=false;const tl0=document.getElementById("wxTelop");if(tl0)tl0.classList.add("kesa-off");return}
+    if(el.dataset.h===kqKey(mh)&&!el.hidden)return;el.dataset.h=kqKey(mh);el.innerHTML=mh;el.hidden=false;const tl0=document.getElementById("wxTelop");if(tl0)tl0.classList.add("kesa-off");return}
   const html=`<div class="kesa-sq wt wt-${c} wb-${band}${cls}${c==="moon"?" kq-ph":""}${dawn?" kq-dawn":""}${dusk?" kq-dusk":""}"><span class="wt-fx"><i></i><i></i><i></i>${c==="moon"?kqMoon(now):""}</span><div class="kq"><p class="kq-top"><span class="kq-tag">${eve?"🌙 あした ":""}${day}</span><button type="button" class="kq-x" data-kesa-fold aria-expanded="true" aria-label="たたむ">✕</button></p>${tip&&wxh.indexOf('<p class="kq-cr">')>=0?wxh.replace('<p class="kq-cr">',tip+'<p class="kq-cr">'):wxh+tip}${gh}<div class="kq-chips">${ch}</div>${kqTrainRow()}${kqKnLine()}</div></div>`;
-  if(el.dataset.h===html&&!el.hidden)return;el.dataset.h=html;const _hs=el.querySelector(".kq-hrs"),_sl=_hs?_hs.scrollLeft:0;el.innerHTML=html;if(_sl){const n=el.querySelector(".kq-hrs");if(n)n.scrollLeft=_sl}
+  if(el.dataset.h===kqKey(html)&&!el.hidden)return;el.dataset.h=kqKey(html);const _hs=el.querySelector(".kq-hrs"),_sl=_hs?_hs.scrollLeft:0;el.innerHTML=html;if(_sl){const n=el.querySelector(".kq-hrs");if(n)n.scrollLeft=_sl}
   el.hidden=false;const tl=document.getElementById("wxTelop");if(tl)tl.classList.add("kesa-off");kqInitMeter()}
 /* ===== 11/26 朝・日中・夜の気温とスライドメーター ===== */
 /* 11/26 すぎた時間は、気象庁が実際に測った気温・湿度（アメダス さいたま 43241。3時間ごとのファイル、20分ごとに読みなおし） */
@@ -6688,7 +6689,7 @@ function chiikiRender(){const el=document.getElementById("chiikiCard");if(!el)re
   /* 11/26 今週のイベント・おトク情報（#feedEvents）をそのままカードの中へ。描き直すときは一度はずしてから戻す */
   /* 11/26 富士見・ふじみ野・三芳のお店情報（#feedShops）もイベントの下へ */
   const MV=[["feedEvents","ckEvSlot"],["feedShops","ckShSlot"]].map(([i,sl])=>[document.getElementById(i),sl]);
-  if(el.dataset.h!==html){MV.forEach(([x])=>{if(x&&el.contains(x))x.remove()});el.innerHTML=html;el.dataset.h=html;
+  if(el.dataset.h!==html){MV.forEach(([x])=>{if(x&&el.contains(x))x.remove()});el.innerHTML=html;el.dataset.h=kqKey(html);
     MV.forEach(([x,sl])=>{const slot=el.querySelector("#"+sl);if(x&&slot){x.classList.add("ck-s","ck-evs");slot.replaceWith(x)}})}
   el.hidden=false}
 [400,2600,7500].forEach(ms=>setTimeout(()=>{try{chiikiRender()}catch(e){console.warn(e)}},ms));
@@ -7747,8 +7748,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12050814").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12050814").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12051821").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12051821").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
