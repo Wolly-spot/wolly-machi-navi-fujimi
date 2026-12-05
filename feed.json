@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:20:00+09:00",
+ "updatedAt": "2026-12-05T20:20:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -64,19 +64,6 @@
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276.html",
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276/image1.jpg",
    "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-aeon-snowball",
-   "kind": "kids",
-   "title": "子どもだけの料理教室「スノーボール」（12/5）",
-   "desc": "4歳から。クリスマスのクッキー作り。2,200円・予約制。",
-   "date": "2026-12-05",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino-cotokoto/",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-snowball.jpg",
-   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -145,6 +132,19 @@
    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/event/muse-land.html"
   },
   {
+   "id": "e-sakuratown-xmasmarche",
+   "kind": "free",
+   "title": "サクラタウンのクリスマスマルシェ（12/12・13）",
+   "desc": "スタンプラリーや赤ちゃんミニマルシェは無料だよ。お買いものも楽しんでね",
+   "date": "2026-12-12",
+   "area": "所沢市",
+   "src": "ところざわサクラタウン",
+   "url": "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-sakuratown-xmasmarche.jpg",
+   "ai": true,
+   "added": "2026-12-05T20:20:00+09:00"
+  },
+  {
    "id": "e-dagashiya-fujimikko",
    "kind": "facility",
    "title": "だがしや ふじみっこ（12/13）",
@@ -197,6 +197,19 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
+   "id": "e-binuma-kidsfes",
+   "kind": "free",
+   "title": "びん沼で親子の体験イベント（12/19・20）無料",
+   "desc": "ものづくりなどの体験ブースがあるよ。親子で遊びに行ってね。",
+   "date": "2026-12-19",
+   "area": "富士見市",
+   "src": "さんたつ",
+   "url": "https://san-tatsu.jp/pressrelease/578027/",
+   "img": "https://prtimes.jp/img/96737/143/resize/d96737-143-f421dc0b989c2950c578-7.jpg",
+   "ai": false,
+   "added": "2026-12-05T08:20:00+09:00"
+  },
+  {
    "id": "e-fujimi-undokai",
    "kind": "kids",
    "title": "巨大ジェンガの運動会（12/20）無料 〆12/9",
@@ -221,19 +234,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-binuma-kidsfes",
-   "kind": "free",
-   "title": "びん沼で親子の体験イベント（12/19・20）無料",
-   "desc": "ものづくりなどの体験ブースがあるよ。親子で遊びに行ってね。",
-   "date": "2026-12-19",
-   "area": "富士見市",
-   "src": "さんたつ",
-   "url": "https://san-tatsu.jp/pressrelease/578027/",
-   "img": "https://prtimes.jp/img/96737/143/resize/d96737-143-f421dc0b989c2950c578-7.jpg",
-   "ai": false,
-   "added": "2026-12-05T08:20:00+09:00"
   }
  ],
  "shops": [
