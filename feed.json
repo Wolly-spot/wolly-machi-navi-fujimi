@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:20:00+09:00",
+ "updatedAt": "2026-12-06T08:12:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -310,18 +310,6 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "s-miyoshi-yasaiichi",
-   "kind": "info",
-   "title": "三芳町の「土曜やさい市」が販売再開",
-   "desc": "みよしっ子野菜の会の、とれたて野菜の市だよ。",
-   "date": "2026-11",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/work/news/miyoshiyasaiichi.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-miyoshi-yasaiichi.jpg",
-   "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "s-jomonkaishin",
    "kind": "info",
    "title": "富士見の地酒「縄文海進」12/16発売",
@@ -428,6 +416,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/5e508cd736a63d2cbdc6b3ca70ed21a9.jpg",
    "ai": false,
    "added": "2026-12-05T08:20:00+09:00"
+  },
+  {
+   "id": "s-yanagishita-2026",
+   "kind": "info",
+   "title": "難波田城公園のとなり「柳した」営業スタート",
+   "desc": "土日のランチ営業が始まったよ。公園のモミジ散歩のあとに寄ってみてね。",
+   "date": "2026-12-05",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/06/nanbatajyoukouen-4/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3927.jpeg",
+   "ai": false,
+   "added": "2026-12-06T08:12:00+09:00"
   }
  ],
  "news": [
@@ -595,8 +595,8 @@
    "date": "2027-02-01",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/town/yakuba/261130_kaityoujikantansyuku.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-madoguchi.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-03T08:30:00+09:00"
   },
