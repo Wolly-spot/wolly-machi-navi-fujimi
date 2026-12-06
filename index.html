@@ -1418,7 +1418,7 @@ body.spn-open{overflow:hidden}
 .rm-card:has(.wa-pop) .rm-close{display:none!important}.rm-card:has(.wa-pop){padding-top:44px}
 .wa-l{display:grid;gap:6px;width:100%;margin-top:4px}.wa-go{display:flex;align-items:center;gap:8px;padding:9px 11px;border-radius:14px;text-decoration:none;color:#2C2866;font-size:13.5px;font-weight:800;background:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1.5px #E3DDF5}.wa-go svg{width:24px;height:24px}.wa-go span{flex:1}.wa-go i{font-style:normal;color:#7B3BFF}
 /*/wguide-css*//*hlchip-css*/
-.hl-row{display:flex;align-items:center;flex-wrap:nowrap;gap:8px}.hl-row h1{min-width:0}
+.hl-row{display:flex;align-items:center;flex-wrap:nowrap;gap:8px}.hl-row .hl-wg{margin-left:clamp(10px,6vw,32px)}.hl-row h1{min-width:0}
 .hl-wg{flex:none;display:grid;align-content:center;justify-items:center;height:2.1em;min-height:30px;padding:0 9px;border-radius:12px;font:inherit;font-size:10.5px;font-weight:900;line-height:1.2;color:#5A5AEF;cursor:pointer;white-space:nowrap;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#7B3BFF,#0094FF) border-box;border:1.5px solid transparent;box-shadow:0 6px 14px -10px #7B3BFF}
 .hl-wg span{display:block}
 .hl-wg[aria-expanded="true"]{color:#fff;background:linear-gradient(100deg,#7B3BFF,#0094FF) border-box}
@@ -2729,7 +2729,7 @@ body *{overscroll-behavior-x:contain}
 /* 12/06 親の入口（scripts/oya_first.py） */
 .oya{margin:14px 0 4px}.oya-h{margin:0 0 8px;font:500 15px/1.4 var(--f-display);color:var(--ink)}
 .oya-g{display:grid;gap:8px}
-.oya-b{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;box-shadow:0 6px 18px -14px rgba(30,30,90,.5);min-height:52px;box-sizing:border-box}
+.oya-b{display:flex;align-items:center;gap:12px;padding:6px 2px;border-radius:16px;background:none;border:0;color:var(--ink);text-decoration:none;box-shadow:none;min-height:52px;box-sizing:border-box}
 .oya-b:active{transform:scale(.985)}
 .oya-b i{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:21px;background:var(--ob,#ECECFF)}
 .oya-b span{flex:1;min-width:0}.oya-b b{display:block;font-size:15px;line-height:1.35}.oya-b small{display:block;font-size:12px;color:var(--muted);margin-top:1px}
@@ -3213,7 +3213,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12061913";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12070815";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5596,7 +5596,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12061913");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12070815");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -6507,7 +6507,7 @@ function kqMoon(t){const [p]=kqMoonAge(t),r=50,c=Math.cos(2*Math.PI*p),rx=Math.a
   const d=p<.02||p>.98?"":`M0,-${r} A${r},${r} 0 0 ${wax?1:0} 0,${r} A${rx},${r} 0 0 ${wax?(gib?1:0):(gib?0:1)} 0,-${r}Z`;
   return `<svg class="kq-moon" viewBox="-56 -56 112 112" aria-hidden="true"><defs><radialGradient id="kqmg" cx=".38" cy=".38" r=".7"><stop offset="0" stop-color="#FFFDF0"/><stop offset=".7" stop-color="#F3EBC6"/><stop offset="1" stop-color="#E2D7A8"/></radialGradient></defs><circle r="${r}" fill="rgba(200,205,240,.16)"/>${d?`<path d="${d}" fill="url(#kqmg)"/>`:""}</svg>`}
 /*kqkey*/function kqKey(h){/* 12/05 アイコンの中の番号（id）だけちがうときは「同じ」とみなす＝作り直さない（ひらいたときに天気の枠がバンバン変わるのを止める） */return String(h).replace(/(id="|url\(#|href="#)([A-Za-z_-]*?)\d+/g,"$1$2")}/*/kqkey*/
-function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return;
+/*kfold*/try{LS.set("wolly.kesafold",1)}catch(e){}/*/kfold*/function kesaRender(){const el=document.getElementById("kesaCard");if(!el)return;
   /* 11/26 天気と時間は、いつも「いま」（前は18時からあしたを出していた） */const now=new Date(),h=now.getHours(),eve=false,d=new Date(now);
   const k=ymd(d),day=`${d.getMonth()+1}月${d.getDate()}日（${WD[d.getDay()]}）`;
   const ttl=eve?"🌙 あしたのじゅんび":h<12?"🌅 けさの3秒":"🕒 きょうの3秒",tn=h+now.getMinutes()/60,sr=kqSunrise(now),ss=kqSunrise(now,true),dawn=tn>=sr-.5&&tn<Math.max(6.5,sr+.5),dusk=tn>=ss-.75&&tn<ss+.33,band=(tn>=ss+.33||tn<sr-.5)?"night":h<12?"am":"pm",wb=band==="night"?(h<12?"mn":"night"):band;
@@ -7247,7 +7247,7 @@ const oyaQ=v=>v==null||v===""?`<span class="lc-q">要確認</span>`:esc(v).repla
 /* 1. ホームのいちばん上：やりたいこと3つ（行き先は今までのページ） */
 function oyaNav(){const n=$("#oyaNav");if(!n)return;if(!OYA_ON){n.hidden=true;return}
   n.innerHTML=`<div class="oya-g">
-   <a class="oya-b o1" href="#th-park"><i aria-hidden="true">🌳</i><span><b>今週末、子どもと行く場所を探す</b><small>公園・おでかけ</small></span><em aria-hidden="true">›</em></a>
+   <a class="oya-b o1" href="#th-park"><i aria-hidden="true">🌳</i><span><b>週末、こどもとどこ行く〜</b><small>公園・おでかけ</small></span><em aria-hidden="true">›</em></a>
    <a class="oya-b o2" href="#th-lesson"><i aria-hidden="true">🤸</i><span><b>年齢と曜日で習い事を探す</b><small>習い事</small></span><em aria-hidden="true">›</em></a>
    <a class="oya-b o3" href="#oya-tsuchi"><i aria-hidden="true">🔔</i><span><b>うちの子に関係ある締切を知る</b><small>お知らせの見本・設定</small></span><em aria-hidden="true">›</em></a></div>`;
   n.hidden=false}
@@ -8092,8 +8092,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12061913").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12061913").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12070815").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12070815").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");

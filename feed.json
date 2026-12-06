@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:15:00+09:00",
+ "updatedAt": "2026-12-07T19:00:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -195,6 +195,32 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
+  },
+  {
+   "id": "e-aeon-santa-1219",
+   "kind": "mall",
+   "title": "サンタさんと撮影会（12/19）無料",
+   "desc": "イオンタウンふじみ野にサンタが来るよ。撮影券は当日先着25組だよ。",
+   "date": "2026-12-19",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023080",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-santa-1219.jpg",
+   "ai": true,
+   "added": "2026-12-07T19:00:00+09:00"
+  },
+  {
+   "id": "e-aeon-snowdome-1220",
+   "kind": "kids",
+   "title": "スノードームを作ろう（12/20）",
+   "desc": "キラキラのスノードーム作りだよ。お買い物レシートで参加、先着80名だよ。",
+   "date": "2026-12-20",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=022936",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-07T19:00:00+09:00"
   }
  ],
  "shops": [
@@ -295,18 +321,6 @@
    "added": "2026-11-29T19:20:00+09:00"
   },
   {
-   "id": "s-lalaport-yamamochi",
-   "kind": "event",
-   "title": "和菓子「やま餅」が期間限定出店（〜12/6）",
-   "desc": "ららぽーと富士見に和菓子のお店が来てるよ。おやつにどうぞ。",
-   "date": "2026-12-06",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696348.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696348/image1.jpg",
-   "ai": false,
-   "added": "2026-11-30T09:00:00+09:00"
-  },
-  {
    "id": "s-fujimino-usagihouse",
    "kind": "info",
    "title": "上福岡の「ふじみ野うさぎハウス」",
@@ -343,18 +357,6 @@
    "added": "2026-12-04T08:30:00+09:00"
   },
   {
-   "id": "s-lalaport-pokeca-popup",
-   "kind": "event",
-   "title": "ららぽーと富士見にポケカのお店（〜12/6）",
-   "desc": "1階でカード教室も無料だよ。小学生以下は先着の整理券制だから早めにね。",
-   "date": "2026-12-06",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3616360/image1.jpg",
-   "ai": false,
-   "added": "2026-12-04T19:15:00+09:00"
-  },
-  {
    "id": "s-cafe-materia",
    "kind": "open",
    "title": "西みずほ台に「cafe MATERIA」12/8プレオープン",
@@ -389,6 +391,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3927.jpeg",
    "ai": false,
    "added": "2026-12-06T08:12:00+09:00"
+  },
+  {
+   "id": "s-avail-vivamall-oi",
+   "kind": "open",
+   "title": "ビバモール埼玉大井に「アベイル」12/16",
+   "desc": "服や雑貨のアベイルが12/16にオープンするよ。",
+   "date": "2026-12-16",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/07/avail-2/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/DSC_8669.jpg",
+   "ai": false,
+   "added": "2026-12-07T19:00:00+09:00"
   }
  ],
  "news": [
@@ -560,6 +574,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-04T08:30:00+09:00"
+  },
+  {
+   "id": "n-miyoshi-miyobus-anketo",
+   "kind": "mama",
+   "title": "MIYOバスのアンケート 〆12/21",
+   "desc": "三芳町のMIYOバスについての声を集めているよ。ネットでも答えられるよ。",
+   "date": "2026-12-21",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/town/keikaku/miyobus-anketo2026.html",
+   "important": false,
+   "img": "",
+   "ai": false,
+   "added": "2026-12-07T19:00:00+09:00"
   }
  ]
 }
