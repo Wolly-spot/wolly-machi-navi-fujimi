@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:13:30+09:00",
+ "updatedAt": "2026-12-06T19:14:00+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -401,19 +401,6 @@
    "cat": "限定",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3703282/image1.jpg",
    "date": "2026-11-28",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
-   "id": 3702975,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975.html",
-   "title": "【富士見市健康増進センター主催】睡眠キャンペーン",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/6(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3702975/image1.jpg",
-   "date": "",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1054,19 +1041,6 @@
    "rank": 0
   },
   {
-   "kind": "event",
-   "id": 3701276,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701276.html",
-   "title": "リカちゃんおしゃれパーティー リカちゃんと一緒に、おしゃれな世界を楽しもう！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/5(土)～12/6(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3701276/image1.jpg",
-   "date": "",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
    "kind": "shop",
    "id": 3700401,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3700401.html",
@@ -1286,6 +1260,18 @@
    "rank": 1
   },
   {
+   "kind": "shop",
+   "id": 3711507,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711507.html",
+   "title": "Disney Cupsule Collection販売決定！",
+   "shop": "TAKEO KIKUCHI",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3711507/image1.jpg",
+   "date": "2026-12-01",
+   "added": "2026-12-06T19:14:00+09:00",
+   "rank": 2
+  },
+  {
    "kind": "event",
    "id": 3711459,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3711459.html",
@@ -1368,19 +1354,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707870/image1.jpg",
    "date": "2026-12-03",
    "added": "2026-12-03T19:14:21+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "event",
-   "id": 3706918,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706918.html",
-   "title": "スマイルゼミ体験会を開催！",
-   "shop": "",
-   "cat": "おすすめ",
-   "period": "2026/12/5(土)～12/6(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3706918/image1.jpg",
-   "date": "",
-   "added": "2026-12-03T08:14:58+09:00",
    "rank": 2
   },
   {
