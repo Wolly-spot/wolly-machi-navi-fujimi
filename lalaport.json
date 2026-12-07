@@ -1,8 +1,44 @@
 {
- "updatedAt": "2026-12-07T09:32:56+09:00",
+ "updatedAt": "2026-12-07T20:46:51+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3712530,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712530.html",
+   "title": "年末年始の憩いに、人気のお茶のセットを。",
+   "shop": "ルピシア",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712530/image1.jpg",
+   "date": "2026-12-07",
+   "added": "2026-12-07T20:46:51+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3712262,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712262.html",
+   "title": "【クリスマス限定】《Xmasホワイトクランチ》新登場！赤いリンゴアメにホワイトチョコとサクサクのクランチを重ねました",
+   "shop": "林檎堂",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712262/image1.jpg",
+   "date": "2026-12-07",
+   "added": "2026-12-07T20:46:51+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3711261,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711261.html",
+   "title": "Apple Watchのホリデーキャンペーン開催！",
+   "shop": "C smart",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3711261/image1.jpg",
+   "date": "2026-12-07",
+   "added": "2026-12-07T20:46:51+09:00",
+   "rank": 0
+  },
   {
    "kind": "event",
    "id": 3711067,
@@ -993,6 +1029,18 @@
   },
   {
    "kind": "shop",
+   "id": 3709571,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709571.html",
+   "title": "【モンチッチ×ピンクラテ】",
+   "shop": "PINK-latte",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709571/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-07T20:46:51+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
    "id": 3700401,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3700401.html",
    "title": "【2026/11/27(金)-12/25(金)】出産準備おまとめフェア",
@@ -1196,6 +1244,18 @@
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3712509,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712509.html",
+   "title": "SESAME STREETコラボ✨",
+   "shop": "RODEO CROWNS WIDE BOWL",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712509/image1.jpg",
+   "date": "2026-12-07",
+   "added": "2026-12-07T20:46:51+09:00",
+   "rank": 2
   },
   {
    "kind": "shop",
@@ -2146,6 +2206,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3260400/image1.jpg",
    "date": "2026-12-11",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
+   "id": 3243321,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3243321.html",
+   "title": "【株式会社丸広百貨店 川越店主催】中学校 制服ご注文承り会",
+   "shop": "",
+   "cat": "お知らせ",
+   "period": "2026/12/17(木),2026/12/18(金),2026/12/19(土),2026/12/20(日),2027/1/15(金),2027/1/16(土),2027/1/17(日),2027/1/22(金),2027/1/23(土),2027/1/24(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3243321/image1_1.jpg",
+   "date": "",
+   "added": "2026-12-07T20:46:51+09:00",
    "rank": 2
   },
   {

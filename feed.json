@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T19:00:00+09:00",
+ "updatedAt": "2026-12-07T20:30:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -584,8 +584,8 @@
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/town/keikaku/miyobus-anketo2026.html",
    "important": false,
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-miyobus-anketo.jpg",
+   "ai": true,
    "added": "2026-12-07T19:00:00+09:00"
   }
  ]
