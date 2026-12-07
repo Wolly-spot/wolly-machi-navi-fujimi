@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T20:30:00+09:00",
+ "updatedAt": "2026-12-08T08:20:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -403,6 +403,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/DSC_8669.jpg",
    "ai": false,
    "added": "2026-12-07T19:00:00+09:00"
+  },
+  {
+   "id": "s-machouse-aeon-close",
+   "kind": "info",
+   "title": "イオンタウンふじみ野のマックハウス 1/17閉店",
+   "desc": "川越的場の店に一つになるよ。冬服を買うなら早めにね。",
+   "date": "2027-01-17",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/08/machouseaeontownfujimino/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4082.jpeg",
+   "ai": false,
+   "added": "2026-12-08T08:20:00+09:00"
   }
  ],
  "news": [
@@ -507,19 +519,6 @@
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/bunka_sportsshinkoka/bunkashinkogakari/artfesta/202601240125_1/17441.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-artfesta-ws.jpg",
-   "ai": true,
-   "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-miyoshi-skatepark",
-   "kind": "kids",
-   "important": false,
-   "title": "役場のスケートパーク 12/7はお休み",
-   "desc": "三芳町役場の無料のスケートパーク。年末年始もお休みだよ。",
-   "date": "2026-12-07",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/work/news/2025-0326-sukepar-.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-skatepark.jpg",
    "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
