@@ -218,8 +218,8 @@
    "area": "ふじみ野市",
    "src": "イオンタウンふじみ野",
    "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=022936",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-snowdome-1220.jpg",
+   "ai": true,
    "added": "2026-12-07T19:00:00+09:00"
   }
  ],
