@@ -1,45 +1,6 @@
 {
- "updatedAt": "2026-12-08T19:20:00+09:00",
+ "updatedAt": "2026-12-09T19:20:00+09:00",
  "events": [
-  {
-   "id": "e-tsuruse-nazotoki5",
-   "kind": "free",
-   "title": "鶴瀬駅西口の街歩き謎解き（〜1/11）無料",
-   "desc": "第5弾「街に残された謎の伝言」。親子で歩いて解こう。",
-   "date": "2026-11-22",
-   "area": "富士見市",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/23/tsurusenazotoki-3/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2025/10/IMG_9769.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-lalaport-doraemon",
-   "kind": "mall",
-   "title": "ドラえもんのクリスマス（11/30〜12/25）",
-   "desc": "ららぽーとでドラえもんのクリスマス企画。プレゼントの応募も。",
-   "date": "2026-11-30",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-lalaport-illumi2026",
-   "kind": "mall",
-   "title": "ららぽーと富士見のイルミネーション（〜1/31）",
-   "desc": "冬のキラキラが始まったよ。お買い物のついでに親子で見に行ってみてね。",
-   "date": "2026-11-30",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658/image1.png",
-   "ai": false,
-   "added": "2026-11-30T19:40:00+09:00"
-  },
   {
    "id": "e-lalaport-2000pt",
    "kind": "point",
@@ -234,6 +195,45 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511/image1.jpg",
    "ai": false,
    "added": "2026-12-08T19:20:00+09:00"
+  },
+  {
+   "id": "e-lalaport-puyo-u15",
+   "kind": "mall",
+   "title": "ぷよぷよeスポーツ大会（12/12・13）無料",
+   "desc": "15歳以下の大会と、だれでもできるチャレンジがあるよ。当日受付してね。",
+   "date": "2026-12-12",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706075.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706075/image1.jpg",
+   "ai": false,
+   "added": "2026-12-09T19:20:00+09:00"
+  },
+  {
+   "id": "e-lalaport-shodo-ws",
+   "kind": "free",
+   "title": "書道で缶バッジ作り（12/12・13）無料",
+   "desc": "好きな字を筆で書いて、缶バッジや羽子板にできるよ。18歳未満が対象。",
+   "date": "2026-12-12",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3711036.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3711036/image1.jpg",
+   "ai": false,
+   "added": "2026-12-09T19:20:00+09:00"
+  },
+  {
+   "id": "e-fujimi-lecture-concert",
+   "kind": "facility",
+   "title": "親子OKのクラシック演奏会（12/13）無料",
+   "desc": "赤ちゃんの声も大丈夫な演奏会だよ。申込みなしで先着100人。",
+   "date": "2026-12-13",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/lecture-c.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-lecture-concert.jpg",
+   "ai": true,
+   "added": "2026-12-09T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -458,19 +458,6 @@
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
-   "id": "n-fujimi-kazei-konbini",
-   "kind": "mama",
-   "title": "課税証明書がコンビニでとれるように",
-   "desc": "富士見市。保育園の書類などで使う証明書もコンビニで。",
-   "date": "2026-11-16",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/07zeikin/kakushu_shomei/kazei_konbini.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
-   "important": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "n-fujimi-oshogatsu",
    "kind": "mama",
    "title": "手作りのお正月飾り講座（12/23・24）",
@@ -599,6 +586,32 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-miyobus-anketo.jpg",
    "ai": true,
    "added": "2026-12-07T19:00:00+09:00"
+  },
+  {
+   "id": "n-fujiminoeki-homedoor",
+   "kind": "safety",
+   "title": "ふじみ野駅にホームドア（1/29〜順に）",
+   "desc": "ホームの安全がアップするよ。使えるようになるのは来年1/29から順番に。",
+   "date": "2027-01-29",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/09/fujiminoekidoor/",
+   "important": false,
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4108.jpeg",
+   "ai": false,
+   "added": "2026-12-09T19:20:00+09:00"
+  },
+  {
+   "id": "n-fujimino-nenmatsu-kyujitsu",
+   "kind": "mama",
+   "title": "ふじみ野市 年末年始の休みと急患診療",
+   "desc": "公共施設のお休みや、年末年始に診てもらえる所をまとめてあるよ。",
+   "date": "2026-12-29",
+   "src": "ふじみ野市",
+   "url": "https://www.city.fujimino.saitama.jp/shinojoho/shisetsuannai/16093.html",
+   "important": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-nenmatsu-kyujitsu.jpg",
+   "ai": true,
+   "added": "2026-12-09T19:20:00+09:00"
   }
  ]
 }
