@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T14:25:59+09:00",
+ "updatedAt": "2026-12-08T19:13:45+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1245,6 +1245,18 @@
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3713804,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713804.html",
+   "title": "FREE GIFTBAG CAMPAIGN",
+   "shop": "HUF",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713804/image1.jpg",
+   "date": "2026-12-08",
+   "added": "2026-12-08T19:13:45+09:00",
+   "rank": 2
   },
   {
    "kind": "shop",

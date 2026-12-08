@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:20:00+09:00",
+ "updatedAt": "2026-12-08T19:20:00+09:00",
  "events": [
   {
    "id": "e-tsuruse-nazotoki5",
@@ -221,6 +221,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-snowdome-1220.jpg",
    "ai": true,
    "added": "2026-12-07T19:00:00+09:00"
+  },
+  {
+   "id": "e-lalaport-gap-ornament",
+   "kind": "kids",
+   "title": "Gapでフェルトのオーナメント作り（12/12〜）",
+   "desc": "3〜10歳の親子向けだよ。予約制で会員限定、12/12・13・19・20にあるよ。",
+   "date": "2026-12-12",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511/image1.jpg",
+   "ai": false,
+   "added": "2026-12-08T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -281,18 +294,6 @@
    "src": "ららぽーと富士見",
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696361.html",
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696361/image1.jpg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "s-lalaport-pressbutter",
-   "kind": "event",
-   "title": "PRESS BUTTER SANDが期間限定出店（〜12/8）",
-   "desc": "2層のバターサンドで人気のお店。ららぽーと富士見。",
-   "date": "2026-12-08",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3686237.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -415,6 +416,18 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4082.jpeg",
    "ai": false,
    "added": "2026-12-08T08:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-pecora-car",
+   "kind": "event",
+   "title": "ららぽーと富士見にピザとパスタのキッチンカー",
+   "desc": "「PECORA」が特別出店するよ。12/12・13・19・20にも来るよ。",
+   "date": "2026-12-12",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
+   "ai": false,
+   "added": "2026-12-08T19:20:00+09:00"
   }
  ],
  "news": [
