@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-09T08:14:20+09:00",
+ "updatedAt": "2026-12-09T19:14:07+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3714250,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714250.html",
+   "title": "Threec Christmas Fair",
+   "shop": "THREEC",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714250/image1.jpg",
+   "date": "2026-12-08",
+   "added": "2026-12-09T19:14:07+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3712530,
