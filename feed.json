@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:12:00+09:00",
+ "updatedAt": "2026-12-10T08:50:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -13,19 +13,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-lalaport-2000pt.jpg",
    "ai": true,
    "added": "2026-11-30T19:40:00+09:00"
-  },
-  {
-   "id": "e-aeon-payday",
-   "kind": "point",
-   "title": "イオンペイデー（毎月10日・12/10）",
-   "desc": "毎月10日は、イオンタウンふじみ野だけのおトクな日。くわしくはページで。",
-   "date": "2026-12-10",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=016636",
-   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/05e6b829.png",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
   },
   {
    "id": "e-nanbata-hataori",
@@ -132,19 +119,6 @@
    "added": "2026-12-05T08:20:00+09:00"
   },
   {
-   "id": "e-fujimi-undokai",
-   "kind": "kids",
-   "title": "巨大ジェンガの運動会（12/20）無料 〆12/9",
-   "desc": "市内の小学生20人。巨大オセロにも挑戦！ふじみ野交流センター。",
-   "date": "2026-12-20",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/koumokubetsu/2017-1208-1638-97/soudanin24boshuu.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-undokai.jpg",
-   "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "e-miyoshi-nyugaku-r9",
    "kind": "deadline",
    "title": "入学準備のお金の申しこみ 〆12/25",
@@ -234,6 +208,32 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-lecture-concert.jpg",
    "ai": true,
    "added": "2026-12-09T19:20:00+09:00"
+  },
+  {
+   "id": "e-handmade-kamifukuoka-1212",
+   "kind": "free",
+   "title": "上福岡駅前で手作りマルシェ（12/12）",
+   "desc": "55ブース以上の手作り作品やお菓子が並ぶよ。ワークショップもあるから親子でどうぞ。",
+   "date": "2026-12-12",
+   "area": "ふじみ野市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/10/handmadefesta-3/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3490-1.jpeg",
+   "ai": false,
+   "added": "2026-12-10T08:50:00+09:00"
+  },
+  {
+   "id": "e-lalaport-illumination-2026",
+   "kind": "mall",
+   "title": "ららぽーと富士見のイルミネーション",
+   "desc": "屋外広場のツリーが16:30〜22:00に光るよ。1/31まで、お買い物ついでにどうぞ。",
+   "date": "2026-11-30",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658/image1.png",
+   "ai": false,
+   "added": "2026-12-10T08:50:00+09:00"
   }
  ],
  "shops": [
@@ -282,18 +282,6 @@
    "src": "号外NET 富士見市・ふじみ野市",
    "url": "https://fujimi-fujimino.goguynet.jp/2026/11/22/sevenelevenfujimitsurusenishi2cyoume/",
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3567.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "s-lalaport-shiroishi",
-   "kind": "event",
-   "title": "ららぽーと富士見に期間限定のお菓子店（〜12/9）",
-   "desc": "「しろいし洋菓子店」とナッツ菓子の「caica」。",
-   "date": "2026-12-09",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696361.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3696361/image1.jpg",
    "ai": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -428,6 +416,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
    "ai": false,
    "added": "2026-12-08T19:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-bonobono-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見に「ぼのぼの」のPOP UP（12/18〜）",
+   "desc": "2Fキッズテラスにポーチや雑貨が並ぶよ。12/27まで。",
+   "date": "2026-12-18",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406/image1.png",
+   "ai": false,
+   "added": "2026-12-10T08:50:00+09:00"
   }
  ],
  "news": [
