@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:06:31+09:00",
+ "updatedAt": "2026-12-10T10:27:56+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -25,6 +25,30 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714237/image1.jpg",
    "date": "2026-12-10",
    "added": "2026-12-10T08:37:23+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3713591,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713591.html",
+   "title": "ReD Holiday Canmpaign 2026",
+   "shop": "ReD",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713591/image1.jpg",
+   "date": "2026-12-10",
+   "added": "2026-12-10T10:27:56+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3713579,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713579.html",
+   "title": "一年分の、おつかれさまを。​ ReDから、心あたたまるギフトをご提案。",
+   "shop": "ReD",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713579/image1.jpg",
+   "date": "2026-12-10",
+   "added": "2026-12-10T10:27:56+09:00",
    "rank": 0
   },
   {
