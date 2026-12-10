@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:50:00+09:00",
+ "updatedAt": "2026-12-10T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -89,19 +89,6 @@
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/lifescenekarasagasu/nyuen_nyugaku/12636.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimino-nyugaku-r9.jpg",
-   "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-fujimi-oyatsu",
-   "kind": "kids",
-   "title": "親子でおやつ教室＆歯の話（12/19）〆12/10",
-   "desc": "小学生と保護者8組。クッキー作りと歯みがき指導。1組500円。",
-   "date": "2026-12-19",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kenko_fukushi_iryo/02kenkou/syokuiku/syokuikusuisin/R8-eidaioyatu.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-oyatsu.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -234,6 +221,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658/image1.png",
    "ai": false,
    "added": "2026-12-10T08:50:00+09:00"
+  },
+  {
+   "id": "e-lalaport-haniwa-zoo",
+   "kind": "mall",
+   "title": "本物のはにわ動物園（12/18〜20）",
+   "desc": "県内で見つかった動物のはにわが見られるよ。フォトスポットとスタンプもあるよ。",
+   "date": "2026-12-18",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715560.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715560/image1.jpg",
+   "ai": false,
+   "added": "2026-12-10T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -293,8 +293,8 @@
    "date": "2026-12-16",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/03bussan/2013-1210-1234-127.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-jomonkaishin.jpg",
+   "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
   },
   {
@@ -308,18 +308,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/24970066_m.jpg",
    "ai": false,
    "added": "2026-11-29T19:20:00+09:00"
-  },
-  {
-   "id": "s-fujimino-usagihouse",
-   "kind": "info",
-   "title": "上福岡の「ふじみ野うさぎハウス」",
-   "desc": "うさぎ専門の保護施設だよ。ふれあいから新しい家族さがしまで紹介されてるよ。",
-   "date": "2026-12-01",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/01/fujiminousagihouse/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3465-1.jpeg",
-   "ai": false,
-   "added": "2026-12-01T08:12:00+09:00"
   },
   {
    "id": "s-lalaport-gap-popup",
@@ -428,6 +416,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406/image1.png",
    "ai": false,
    "added": "2026-12-10T08:50:00+09:00"
+  },
+  {
+   "id": "s-lalaport-lindt-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見にリンツのPOP UP（〜12/25）",
+   "desc": "1F無印良品の前だよ。好きな味を選べる量り売りもあるよ。",
+   "date": "2026-12-25",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872/image1.jpg",
+   "ai": false,
+   "added": "2026-12-10T19:20:00+09:00"
   }
  ],
  "news": [
@@ -452,21 +452,8 @@
    "date": "2026-11-27",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
-   "important": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "n-fujimi-oshogatsu",
-   "kind": "mama",
-   "title": "手作りのお正月飾り講座（12/23・24）",
-   "desc": "ふじみ野交流センター。申しこみは12/1〜12/10。",
-   "date": "2026-12-23",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/syougatu.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-bus-ukai.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-11-29T02:00:00+09:00"
   },
@@ -479,8 +466,8 @@
    "date": "2026-12-13",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/toshikeikakuka/kotsuseisakukakari/basu/11417.html",
-   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-roadrace-wagon.jpg",
+   "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
   {
@@ -492,8 +479,8 @@
    "date": "2026-12-30",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/bunnbetuapuri/16091.html",
-   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-gomi-nenmatsu.jpg",
+   "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
   {
@@ -530,8 +517,8 @@
    "date": "2026-12-26",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/sangyo/hanabi2026.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-music-hanabi.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-03T08:30:00+09:00"
   },
