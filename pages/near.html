@@ -125,6 +125,8 @@ h1{margin:4px 0 2px;font:400 clamp(22px,6.4vw,30px)/1.25 var(--font-display);col
 .km small{display:block;font-size:10px;font-weight:700;color:#D2477A}
 .cm{font-size:11.5px;color:var(--muted);line-height:1.45;display:flex;gap:4px;align-items:flex-start}
 .cm svg{flex:0 0 auto;width:14px;height:14px;margin-top:1px}
+.ck{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.ck span{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:2px 10px 2px 6px;font-size:12px;font-weight:800;background:#E3F6F1;color:#1C7A6C;border:1.5px solid #BFE8DE}.ck svg{width:18px;height:18px;overflow:visible}
+.ckd{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px}.ckd svg{width:26px;height:26px;flex:none}.ckd b{display:block;color:#1C7A6C}.ckd a{display:inline-block;margin-left:4px;font-size:12px}
 .cx{grid-column:1/-1;display:flex;gap:6px;align-items:flex-start;margin-top:6px;padding:7px 10px;border-radius:12px;background:#F4EEFF;color:#5A3FB0;font-size:13px;font-weight:800;line-height:1.45}.cx svg{width:18px;height:18px;flex:none}
 .tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
 .tag{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:1px 9px 1px 6px;font-size:11px;font-weight:800;background:var(--tb);color:var(--tc)}
@@ -727,6 +729,14 @@ Object.assign(NIC,{
   web:`<circle cx="20" cy="20" r="14" fill="#BFE6FF" ${NO}/><path d="M6 20h28M20 6c-5 5-5 23 0 28M20 6c5 5 5 23 0 28" fill="none" ${NO}/>`
 });
 Object.assign(NIC,{
+  /* 12/10 皮膚科の検査・治療 */
+  patchi:`<rect x="5" y="13" width="30" height="14" rx="7" fill="#FFD9B8" ${NO} transform="rotate(-20 20 20)"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#fff" ${NO} transform="rotate(-20 20 20)"/><circle cx="18" cy="19" r="1.2" fill="#1F2140"/><circle cx="22" cy="21" r="1.2" fill="#1F2140"/>`,
+  dropf:`<path d="M20 5c6 9 11 14 11 20a11 11 0 0 1-22 0c0-6 5-11 11-20z" fill="#FF8FA8" ${NO}/><path d="M14 25a6 6 0 0 0 4 6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>`,
+  syr:`<rect x="9" y="14" width="20" height="10" rx="3" fill="#BFE6FF" ${NO} transform="rotate(-35 20 20)"/><path d="M29 9l5-5M31 6l3 3M8 31l-4 4" ${NO}/>`,
+  pill:`<rect x="6" y="13" width="28" height="14" rx="7" fill="#fff" ${NO} transform="rotate(-30 20 20)"/><path d="M20 13v14" ${NO} transform="rotate(-30 20 20)"/><rect x="6" y="13" width="14" height="14" rx="7" fill="#C9B6FF" ${NO} transform="rotate(-30 20 20)"/>`,
+  lamp:`<path d="M8 14h24l-4-8H12z" fill="#C9B6FF" ${NO}/><g stroke="#FFB020" stroke-width="2.6" stroke-linecap="round"><path d="M14 19l-3 7M20 19v8M26 19l3 7"/></g><path d="M6 34h28" ${NO}/>`,
+  docf:`<circle cx="20" cy="14" r="8" fill="#FFE3CF" ${NO}/><path d="M7 37q0-12 13-12t13 12z" fill="#fff" ${NO}/><path d="M17 26v6a3 3 0 0 0 6 0" fill="none" stroke="#2FA4EA" stroke-width="2.2"/>`,
+  cream2:`<rect x="10" y="14" width="20" height="22" rx="5" fill="#FFE1F0" ${NO}/><rect x="14" y="6" width="12" height="8" rx="2" fill="#C9B6FF" ${NO}/><path d="M15 25h10" ${NO}/>`,
   talk:`<path d="M6 9a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H17l-7 6v-6H12a6 6 0 0 1-6-6z" fill="#FFD1DE" ${NO}/>${NF(20,15)}`,
   smile:`<circle cx="20" cy="20" r="14" fill="#FFE59A" ${NO}/>${NF(20,19)}`,
   clockf:`<circle cx="20" cy="21" r="14" fill="#BFE3FF" ${NO}/><path d="M20 13v8l5 3" fill="none" ${NO}/>`,
@@ -751,7 +761,7 @@ const GENRES={
        subs:[["幼児歯科健診","ck:kid","#FF6FA5","kids","ckkid"],["妊婦歯科健診","ck:mom","#EC5A92","heart","ckmom"],["小児歯科","小児歯科","#FF6FA5","kids","kid"],["矯正歯科","矯正歯科","#8E6BF5","brace","brace"]],word:"歯医者さん"},
   ent:{t:"耳鼻科",ic:"ear",ac:"#E0A100",soft:"#FFF1C2",soft2:"#FFFAE6",sub:"鼻水・中耳炎・花粉症のときに。",deco:["ear","pill","kids"],subs:[],word:"耳鼻科"},
   eye:{t:"眼科",ic:"eye",ac:"#5A5AEF",soft:"#E5E8FF",soft2:"#F4F5FF",sub:"目のかゆみ・ものもらい・視力のチェックに。",deco:["eye","eye","kids"],subs:[],word:"眼科"},
-  skin:{t:"皮膚科",ic:"cream",ac:"#C45BD9",soft:"#FBE6FF",soft2:"#FDF4FF",sub:"湿疹・あせも・とびひ・虫さされに。「アトピー・アレルギー」をおすと、アトピーやアレルギーを診てくれるところだけになるよ。大学病院など大きな病院は「埼玉県」「東京都」に広げると出るよ。",deco:["cream","plaster","kids"],subs:[["アトピー・アレルギー","famous","#8E6BF5","star","brace"]],word:"皮膚科",regions:[["city","3市町"],["pref","埼玉県"],["tokyo","東京都"]]},
+  skin:{t:"皮膚科",ic:"cream",ac:"#C45BD9",soft:"#FBE6FF",soft2:"#FDF4FF",sub:"湿疹・あせも・とびひ・虫さされに。「アトピー・アレルギー」をおすと、アトピーやアレルギーを診てくれるところだけになるよ。「パッチテスト・検査」は、ホームページにアレルギーの検査が書いてあるところ。大学病院など大きな病院は「埼玉県」「東京都」に広げると出るよ。",deco:["cream","plaster","kids"],subs:[["アトピー・アレルギー","famous","#8E6BF5","star","brace"],["パッチテスト・検査","test","#1C9A86","patchi","brace"]],word:"皮膚科",regions:[["city","3市町"],["pref","埼玉県"],["tokyo","東京都"]]},
   plastic:{t:"形成外科",ic:"plaster",ac:"#E8558E",soft:"#FFE6F2",soft2:"#FFF5FA",sub:"ケガのきず・やけど・できものの相談に。",deco:["plaster","plaster","cream"],subs:[],word:"形成外科"},
   ortho:{t:"整形外科",ic:"bone",ac:"#2E8FD6",soft:"#E1F3FF",soft2:"#F3FAFF",sub:"ねんざ・骨折・腰や肩のいたみに。",deco:["bone","plaster","bone"],subs:[],word:"整形外科"},
   pharm:{t:"薬局",ic:"pill",ac:"#9C7BFF",soft:"#F1E8FF",soft2:"#F9F5FF",sub:"処方せんのお薬を受け取りに。",deco:["pill","pill","cream"],subs:[],word:"薬局"},
@@ -944,12 +954,16 @@ function card(x,i){
     <div class="cm">${I(IC.pin)}<span>${esc(r.a)}</span></div>
     ${r.h?`<div class="cm">${I(IC.clock)}<span>${esc(r.h)}</span></div>`:r.d?`<div class="cm"><span>${esc(r.d)}</span></div>`:r.sz?`<div class="cm"><span>広さ 約${r.sz>=10000?(r.sz/10000).toFixed(1)+"ha":r.sz.toLocaleString()+"㎡"}${r.fac&&(r.fac.play||r.fac.equip)?"・遊具":""}${r.fac&&r.fac.toilet?"・トイレ":""}${r.fac&&r.fac.parking?"・駐車場":""}</span></div>`:"<div></div>"}
     <div class="tags">${tags(r)}</div>
-    ${r.x?`<div class="cx">${svg(NIC.star,40)}<span>${esc(r.x)}</span></div>`:""}
+    ${r.x?`<div class="cx">${svg(NIC.star,40)}<span>${esc(r.x)}</span></div>`:""}${ckRow(r)}
     ${stampSum(r)?`<div class="stsum" aria-label="Wollyの口コミ">${stampSum(r)}</div>`:""}
     ${r.u&&g!=="shokudo"?`<a class="url" href="${esc(url(r.u))}" target="_blank" rel="noopener">${svg(NIC.web,40)}<span>${esc(host(r.u))}</span></a>`:""}
     <div class="btns"><a class="b-map" href="${gmap(r)}" target="_blank" rel="noopener">${I(IC.map)}地図・道順</a>${r.u?`<a class="b-web" href="${esc(url(r.u))}" target="_blank" rel="noopener">${I(IC.web)}${g==="shokudo"?"くわしく":"ホームページ"}</a>`:""}${G.noHours?"":r.tel?`<a class="b-tel" href="tel:${esc(r.tel.replace(/[^0-9]/g,""))}">${I(IC.phone)}電話する</a>`:`<a class="b-tel" href="${gsearch(r)}" target="_blank" rel="noopener">${I(IC.search)}電話・口コミ</a>`}</div>
   </li>`;
 }
+/* 12/10 皮膚科：ホームページに書いてあった検査・治療（scripts/skin_tests_hp.py で調べた） */
+const KT={patch:["パッチテスト","patchi","かぶれの原因（金属・化粧品・薬など）を、背中などに貼ってしらべる検査"],prick:["プリックテスト","patchi","皮ふに少しだけつけて、すぐに反応を見る検査"],blood:["血液のアレルギー検査","dropf","血液で、なにに反応しやすいかをしらべる検査（View39 など）"],bio:["注射のお薬","syr","重いアトピーに使う注射のお薬（デュピクセントなど）"],jak:["新しいのみ薬","pill","重いアトピーに使うのみ薬（オルミエント・リンヴォックなど）"],uv:["光の治療","lamp","かゆみや湿疹に光をあてる治療（ナローバンド・エキシマ）"],alsp:["アレルギー専門医","docf","アレルギー専門医の先生がいる"],care:["スキンケア指導","cream2","お薬のぬり方・保湿のしかたを教えてくれる"]};
+const KO=["patch","prick","blood","bio","jak","uv","alsp","care"];
+const ckRow=r=>{const k=KO.filter(x=>r.k&&r.k[x]);return k.length?`<div class="ck">${k.map(x=>`<span>${svg(NIC[KT[x][1]],40)}${KT[x][0]}</span>`).join("")}</div>`:""};
 let LAST=[],LO=null;
 const PQ=new URLSearchParams(location.search).get("q")||"";let PQ_DONE=false;
 
@@ -1055,6 +1069,7 @@ function openFs(i,from){
   if(r.d)rows.push(["どんな所",esc(r.d)]);
   if(r.sz)rows.push(["広さ",`約${r.sz>=10000?(r.sz/10000).toFixed(1)+"ヘクタール":r.sz.toLocaleString()+"㎡"}<br><small style="color:var(--muted)">${r.sz>=46755?"東京ドーム約"+(r.sz/46755).toFixed(1)+"個ぶん":"テニスコート約"+Math.max(1,Math.round(r.sz/261))+"面ぶん"}（地図の形から計算したおおよその広さ）</small>`]);
   if(r.pg)rows.push(["できること",esc(r.pg)]);
+  if(r.k&&KO.some(x=>r.k[x]))rows.push(["アトピー・<wbr>アレルギー",KO.filter(x=>r.k[x]).map(x=>`<div class="ckd">${svg(NIC[KT[x][1]],40)}<span><b>${KT[x][0]}</b>${KT[x][2]}<a href="${esc(url(r.k[x]))}" target="_blank" rel="noopener">書いてあるページ</a></span></div>`).join("")+'<small style="color:var(--muted)">ホームページに書いてあったこと（2026年12月にしらべたよ）。受けられる日やお子さんの年齢は、予約のときに聞いてみると安心だよ</small>']);
   if(r.tel)rows.push(["電話",`<a href="tel:${esc(r.tel.replace(/[^0-9]/g,""))}">${esc(r.tel)}</a>`]);
   if((r.ck||[]).length)rows.push(["歯科健診",(r.ck.includes("kid")?"幼児（1歳6か月・3歳）":"")+(r.ck.length>1?"・":"")+(r.ck.includes("mom")?"妊婦さん":"")+'<br><small style="color:var(--muted)">市の実施医療機関一覧より。予約のときに確かめてね</small>']);
   const reg=isReg()||!!S.here||!!S.target;
