@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:20:00+09:00",
+ "updatedAt": "2026-12-12T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -158,19 +158,6 @@
    "added": "2026-12-08T19:20:00+09:00"
   },
   {
-   "id": "e-lalaport-puyo-u15",
-   "kind": "mall",
-   "title": "ぷよぷよeスポーツ大会（12/12・13）無料",
-   "desc": "15歳以下の大会と、だれでもできるチャレンジがあるよ。当日受付してね。",
-   "date": "2026-12-12",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706075.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706075/image1.jpg",
-   "ai": false,
-   "added": "2026-12-09T19:20:00+09:00"
-  },
-  {
    "id": "e-lalaport-shodo-ws",
    "kind": "free",
    "title": "書道で缶バッジ作り（12/12・13）無料",
@@ -234,6 +221,19 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/26613361_m.jpg",
    "ai": false,
    "added": "2026-12-11T10:00:00+09:00"
+  },
+  {
+   "id": "e-aeon-xmas-concert-1224",
+   "kind": "mall",
+   "title": "イオンタウンでクリスマスコンサート（12/24）",
+   "desc": "イブの日にクリスマスの音楽を楽しめるよ。お買い物ついでにのぞいてみてね。",
+   "date": "2026-12-24",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=021960",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-xmas-concert-1224.jpg",
+   "ai": true,
+   "added": "2026-12-12T08:20:00+09:00"
   }
  ],
  "shops": [
@@ -248,30 +248,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3829.jpeg",
    "ai": false,
    "added": "2026-12-02T09:47:05+09:00"
-  },
-  {
-   "id": "s-jsweets-harmony",
-   "kind": "open",
-   "title": "イオンタウンふじみ野に「J.sweets Harmony」",
-   "desc": "11/26オープンのスイーツのお店。お楽しみバッグも。",
-   "date": "2026-11-26",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/26/jsweetsharmony-2/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_8890.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "s-seven-tsurusenishi",
-   "kind": "info",
-   "title": "セブン鶴瀬西2丁目店 12/1〜一時お休み",
-   "desc": "リニューアルして12/12の朝7時に再オープン。",
-   "date": "2026-12-12",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/22/sevenelevenfujimitsurusenishi2cyoume/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/IMG_3567.jpeg",
-   "ai": false,
-   "added": "2026-11-29T02:00:00+09:00"
   },
   {
    "id": "s-jomonkaishin",
@@ -428,6 +404,30 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715912/image1.jpg",
    "ai": false,
    "added": "2026-12-11T19:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-xmas-marche-2026",
+   "kind": "event",
+   "title": "ららぽーと富士見のクリスマスマルシェ（〜12/30）",
+   "desc": "人気のスイーツなどが集まるよ。クリスマスのおやつ選びにどうぞ。",
+   "date": "2026-12-30",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714142.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714142/image1.jpg",
+   "ai": false,
+   "added": "2026-12-12T08:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-21shops-close",
+   "kind": "info",
+   "title": "ららぽーと富士見の21店が1月に閉店予定",
+   "desc": "よく行くお店が入っていないか、早めにチェックしてね。",
+   "date": "2027-01",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/12/lalaportfujimi-5/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/02/IMG_4627-e1770997477542.jpeg",
+   "ai": false,
+   "added": "2026-12-12T08:20:00+09:00"
   }
  ],
  "news": [
