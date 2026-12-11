@@ -1,8 +1,21 @@
 {
- "updatedAt": "2026-12-11T09:57:56+09:00",
+ "updatedAt": "2026-12-11T19:13:41+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "event",
+   "id": 3715912,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715912.html",
+   "title": "サンクスセール開催中！",
+   "shop": "",
+   "cat": "その他イベント",
+   "period": "2026/12/11(金)～2027/1/11(月)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3715912/image1.jpg",
+   "date": "",
+   "added": "2026-12-11T19:13:41+09:00",
+   "rank": 0
+  },
   {
    "kind": "event",
    "id": 3715101,
@@ -884,18 +897,6 @@
   },
   {
    "kind": "shop",
-   "id": 3679654,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3679654.html",
-   "title": "本州初上陸＆期間限定販売！柳月ソフトクリーム！",
-   "shop": "北海道うまいもの館",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3679654/image1.jpg",
-   "date": "2026-11-03",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3679390,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3679390.html",
    "title": "日本の「和」と北欧の「温もり」を融合させたジャパンディーをテーマにした家具シリーズです",
@@ -1358,6 +1359,55 @@
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
+  },
+  {
+   "kind": "event",
+   "id": 3716553,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3716553.html",
+   "title": "真・世が世なら!!! 1stminiAL「九死に一生を得た俺らの逆転物語」発売記念イベント",
+   "shop": "",
+   "cat": "お知らせ",
+   "period": "2026/12/13(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3716553/image1.jpg",
+   "date": "",
+   "added": "2026-12-11T19:13:41+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3716202,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3716202.html",
+   "title": "PET APPAREL COLLECTION",
+   "shop": "アディダス オリジナルスショップ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3716202/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T19:13:41+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "open",
+   "id": 3715887,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/openrenewal/3715887.html",
+   "title": "2027年1月営業終了店舗のご案内",
+   "shop": "ららぽーと 富士見",
+   "cat": "クローズ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/openrenewal/3715887/image1_1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T19:13:41+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3715704,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3715704.html",
+   "title": "【冬を纏う、冬を楽しむ。WINTER HOLIDAY Series】",
+   "shop": "HIPSHOP",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3715704/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T19:13:41+09:00",
+   "rank": 2
   },
   {
    "kind": "event",
@@ -1954,7 +2004,7 @@
    "kind": "open",
    "id": 3664600,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/openrenewal/3664600.html",
-   "title": "【B-DESIGN】 10/28(水)～11/12(木)一時休業・11/13(金)リニューアルオープン！",
+   "title": "【B-DESIGN】11/13(金)リニューアルオープン！",
    "shop": "B-DESIGN",
    "cat": "リニューアル",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/openrenewal/3664600/image1.jpg",
