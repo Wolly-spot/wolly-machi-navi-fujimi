@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:15:22+09:00",
+ "updatedAt": "2026-12-11T09:54:20+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -40,6 +40,30 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3714836/image1.png",
    "date": "",
    "added": "2026-12-10T19:15:22+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3714694,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714694.html",
+   "title": "【期間限定】冬のギフトにおすすめアイテムがレジにて20%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714694/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T09:54:20+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3714677,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714677.html",
+   "title": "【期間限定】人気のアップルの香りアイテムがレジにて20%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714677/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T09:54:20+09:00",
    "rank": 0
   },
   {
@@ -125,6 +149,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712530/image1.jpg",
    "date": "2026-12-07",
    "added": "2026-12-07T20:46:51+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3712328,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712328.html",
+   "title": "⭐︎クリスマスセール⭐︎",
+   "shop": "aimerfeel",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712328/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-11T09:54:20+09:00",
    "rank": 0
   },
   {
@@ -515,30 +551,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3704552/image1.jpg",
    "date": "2026-11-30",
    "added": "2026-12-02T16:20:55+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3703651,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3703651.html",
-   "title": "⭐︎クリスマスセール⭐︎",
-   "shop": "aimerfeel",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3703651/image1.jpg",
-   "date": "2026-11-30",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3703643,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3703643.html",
-   "title": "⭐︎クリスマスセール⭐︎",
-   "shop": "aimerfeel",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3703643/image1.jpg",
-   "date": "2026-11-30",
-   "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
   {
@@ -940,6 +952,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3669155/image1.jpg",
    "date": "2026-10-31",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3663140,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3663140.html",
+   "title": "PayPayポイント最大5％戻ってくるクーポン＋最大10％戻ってくるクーポン",
+   "shop": "",
+   "cat": "その他キャンペーン",
+   "period": "2026/12/11(金)～2027/1/31(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3663140/image1.jpg",
+   "date": "",
+   "added": "2026-12-11T09:54:20+09:00",
    "rank": 0
   },
   {
@@ -2603,13 +2628,13 @@
   {
    "kind": "pickup",
    "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/jogger-pants",
-   "title": "「ジョガーパンツ」で叶える大人の洗練アクティブスタイル！ダサ見えしない選び方と骨格・シーン別完全着こなしガイド",
+   "url": "https://mitsui-shopping-park.com/ec/feature/gilet",
+   "title": "「ジレ」で叶える大人のこなれ感と体型カバー 骨格・シーン別完全着こなしガイド",
    "shop": "",
    "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/dc2ffcc8-c8f2-4712-a13a-230683df44c8.jpg?width=984&height=628",
-   "date": "2026-12-08",
-   "added": "2026-12-09T06:36:20+09:00",
+   "img": "https://mitsui-shopping-park.com/ec/medias/df164a53-8e97-46e6-880c-0f493321dab3.jpg?width=984&height=628",
+   "date": "2026-12-10",
+   "added": "2026-12-11T09:54:20+09:00",
    "rank": 2
   },
   {
@@ -2622,18 +2647,6 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/3f6ebc4f-c37c-48b3-9755-76fadc795c66.jpg?width=984&height=628",
    "date": "2026-12-09",
    "added": "2026-12-10T08:37:23+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/canvas-tote",
-   "title": "【タイプ別】使えるキャンバストート16選 おすすめブランドは？",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/fee515b9-6dca-457a-9789-588cd73c4d76.jpg?width=984&height=628",
-   "date": "2026-12-08",
-   "added": "2026-12-09T06:36:20+09:00",
    "rank": 2
   },
   {
@@ -2663,13 +2676,25 @@
   {
    "kind": "pickup",
    "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/bucket-hat",
-   "title": "バケットハットとは？ 誰でも似合うかぶり方とレディースコーデを解説",
+   "url": "https://mitsui-shopping-park.com/ec/feature/gotsui-sneakers",
+   "title": "ごついスニーカーに注目！大人カジュアルなおすすめコーデ",
    "shop": "",
    "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/4d2b5d66-44e4-461c-883d-90bf6c7729cf.jpg?width=984&height=628",
-   "date": "2026-12-09",
-   "added": "2026-12-10T08:37:23+09:00",
+   "img": "https://mitsui-shopping-park.com/ec/medias/dd8239fb-10ed-4385-be07-f84b15ceaafd.jpg?width=984&height=628",
+   "date": "2026-12-10",
+   "added": "2026-12-11T09:54:20+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/mothers-bag",
+   "title": "もう重さに悩まない！夫婦で使える機能性◎＆おしゃれなマザーズバッグの選び方",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/a009a79a-4745-4662-89b1-b97dc9bd9fc4.jpg?width=984&height=628",
+   "date": "2026-12-10",
+   "added": "2026-12-11T09:54:20+09:00",
    "rank": 2
   },
   {
@@ -2680,7 +2705,7 @@
    "shop": "",
    "cat": "特集",
    "img": "https://mitsui-shopping-park.com/ec/medias/df714992-483d-4929-b86f-6c3f8265444c.jpg?width=984&height=628",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "added": "2026-12-10T08:37:23+09:00",
    "rank": 2
   },
@@ -2692,7 +2717,7 @@
    "shop": "",
    "cat": "特集",
    "img": "https://mitsui-shopping-park.com/ec/medias/7b8659f2-15df-461f-8061-486581fde121.jpg?width=984&height=628",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "added": "2026-12-10T08:37:23+09:00",
    "rank": 2
   },

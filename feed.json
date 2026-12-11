@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:20:00+09:00",
+ "updatedAt": "2026-12-11T10:00:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -210,19 +210,6 @@
    "added": "2026-12-10T08:50:00+09:00"
   },
   {
-   "id": "e-lalaport-illumination-2026",
-   "kind": "mall",
-   "title": "ららぽーと富士見のイルミネーション",
-   "desc": "屋外広場のツリーが16:30〜22:00に光るよ。1/31まで、お買い物ついでにどうぞ。",
-   "date": "2026-11-30",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3701658/image1.png",
-   "ai": false,
-   "added": "2026-12-10T08:50:00+09:00"
-  },
-  {
    "id": "e-lalaport-haniwa-zoo",
    "kind": "mall",
    "title": "本物のはにわ動物園（12/18〜20）",
@@ -234,6 +221,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715560/image1.jpg",
    "ai": false,
    "added": "2026-12-10T19:20:00+09:00"
+  },
+  {
+   "id": "e-kamifuku-marche-1213",
+   "kind": "free",
+   "title": "福岡中央公園でカミフクマルシェ（12/13）",
+   "desc": "32のお店が集まるクリスマスのマルシェだよ。うさぎの里親会もあるよ。",
+   "date": "2026-12-13",
+   "area": "ふじみ野市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/11/kamifukumarche-2/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/26613361_m.jpg",
+   "ai": false,
+   "added": "2026-12-11T10:00:00+09:00"
   }
  ],
  "shops": [
@@ -432,6 +432,19 @@
  ],
  "news": [
   {
+   "id": "n-fujimi-influenza-2026",
+   "kind": "safety",
+   "title": "インフルエンザ流行警報が出たよ",
+   "desc": "中学生以下に多いよ。手洗い・換気をして、具合が悪いときは休んでね。",
+   "date": "2026-12-10",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kenko_fukushi_iryo/02kenkou/kansensho/2018-1108-1431-40.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-influenza-2026.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-11T10:00:00+09:00"
+  },
+  {
    "id": "n-belc-sekizawa-hodou",
    "kind": "safety",
    "title": "ベルク関沢店の裏の歩道 12/10・11は通れない",
@@ -447,9 +460,9 @@
   {
    "id": "n-fujimi-bus-ukai",
    "kind": "mama",
-   "title": "市内循環バス（老人センター線）が迂回",
-   "desc": "富士見市の循環バスが一部まわり道。乗る前に確かめてね。",
-   "date": "2026-11-27",
+   "title": "循環バス（老人センター線）が迂回（12/14）",
+   "desc": "工事で南畑浄水場・中道に止まらないよ。近くのバス停を使ってね。",
+   "date": "2026-12-14",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-bus-ukai.jpg",
