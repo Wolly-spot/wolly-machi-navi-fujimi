@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-12T08:13:47+09:00",
+ "updatedAt": "2026-12-12T21:47:32+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3717449,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3717449.html",
+   "title": "⭐︎ジュエリー販売会のお知らせ⭐︎",
+   "shop": "bijou SOPHIA",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3717449/image1.jpg",
+   "date": "2026-12-12",
+   "added": "2026-12-12T21:47:32+09:00",
+   "rank": 0
+  },
   {
    "kind": "event",
    "id": 3715912,
@@ -186,6 +198,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712262/image1.jpg",
    "date": "2026-12-07",
    "added": "2026-12-07T20:46:51+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3712256,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712256.html",
+   "title": "【TWINS DAY】店内商品2点以上で30％OFF",
+   "shop": "ZWILLING/STAUB",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712256/image1.png",
+   "date": "2026-12-12",
+   "added": "2026-12-12T21:47:32+09:00",
    "rank": 0
   },
   {
@@ -430,6 +454,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopguide/2745192/image1.jpg",
    "date": "2026-12-09",
    "added": "2026-12-09T06:36:20+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3707832,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707832.html",
+   "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707832/image1.jpg",
+   "date": "2026-12-12",
+   "added": "2026-12-12T21:47:32+09:00",
    "rank": 0
   },
   {
@@ -1326,6 +1362,19 @@
   },
   {
    "kind": "event",
+   "id": 3717421,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3717421.html",
+   "title": "タブレット1台で学べる通信教育教材「スマイルゼミ」の体験会を開催いたします！",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2026/12/12(土)～12/13(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3717421/image1.jpg",
+   "date": "",
+   "added": "2026-12-12T21:47:32+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
    "id": 3716553,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3716553.html",
    "title": "真・世が世なら!!! 1stminiAL「九死に一生を得た俺らの逆転物語」発売記念イベント",
@@ -1424,6 +1473,18 @@
   },
   {
    "kind": "shop",
+   "id": 3712251,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712251.html",
+   "title": "リュックのメンテナンス承ります！",
+   "shop": "Ｒｉａｔ！",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712251/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-12T21:47:32+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3712215,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712215.html",
    "title": "❤︎ファーアイテム❤︎",
@@ -1504,6 +1565,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708190/image1.jpg",
    "date": "2026-12-02",
    "added": "2026-12-02T20:51:45+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3707889,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707889.html",
+   "title": "両面累進設計の「遠近両用レンズ ハイクラスタイプレンズ」",
+   "shop": "Zoff",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707889/image1.jpg",
+   "date": "2026-12-12",
+   "added": "2026-12-12T21:47:32+09:00",
    "rank": 2
   },
   {
