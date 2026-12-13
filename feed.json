@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T19:15:00+09:00",
+ "updatedAt": "2026-12-14T08:30:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -195,6 +195,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3663140/image1.jpg",
    "ai": false,
    "added": "2026-12-13T19:15:00+09:00"
+  },
+  {
+   "id": "e-lalaport-1500pt",
+   "kind": "point",
+   "title": "お店とネットで買って1,500pt（〜1/31）",
+   "desc": "要エントリー。施設とオンラインで各3,000円以上買うともらえるよ",
+   "date": "2026-12-01",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466/image1.jpg",
+   "ai": false,
+   "added": "2026-12-14T08:30:00+09:00"
   }
  ],
  "shops": [
