@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:05:00+09:00",
+ "updatedAt": "2026-12-13T10:55:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -119,19 +119,6 @@
    "added": "2026-12-07T19:00:00+09:00"
   },
   {
-   "id": "e-lalaport-gap-ornament",
-   "kind": "kids",
-   "title": "Gapでフェルトのオーナメント作り（12/12〜）",
-   "desc": "3〜10歳の親子向けだよ。予約制で会員限定、12/12・13・19・20にあるよ。",
-   "date": "2026-12-12",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511/image1.jpg",
-   "ai": false,
-   "added": "2026-12-08T19:20:00+09:00"
-  },
-  {
    "id": "e-lalaport-shodo-ws",
    "kind": "free",
    "title": "書道で缶バッジ作り（12/12・13）無料",
@@ -234,6 +221,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujiminojuku-shobo-1218.jpg",
    "ai": true,
    "added": "2026-12-12T21:05:00+09:00"
+  },
+  {
+   "id": "e-lalaport-dora-keyholder",
+   "kind": "mall",
+   "title": "ドラえもんのおなまえキーホルダー作り（12/19・20）",
+   "desc": "ららぽーと富士見でワークショップだよ。スタンプラリーやフォトスポットもあるよ（〜12/25）。",
+   "date": "2026-12-19",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
+   "ai": false,
+   "added": "2026-12-13T10:55:00+09:00"
   }
  ],
  "shops": [
@@ -260,18 +260,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-jomonkaishin.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "s-hajimetenotakkyu",
-   "kind": "open",
-   "title": "イオンタウンふじみ野に卓球教室 12/5オープン",
-   "desc": "「はじめての卓球」。12/5は無料の記念講習会（先着30名）があるよ。",
-   "date": "2026-12-05",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/11/17/hajimetenotakkyuu/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/11/24970066_m.jpg",
-   "ai": false,
-   "added": "2026-11-29T19:20:00+09:00"
   },
   {
    "id": "s-lalaport-gap-popup",
@@ -358,18 +346,6 @@
    "added": "2026-12-08T08:20:00+09:00"
   },
   {
-   "id": "s-lalaport-pecora-car",
-   "kind": "event",
-   "title": "ららぽーと富士見にピザとパスタのキッチンカー",
-   "desc": "「PECORA」が特別出店するよ。12/12・13・19・20にも来るよ。",
-   "date": "2026-12-12",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
-   "ai": false,
-   "added": "2026-12-08T19:20:00+09:00"
-  },
-  {
    "id": "s-lalaport-bonobono-popup",
    "kind": "event",
    "title": "ららぽーと富士見に「ぼのぼの」のPOP UP（12/18〜）",
@@ -428,9 +404,46 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/02/IMG_4627-e1770997477542.jpeg",
    "ai": false,
    "added": "2026-12-12T08:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-yokohamavanilla",
+   "kind": "event",
+   "title": "ららぽーと富士見に「横浜バニラ」（〜12/30）",
+   "desc": "塩バニラフィナンシェのお店がクリスマス限定で出店中だよ。",
+   "date": "2026-12-30",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708220.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708220/image1.jpg",
+   "ai": false,
+   "added": "2026-12-13T10:55:00+09:00"
+  },
+  {
+   "id": "s-aeon-saimatsu-kanshaday",
+   "kind": "coupon",
+   "title": "イオンタウンふじみ野の歳末感謝デー（12/29・30）",
+   "desc": "イオンゴールドカード払いで5%OFF。12月は2日続けてだよ。",
+   "date": "2026-12-29",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261208-2.html",
+   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/261208_3.jpg",
+   "ai": false,
+   "added": "2026-12-13T10:55:00+09:00"
   }
  ],
  "news": [
+  {
+   "id": "n-fujimi-narisumashi-mail",
+   "kind": "safety",
+   "title": "市長をかたるあやしいメールに注意",
+   "desc": "LINEのQRコードを送らせるメールが届いているよ。返信せずに消してね。",
+   "date": "2026-12-11",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/09bouhan/bouhan_jouhou/20260424131047150.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-narisumashi-mail.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-13T10:55:00+09:00"
+  },
   {
    "id": "n-fujimi-influenza-2026",
    "kind": "safety",

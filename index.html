@@ -2803,7 +2803,8 @@ body *{overscroll-behavior-x:contain}
 .oyn-ok{padding:14px;border-radius:16px;background:#E8F6EC;border:1px solid #CFEBD8;margin:0 0 12px;font-size:14px;line-height:1.6}
 .oyn-ok b{font-size:15.5px}.oyn-ok ul{margin:6px 0 4px;padding-left:1.2em}.oyn-ok a{color:var(--accent);font-weight:700}
 .lk-dock .lk-fr{display:block;margin:10px auto 0;background:none;border:0;color:#2f6f3a;font:inherit;font-size:13.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 8px}
-/*/oya-css*/.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
+/*/oya-css*/.kn-i.kn-line{box-shadow:0 0 0 3px #06C755 inset;border-radius:14px}.kn-lt{display:inline-block;margin:0 6px 2px 0;padding:1px 8px;border-radius:999px;background:#06C755;color:#fff;font-style:normal;font-size:11px;font-weight:900}
+.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
 /* ==== holo-map ==== */
@@ -3213,7 +3214,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12131040";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12131045";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5596,7 +5597,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12131040");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12131045");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -6123,6 +6124,18 @@ function renderKidNotice(){
    <div class="kn-b">${KN_HI}${L.length?L.map((o,i)=>knItem(o,i)).join(""):`<p class="kn-none">また時期が来たら、ここでお知らせするよ。</p>`}
      ${L.soft&&L.soft.length?`<details class="kn-soft"><summary><b>当てはまるかも</b><small>おうちによってちがうこと ${L.soft.length}こ・タップでひらく</small><i>▾</i></summary><div class="kn-sb">${L.soft.map((o,i)=>knItem(o,i)).join("")}</div></details>`:""}${L.reco&&L.reco.length?`<p class="kn-rh">知ってトク</p>${L.reco.map((o,i)=>knItem(o,i)).join("")}`:""}${knDoneHtml(L)}${knAgeHtml()}</div>`;
 }
+/* 12/13 まなさん：朝のLINEの「街ナビで見る」から来たら、お知らせをひらいて、LINEで届いたものを開いて見せる（?from=asa&kn=題名|題名） */
+var KN_LINE=(()=>{try{const q=new URLSearchParams(location.search);let st=null;try{st=new URLSearchParams((q.get("liff.state")||"").replace(/^[^?]*\?/,""))}catch(e){}
+  const g=k=>q.get(k)||(st&&st.get(k))||"";if(g("from")!=="asa"&&!g("kn"))return null;return {want:g("kn").split("|").map(x=>x.trim()).filter(Boolean),done:false}}catch(e){return null}})();
+/* ひらくのは「Wollyからのお知らせ」の小窓（kqKnPop）。読みこみの画面が消えてから1回だけ */
+function knFromLine(){if(!KN_LINE||KN_LINE.done)return;
+  const sp=document.getElementById("splash");if((sp&&!sp.hidden&&getComputedStyle(sp).display!=="none"&&getComputedStyle(sp).opacity!=="0")||typeof kqKnPop!=="function"){KN_LINE.n=(KN_LINE.n||0)+1;if(KN_LINE.n<80)setTimeout(knFromLine,250);return}
+  KN_LINE.done=true;try{kqKnPop()}catch(e){return}
+  setTimeout(()=>{const box=document.querySelector(".kq-knpop");if(!box)return;
+    const its=[...box.querySelectorAll(".kn-i")];const hit=KN_LINE.want.length?its.filter(d=>KN_LINE.want.includes(((d.querySelector(".kn-st b")||{}).textContent||"").trim())):[];
+    hit.forEach(d=>{d.open=true;d.classList.add("kn-line");const sm=d.querySelector(".kn-st");if(sm&&!sm.querySelector(".kn-lt"))sm.insertAdjacentHTML("afterbegin",'<em class="kn-lt">LINEでお知らせ</em>');const pd=d.closest("details");if(pd&&pd!==d)pd.open=true});
+    if(hit[0])hit[0].scrollIntoView({block:"start",behavior:"smooth"})},120)}
+if(KN_LINE)window.addEventListener("load",()=>setTimeout(knFromLine,600));
 document.addEventListener("click",e=>{const h=e.target.closest(".kn-h");if(!h)return;const el=$("#kidNotice"),open=!el.classList.contains("open");LS.set("wolly.knopen",open);renderKidNotice()});
 document.addEventListener("click",e=>{const b=e.target.closest("#kidNotice [data-view]");if(b){e.preventDefault();openViewer(b.dataset.view,b.dataset.vt)}});
 
@@ -8093,8 +8106,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12131040").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12131040").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12131045").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12131045").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
