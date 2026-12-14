@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T08:14:12+09:00",
+ "updatedAt": "2026-12-14T19:13:02+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -985,6 +985,18 @@
    "rank": 0
   },
   {
+   "kind": "shop",
+   "id": 3712050,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712050.html",
+   "title": "【nuna WINTER EXCLUSIVE FAIR 2027】",
+   "shop": "KATOJI",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712050/image1.jpg",
+   "date": "2026-12-14",
+   "added": "2026-12-14T19:13:02+09:00",
+   "rank": 1
+  },
+  {
    "kind": "event",
    "id": 3710511,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html",
@@ -1599,6 +1611,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3700497/image1.png",
    "date": "2026-11-25",
    "added": "2026-11-30T09:53:10+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
+   "id": 3700133,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3700133.html",
+   "title": "THE GUNDAM BASE POP-UP in SAITAMA",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2027/1/7(木)～2/15(月)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3700133/image1.jpg",
+   "date": "",
+   "added": "2026-12-14T19:13:02+09:00",
    "rank": 2
   },
   {
