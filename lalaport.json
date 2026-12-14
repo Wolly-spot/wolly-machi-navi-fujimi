@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-14T19:13:02+09:00",
+ "updatedAt": "2026-12-15T06:35:47+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3717746,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3717746.html",
+   "title": "「まめゴマ」の限定アイテムが新登場！",
+   "shop": "サンキューマート",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3717746/image1.jpg",
+   "date": "2026-12-13",
+   "added": "2026-12-15T06:35:47+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3717449,
@@ -93,14 +105,14 @@
   },
   {
    "kind": "shop",
-   "id": 3714250,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714250.html",
-   "title": "Threec Christmas Fair",
-   "shop": "THREEC",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714250/image1.jpg",
-   "date": "2026-12-08",
-   "added": "2026-12-09T19:14:07+09:00",
+   "id": 3714668,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714668.html",
+   "title": "店舗限定！一部アイテムが20～30%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714668/image1.jpg",
+   "date": "2026-12-11",
+   "added": "2026-12-15T06:35:47+09:00",
    "rank": 0
   },
   {
@@ -263,6 +275,18 @@
   },
   {
    "kind": "shop",
+   "id": 3710249,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3710249.html",
+   "title": "デビュー30周年を迎えた「ポムポムプリン」の限定アイテムが新登場！",
+   "shop": "サンキューマート",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3710249/image1.jpg",
+   "date": "2026-12-04",
+   "added": "2026-12-15T06:35:47+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3709558,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709558.html",
    "title": "ゴディバ プティフール アソートメント 13粒入",
@@ -343,18 +367,6 @@
    "cat": "福袋",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709065/image1.jpg",
    "date": "2026-12-01",
-   "added": "2026-12-03T19:14:21+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3708718,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708718.html",
-   "title": "MEMBERS PRE SALE 開催！",
-   "shop": "RODEO CROWNS WIDE BOWL",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708718/image1.png",
-   "date": "2026-12-03",
    "added": "2026-12-03T19:14:21+09:00",
    "rank": 0
   },
@@ -1278,6 +1290,18 @@
   },
   {
    "kind": "shop",
+   "id": 3715463,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3715463.html",
+   "title": "SmaPla今週のおすすめ！",
+   "shop": "SmaPla",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3715463/image1.png",
+   "date": "2026-12-14",
+   "added": "2026-12-15T06:35:47+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3714938,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714938.html",
    "title": "年内に大切なご結婚指輪決めませんか、、？",
@@ -1483,30 +1507,6 @@
   },
   {
    "kind": "shop",
-   "id": 3705141,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3705141.html",
-   "title": "TURK LIGHT DOWN JACKET",
-   "shop": "HUF",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3705141/image1.jpg",
-   "date": "2026-11-30",
-   "added": "2026-11-30T20:13:08+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3705024,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3705024.html",
-   "title": "【初コラボ】BAYFLOW×ピザーラ コラボアイテム発売中！",
-   "shop": "BAYFLOW",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3705024/image1.jpg",
-   "date": "2026-12-01",
-   "added": "2026-12-01T03:08:52+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
    "id": 3704770,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3704770.html",
    "title": "【ステンレス素材】おすすめのネックレス❤︎",
@@ -1707,18 +1707,6 @@
    "cat": "施設のお知らせ",
    "img": "",
    "date": "2026-11-18",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3691309,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3691309.html",
-   "title": "♡カチューシャアイテム♡",
-   "shop": "LUPIS",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3691309/image1.jpg",
-   "date": "2026-11-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 2
   },
@@ -2580,6 +2568,18 @@
   {
    "kind": "pickup",
    "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2026121401",
+   "title": "ホリデーシーズンに映える♪1枚で華やぐ、光沢＆キラキラ素材の冬アイテム",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/ce758f81-185e-45e9-a157-35197493d236.jpg?width=984&height=628",
+   "date": "2026-12-13",
+   "added": "2026-12-15T06:35:47+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/menscoat",
    "title": "メンズコートの種類と選び方｜冬に暖かくて軽いは当たり前！おすすめアイテムを一挙に紹介。",
    "shop": "",
@@ -2623,18 +2623,6 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/6471bcb5-4085-4e41-b05e-a5fc4a919030.jpg?width=984&height=628",
    "date": "2026-12-11",
    "added": "2026-12-12T06:34:43+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/womens-businessbag",
-   "title": "レディース通勤バッグのおすすめを徹底紹介｜軽い・A4・PC対応など失敗しない選び方",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/7b8659f2-15df-461f-8061-486581fde121.jpg?width=984&height=628",
-   "date": "2026-12-10",
-   "added": "2026-12-10T08:37:23+09:00",
    "rank": 2
   },
   {
