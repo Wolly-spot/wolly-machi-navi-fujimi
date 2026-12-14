@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T19:20:00+09:00",
+ "updatedAt": "2026-12-15T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -208,6 +208,32 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466/image1.jpg",
    "ai": false,
    "added": "2026-12-14T08:30:00+09:00"
+  },
+  {
+   "id": "e-lalaport-dora-present",
+   "kind": "mall",
+   "title": "ドラえもんのプレゼントキャンペーン（〜12/25）",
+   "desc": "ららぽーと富士見でエントリーして応募してね。くわしくはページを見てね。",
+   "date": "2026-12-25",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664752.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664752/image1.jpg",
+   "ai": false,
+   "added": "2026-12-15T08:20:00+09:00"
+  },
+  {
+   "id": "e-lalaport-uniqlo-5pt",
+   "kind": "point",
+   "title": "ユニクロで5%ポイント還元（12/15・25）",
+   "desc": "毎月5・15・25日はエントリーで5%還元だよ。",
+   "date": "2026-12-15",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3387804.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3387804/image1.jpg",
+   "ai": false,
+   "added": "2026-12-15T08:20:00+09:00"
   }
  ],
  "shops": [
@@ -432,19 +458,6 @@
    "added": "2026-12-11T10:00:00+09:00"
   },
   {
-   "id": "n-fujimi-bus-ukai",
-   "kind": "mama",
-   "title": "循環バス（老人センター線）が迂回（12/14）",
-   "desc": "工事で南畑浄水場・中道に止まらないよ。近くのバス停を使ってね。",
-   "date": "2026-12-14",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/koutu0120190208.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-bus-ukai.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
    "id": "n-fujimino-gomi-nenmatsu",
    "kind": "mama",
    "important": false,
@@ -523,19 +536,6 @@
    "added": "2026-12-03T08:30:00+09:00"
   },
   {
-   "id": "n-fujimi-oshaberi-place",
-   "kind": "kosodate",
-   "title": "ひとり親のおしゃべり会（12/20）〆12/14",
-   "desc": "無料で軽食つき、託児もあるよ。子ども服の配布もあるって。",
-   "date": "2026-12-20",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/2017-1208-1547-97/hinkon_taisaku/2017-1003-1305-126.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-oshaberi-place.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-04T08:30:00+09:00"
-  },
-  {
    "id": "n-miyoshi-miyobus-anketo",
    "kind": "mama",
    "title": "MIYOバスのアンケート 〆12/21",
@@ -586,6 +586,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-13T19:15:00+09:00"
+  },
+  {
+   "id": "n-miyoshi-kodomokeikaku-iken",
+   "kind": "kosodate",
+   "title": "三芳町こども計画（案）に意見をどうぞ 〆1/14",
+   "desc": "子育ての計画に意見を出せるよ。フォームや郵送でOK。",
+   "date": "2027-01-14",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/town/keikaku/public-comment-kodomokeikaku.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-kodomokeikaku-iken.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-15T08:20:00+09:00"
   }
  ]
 }
