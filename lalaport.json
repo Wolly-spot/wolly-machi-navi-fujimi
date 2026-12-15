@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:15:15+09:00",
+ "updatedAt": "2026-12-16T06:40:30+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -592,18 +592,6 @@
    "rank": 0
   },
   {
-   "kind": "shop",
-   "id": 3700472,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3700472.html",
-   "title": "年末年始のごあいさつギフト",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3700472/image1.jpg",
-   "date": "2026-11-26",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
    "kind": "pickup",
    "id": 3699267,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/pickup/REWARDandGIFTS/",
@@ -612,18 +600,6 @@
    "cat": "特集",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/pickup/3699267/image2.jpg",
    "date": "2026-11-28",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3699220,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3699220.html",
-   "title": "新作ニットコレクション！",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3699220/image1.jpg",
-   "date": "2026-11-26",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -807,18 +783,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3680258/image1_1.jpg",
    "date": "2026-11-04",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3673541,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3673541.html",
-   "title": "メダルクーポンのご紹介！",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3673541/image1.jpg",
-   "date": "2026-11-13",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1021,6 +985,18 @@
    "rank": 0
   },
   {
+   "kind": "pickup",
+   "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2026121501",
+   "title": "首元・手元から差がつく！プレゼントにも選びたい大人メンズの上品な冬小物",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/00099a56-8bf6-4e1c-a1b9-f8a05d1551ba.jpg?width=984&height=628",
+   "date": "2026-12-14",
+   "added": "2026-12-16T06:40:30+09:00",
+   "rank": 0
+  },
+  {
    "kind": "shop",
    "id": 3712050,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712050.html",
@@ -1030,19 +1006,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712050/image1.jpg",
    "date": "2026-12-14",
    "added": "2026-12-14T19:13:02+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "event",
-   "id": 3710511,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html",
-   "title": "Gap Holiday Workshop Event フェルトでつくろう！ホリデーオーナメント",
-   "shop": "",
-   "cat": "キッズ",
-   "period": "2026/12/12(土),2026/12/13(日),2026/12/19(土),2026/12/20(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3710511/image1.jpg",
-   "date": "",
-   "added": "2026-12-08T10:53:08+09:00",
    "rank": 1
   },
   {
@@ -1095,18 +1058,6 @@
   },
   {
    "kind": "shop",
-   "id": 3697864,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3697864.html",
-   "title": "＊1st Anniversary Fairのお知らせ＊",
-   "shop": "KATOJI",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3697864/image1.jpg",
-   "date": "2026-11-22",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
    "id": 3695640,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3695640.html",
    "title": "【2026/11/20(金)-12/25(金)】ハッピークリスマスコレクション",
@@ -1138,42 +1089,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3685872/image1.jpg",
    "date": "2026-11-11",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3680882,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3680882.html",
-   "title": "人気のベビーチェア！",
-   "shop": "KATOJI",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3680882/image1.jpg",
-   "date": "2026-11-05",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3674831,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3674831.html",
-   "title": "人気！コンパクトベビーカータタミー",
-   "shop": "KATOJI",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3674831/image1.jpg",
-   "date": "2026-10-30",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3672921,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3672921.html",
-   "title": "nuna ウィンターストローラーセット＊",
-   "shop": "KATOJI",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3672921/image1.jpg",
-   "date": "2026-10-28",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
   },
@@ -1421,6 +1336,19 @@
    "rank": 2
   },
   {
+   "kind": "event",
+   "id": 3710511,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html",
+   "title": "Gap Holiday Workshop Event フェルトでつくろう！ホリデーオーナメント",
+   "shop": "",
+   "cat": "終了間近",
+   "period": "2026/12/12(土),2026/12/13(日),2026/12/19(土),2026/12/20(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3710511/image1.jpg",
+   "date": "",
+   "added": "2026-12-08T10:53:08+09:00",
+   "rank": 2
+  },
+  {
    "kind": "shop",
    "id": 3709400,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709400.html",
@@ -1490,19 +1418,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707870/image1.jpg",
    "date": "2026-12-03",
    "added": "2026-12-03T19:14:21+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "event",
-   "id": 3706880,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880.html",
-   "title": "Gap Modern Tee Collection Pop Up Shop開催中！！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/2(水)～12/15(火)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3706880/image1.jpg",
-   "date": "",
-   "added": "2026-12-03T08:14:58+09:00",
    "rank": 2
   },
   {
@@ -1863,18 +1778,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3673067/image1.jpg",
    "date": "2026-10-29",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3666400,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3666400.html",
-   "title": "【1FメガネのOWNDAYS】Cosme Lens 新登場!メイクの仕上げは、レンズまで。",
-   "shop": "OWNDAYS",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3666400/image1.jpg",
-   "date": "2026-10-21",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 2
   },
@@ -2623,18 +2526,6 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/1bf2e8b0-714e-4e13-a7ce-573dd4b579dc.jpg?width=984&height=628",
    "date": "2026-12-11",
    "added": "2026-12-12T06:34:43+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/mens-golfwear_coordinate",
-   "title": "メンズゴルフウェアの選び方と季節別コーデ術：人気ブランドを取り入れ、コースで映えるおしゃれなアイテムや小物も紹介",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/df714992-483d-4929-b86f-6c3f8265444c.jpg?width=984&height=628",
-   "date": "2026-12-10",
-   "added": "2026-12-10T08:37:23+09:00",
    "rank": 2
   },
   {
