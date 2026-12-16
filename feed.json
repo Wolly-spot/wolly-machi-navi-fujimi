@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T19:20:00+09:00",
+ "updatedAt": "2026-12-17T08:30:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -210,19 +210,6 @@
    "added": "2026-12-15T08:20:00+09:00"
   },
   {
-   "id": "e-lalaport-uniqlo-5pt",
-   "kind": "point",
-   "title": "ユニクロで5%ポイント還元（12/15・25）",
-   "desc": "毎月5・15・25日はエントリーで5%還元だよ。",
-   "date": "2026-12-25",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3387804.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3387804/image1.jpg",
-   "ai": false,
-   "added": "2026-12-15T08:20:00+09:00"
-  },
-  {
    "id": "e-sakuratown-telemarket-1219",
    "kind": "free",
    "title": "サクラタウンで冬のマーケット（12/19・20）無料",
@@ -234,6 +221,19 @@
    "img": "https://prcdn.freetls.fastly.net/release_image/7006/20688/7006-20688-59ce10726258f44b3eecdb1ef7140a85-2000x1000.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "ai": false,
    "added": "2026-12-16T19:20:00+09:00"
+  },
+  {
+   "id": "e-nanbata-mochi-1220",
+   "kind": "facility",
+   "title": "難波田城公園でつきたてお餅（12/20）",
+   "desc": "公園の田んぼのもち米だよ。11時から1パック350円、売り切れたらおしまい。",
+   "date": "2026-12-20",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokkuraiti.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-mochi-1220.jpg",
+   "ai": true,
+   "added": "2026-12-17T08:30:00+09:00"
   }
  ],
  "shops": [
