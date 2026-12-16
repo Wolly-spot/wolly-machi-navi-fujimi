@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:20:00+09:00",
+ "updatedAt": "2026-12-16T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -221,6 +221,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3387804/image1.jpg",
    "ai": false,
    "added": "2026-12-15T08:20:00+09:00"
+  },
+  {
+   "id": "e-sakuratown-telemarket-1219",
+   "kind": "free",
+   "title": "サクラタウンで冬のマーケット（12/19・20）無料",
+   "desc": "キッチンカーや合唱・ゴスペルのステージもあるよ。夜はライトアップも見てね。",
+   "date": "2026-12-19",
+   "area": "所沢市",
+   "src": "KADOKAWA",
+   "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16193.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/7006/20688/7006-20688-59ce10726258f44b3eecdb1ef7140a85-2000x1000.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "ai": false,
+   "added": "2026-12-16T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -247,18 +260,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-jomonkaishin.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "s-lalaport-gap-popup",
-   "kind": "event",
-   "title": "ららぽーと富士見にGapのPOP UP（〜12/15）",
-   "desc": "Gapの期間限定ショップが出てるよ。のぞいてみてね。",
-   "date": "2026-12-15",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3706880/image1.jpg",
-   "ai": false,
-   "added": "2026-12-03T19:20:00+09:00"
   },
   {
    "id": "s-kakigoya-aeon",
@@ -586,6 +587,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-15T08:20:00+09:00"
+  },
+  {
+   "id": "n-fujimino-madoguchi",
+   "kind": "mama",
+   "title": "ふじみ野市役所の窓口時間が短くなるよ",
+   "desc": "2/1から受付は9時〜16時30分。こども家庭センターも同じだよ。",
+   "date": "2027-02-01",
+   "src": "ふじみ野市",
+   "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/keieisenryakushitsu/gyouseikaikaku/17812.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-madoguchi.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-16T19:20:00+09:00"
   }
  ]
 }
