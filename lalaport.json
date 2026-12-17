@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-18T06:35:52+09:00",
+ "updatedAt": "2026-12-18T08:16:33+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3721357,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3721357.html",
+   "title": "新作コレクション！PEANUTS×Afternoon Tea",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3721357/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T08:16:33+09:00",
+   "rank": 0
+  },
   {
    "kind": "info",
    "id": 3721239,
@@ -37,6 +49,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720840/image1.jpg",
    "date": "2026-12-17",
    "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3720820,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720820.html",
+   "title": "心くすぐる、いちごデザインアイテムが新登場！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720820/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T08:16:33+09:00",
    "rank": 0
   },
   {

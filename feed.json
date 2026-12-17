@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T19:20:00+09:00",
+ "updatedAt": "2026-12-18T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -238,6 +238,18 @@
  ],
  "shops": [
   {
+   "id": "s-lightup-tonarie-seiko",
+   "kind": "event",
+   "title": "トナリエふじみ野などの冬のライトアップ",
+   "desc": "通路の電球やトナカイがきれいだよ。教習所は外から見てね",
+   "date": "2026-12-18",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/18/light-up/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4221-1-e1797520463184.jpeg",
+   "ai": false,
+   "added": "2026-12-18T08:20:00+09:00"
+  },
+  {
    "id": "s-yaoko-lalaport-maguro-1219",
    "kind": "event",
    "title": "ららぽーと富士見のヤオコーでマグロ解体ショー（12/19）",
@@ -308,18 +320,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/5e508cd736a63d2cbdc6b3ca70ed21a9.jpg",
    "ai": false,
    "added": "2026-12-05T08:20:00+09:00"
-  },
-  {
-   "id": "s-yanagishita-2026",
-   "kind": "info",
-   "title": "難波田城公園のとなり「柳した」営業スタート",
-   "desc": "土日のランチ営業が始まったよ。公園のモミジ散歩のあとに寄ってみてね。",
-   "date": "2026-12-05",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/06/nanbatajyoukouen-4/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3927.jpeg",
-   "ai": false,
-   "added": "2026-12-06T08:12:00+09:00"
   },
   {
    "id": "s-avail-vivamall-oi",
@@ -432,6 +432,19 @@
  ],
  "news": [
   {
+   "id": "n-miyoshi-cfci",
+   "kind": "kosodate",
+   "title": "三芳町がユニセフの「子どもにやさしいまち」に",
+   "desc": "県内で初めて承認されたよ。子どもの声をまちづくりに活かすんだって",
+   "date": "2026-12-14",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/info/2026-miyoshi-CFCI.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-cfci.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-18T08:20:00+09:00"
+  },
+  {
    "id": "n-fujimi-narisumashi-mail",
    "kind": "safety",
    "title": "市長をかたるあやしいメールに注意",
@@ -480,19 +493,6 @@
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kosodateshienka/kosodateshiengakari/17889.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kodomo-seiboryoku-boshi.jpg",
-   "ai": true,
-   "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-fujimino-artfesta-ws",
-   "kind": "kids",
-   "important": false,
-   "title": "アートフェスタのワークショップ予約",
-   "desc": "1/23・24にステラ・ウェストで。ピザ作りやバルーンアートも。先着順だよ。",
-   "date": "2027-01-23",
-   "src": "ふじみ野市",
-   "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/bunka_sportsshinkoka/bunkashinkogakari/artfesta/202601240125_1/17441.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-artfesta-ws.jpg",
    "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
   },
