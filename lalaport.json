@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-17T10:26:19+09:00",
+ "updatedAt": "2026-12-17T19:13:44+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "info",
+   "id": 3721239,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3721239.html",
+   "title": "【お知らせ】12/17(木) 一部のお客様で三井ショッピングパークアプリ「ポイントQR」「アプリde支払い」が表示されない",
+   "shop": "",
+   "cat": "施設のお知らせ",
+   "img": "",
+   "date": "2026-12-17",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3720961,
@@ -13,6 +25,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720961/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T06:37:02+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3720840,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720840.html",
+   "title": "12/26（土）発売！SAKURA Collection",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720840/image1.jpg",
+   "date": "2026-12-17",
+   "added": "2026-12-17T19:13:44+09:00",
    "rank": 0
   },
   {
@@ -41,6 +65,18 @@
   },
   {
    "kind": "shop",
+   "id": 3720451,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720451.html",
+   "title": "【1FメガネのOWNDAYS】機能性レンズ売上上位『UV&ブルーライトカットレンズ』が今年最後の特別プライ スに!",
+   "shop": "OWNDAYS",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720451/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3718888,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718888.html",
    "title": "ZARA | WINTER SALE 12/17(木)～",
@@ -49,6 +85,78 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718888/image1.jpg",
    "date": "2026-12-17",
    "added": "2026-12-17T10:26:19+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718751,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718751.html",
+   "title": "ティラミス ショコリキサー",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718751/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718746,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718746.html",
+   "title": "100周年 サブレショコラ アソートメント 8個入",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718746/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718744,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718744.html",
+   "title": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718744/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718742,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718742.html",
+   "title": "ウィンター ベイクド アソートメント 18個入",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718742/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718727,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718727.html",
+   "title": "ゴディバ ホリデー クッキー アソートメント",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718727/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3718724,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718724.html",
+   "title": "2026ブラックフライデー ハッピーバッグ A",
+   "shop": "ゴディバ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718724/image1.jpg",
+   "date": "2026-12-15",
+   "added": "2026-12-17T19:13:44+09:00",
    "rank": 0
   },
   {
@@ -1020,18 +1128,6 @@
    "rank": 0
   },
   {
-   "kind": "info",
-   "id": 1548138,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/1548138.html",
-   "title": "グルメクーポン対象店舗のご案内",
-   "shop": "",
-   "cat": "施設のお知らせ",
-   "img": "",
-   "date": "2024-11-01",
-   "added": "2026-12-17T06:37:02+09:00",
-   "rank": 0
-  },
-  {
    "kind": "pickup",
    "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/pot",
@@ -1250,6 +1346,18 @@
    "rank": 2
   },
   {
+   "kind": "shop",
+   "id": 3720458,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720458.html",
+   "title": "【1FメガネのHarry Potter×OWNDAYS】待望の第3弾！ホグワーツ4寮、クィディッチ、ダークアーツの世界のメガネ",
+   "shop": "OWNDAYS",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720458/image1.jpg",
+   "date": "2026-12-16",
+   "added": "2026-12-17T19:13:44+09:00",
+   "rank": 2
+  },
+  {
    "kind": "event",
    "id": 3718844,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html",
@@ -1454,6 +1562,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708736/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-05T08:14:19+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "info",
+   "id": 3708552,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3708552.html",
+   "title": "年末年始の特殊営業店舗について",
+   "shop": "",
+   "cat": "施設のお知らせ",
+   "img": "",
+   "date": "2026-12-11",
+   "added": "2026-12-17T19:13:44+09:00",
    "rank": 2
   },
   {
@@ -2453,18 +2573,6 @@
    "cat": "施設のお知らせ",
    "img": "",
    "date": "2025-04-01",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "info",
-   "id": 2136505,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/2136505.html",
-   "title": "シェアサイクル「ダイチャリ」の利用開始について",
-   "shop": "",
-   "cat": "施設のお知らせ",
-   "img": "",
-   "date": "2022-04-05",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 2
   },

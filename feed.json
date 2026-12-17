@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:30:00+09:00",
+ "updatedAt": "2026-12-17T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-2000pt",
@@ -237,6 +237,18 @@
   }
  ],
  "shops": [
+  {
+   "id": "s-yaoko-lalaport-maguro-1219",
+   "kind": "event",
+   "title": "ららぽーと富士見のヤオコーでマグロ解体ショー（12/19）",
+   "desc": "15:30から。目の前でさばくのを見られるよ、親子でどうぞ。",
+   "date": "2026-12-19",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/17/event/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4295-e1797432559422.jpeg",
+   "ai": false,
+   "added": "2026-12-17T19:20:00+09:00"
+  },
   {
    "id": "s-lorrainebrow-tonarie",
    "kind": "open",
