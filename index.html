@@ -1951,6 +1951,24 @@ body.ac-open .ac-nav{background:linear-gradient(rgba(255,255,255,.8),rgba(255,25
 .ac-entry .dots i:first-child{margin-left:0}
 .ac-entry b{font-size:14px}.ac-entry small{display:block;font-size:11px;color:#6B6F8C;font-weight:600}
 .ac-entry>i{margin-left:auto;font-style:normal;font-size:20px;color:#8A8DB0}
+
+/* お金のお知らせボタン */
+.ac-nb{display:flex;align-items:center;gap:10px;margin:12px 2px 2px;padding:11px 14px;border-radius:18px;text-decoration:none;color:#1F2140;background:linear-gradient(110deg,#FFF6CF,#FFFBEA);box-shadow:0 0 0 1.5px #F4D46A inset,0 8px 16px -12px #B68A00}
+.ac-nb .b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;font-size:18px;box-shadow:0 0 0 2px #EFB300}
+.ac-nb b{display:block;font-size:14px}.ac-nb small{display:block;font-size:11.5px;color:#6B6F8C;font-weight:600;line-height:1.45}
+.ac-nb>i{margin-left:auto;font-style:normal;font-size:20px;color:#B68A00}
+.sch-fold.ac-flash{box-shadow:0 0 0 3px #EFB300,0 0 22px rgba(239,179,0,.55);transition:box-shadow .3s}
+/* 丸をタップしたときの説明（すきとおった画面） */
+#acPeek{position:fixed;inset:0;z-index:9500;display:grid;place-items:center;padding:24px;background:rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px) saturate(1.3);backdrop-filter:blur(10px) saturate(1.3);opacity:0;transition:opacity .22s}
+#acPeek.on{opacity:1}
+#acPeek .acp-c{width:min(330px,100%);text-align:center;padding:22px 20px 16px;border-radius:26px;background:rgba(255,255,255,.62);box-shadow:0 0 0 1.5px rgba(255,255,255,.9) inset,0 0 0 2.5px color-mix(in srgb,var(--k) 40%,transparent),0 24px 50px -18px color-mix(in srgb,var(--k) 70%,#000);transform:translateY(18px) scale(.92);transition:transform .32s cubic-bezier(.2,1.4,.4,1)}
+#acPeek.on .acp-c{transform:none}
+#acPeek .acp-o{width:78px;height:78px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 0 0 3px var(--k),0 10px 20px -10px var(--k)}
+#acPeek .acp-o svg{width:46px;height:46px}
+#acPeek b{display:block;font-size:17px;color:#1F2140;margin-bottom:6px}
+#acPeek p{margin:0 0 16px;font-size:14px;line-height:1.75;color:#3A3D5C;text-align:left}
+#acPeek .acp-go{display:block;width:100%;border:0;border-radius:999px;padding:13px;font:inherit;font-size:15px;font-weight:800;color:#fff;background:var(--k);box-shadow:0 10px 20px -10px var(--k);cursor:pointer}
+#acPeek .acp-x{margin-top:8px;border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#6B6F8C;padding:8px 14px;cursor:pointer}
 /* 一覧から入ったときの「もどる」 */
 #acBack{position:fixed;z-index:9000;left:50%;top:calc(72px + env(safe-area-inset-top,0px));transform:translate(-50%,-14px);opacity:0;pointer-events:none;border:0;border-radius:999px;padding:11px 18px 11px 14px;font:inherit;font-size:13.5px;font-weight:800;color:#fff;background:linear-gradient(100deg,#FF5FA2,#B977FF 50%,#3D8BFF);box-shadow:0 0 0 2px #fff,0 10px 24px -8px rgba(90,90,239,.7);display:flex;align-items:center;gap:6px;transition:opacity .25s,transform .25s;white-space:nowrap}
 #acBack.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
@@ -2995,8 +3013,8 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="hl-row"><h1 id="helloTitle">こんにちは</h1><button type="button" class="hl-wg" data-wgt aria-controls="wGuide" aria-expanded="false" aria-label="Wolly街ナビってなに？"><span>Wolly街ナビ</span><span>ってなに？</span></button></div><p id="helloSub" hidden>富士見・ふじみ野・三芳の暮らしを、近くから。</p>
         <div class="members" id="membersStrip"></div>
       </div>
-      <!--actop--><a class="ac-top" id="acTop" href="#cats-all"><span class="ac-dots"><i style="--c:#FF5FA2"></i><i style="--c:#1FB2E8"></i><i style="--c:#EFB300"></i><i style="--c:#B977FF"></i><i style="--c:#14ABA3"></i><i style="--c:#5A5AEF"></i><i style="--c:#E5508C"></i></span><span class="ac-tt"><b>カテゴリーから探す</b><small>妊娠から高校入学まで</small></span><span class="ac-go">ひらく</span></a><!--/actop--><!--oya-html--><nav class="oya" id="oyaNav" aria-label="やりたいことからさがす" hidden></nav><!--/oya-html--><!--wguide--><section class="wg" id="wGuide"></section>
-      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
+      <!--oya-html--><nav class="oya" id="oyaNav" aria-label="やりたいことからさがす" hidden></nav><!--/oya-html--><!--wguide--><section class="wg" id="wGuide"></section>
+      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--actop--><a class="ac-top" id="acTop" href="#cats-all"><span class="ac-dots"><i style="--c:#FF5FA2"></i><i style="--c:#1FB2E8"></i><i style="--c:#EFB300"></i><i style="--c:#B977FF"></i><i style="--c:#14ABA3"></i><i style="--c:#5A5AEF"></i><i style="--c:#E5508C"></i></span><span class="ac-tt"><b>カテゴリーから探す</b><small>妊娠から高校入学まで</small></span><span class="ac-go">ひらく</span></a><!--/actop--><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
   <div class="lala-hd"><div><div class="eyebrow">LALAPORT FUJIMI</div><h2><span class="lala-xm" aria-hidden="true">🎄</span>ららぽーと富士見のお知らせ</h2></div><a class="more" href="https://mitsui-shopping-park.com/lalaport/fujimi/" target="_blank" rel="noopener">公式サイト ↗</a></div>
   <div class="lala-gar" aria-hidden="true"><span>❄️</span><span>🎁</span><span>⭐</span><span>🔔</span><span>🎅</span><span>❄️</span></div>
   <div class="filt lala-tabs" role="group" aria-label="お知らせの種類" id="lalaTabs"></div>
@@ -3272,7 +3290,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12180151";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12180210";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5656,7 +5674,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12180151");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12180210");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7111,9 +7129,9 @@ function acSecs(){
    {n:"赤ちゃん・健診",s:"0歳〜3歳ごろ",e:"👶",c:"#1FB2E8",it:[
      ["乳幼児健診","#kenshin","age"],["予防接種","#vaccine","plaster"],["幼児の歯科健診","#dk-kid","tooth"],["子どもの医療費","#m-3","cross"]]},
    {n:"急病・病院",s:"夜・休日・家の近くの病院",e:"🚑",c:"#3D8BFF",it:[
-     ["子どもの急病","#kyubyo","temp"],["急患電話マップ","#x-"+ky,"moon"],["休日の歯医者さん","#hdent","tooth"],["声で電話をさがす","act:vtel","phone"],
+     ["子どもの急病","#kyubyo","temp"],["急患電話マップ","#x-"+ky,"amb"],["休日の歯医者さん","#hdent","tooth"],["声で電話をさがす","act:vtel","phone"],
      ["家の近くで探す","#near","map"]].concat(nr.filter(x=>!/産婦人科|不妊/.test(x[0])))},
-   {n:"もらえるお金",s:"手当・助成・補助・お手伝い",e:"💰",c:"#EFB300",it:[["もらえるお金（ぜんぶ）","#okane","coin"],["使えるかもしれない制度","#seido","docs"]].concat(money)},
+   {n:"もらえるお金",s:"手当・助成・補助・お手伝い",e:"💰",c:"#EFB300",nb:1,it:[["もらえるお金（ぜんぶ）","#okane","coin"],["使えるかもしれない制度","#seido","docs"]].concat(money)},
    {n:"保活・預ける",s:"保育園さがし〜一時保育",e:"🏠",c:"#B977FF",it:[
      ["保活ナビ","#hokatsu","house"]].concat(hk,[["預け先を探す","#azuke","nursery"],["園をさがす","#ensearch","map"],["近くの園を地図で","view:"+AZUKARI_ID+"?near=1","map"],
      ["一時保育","#ichiji","bus"],["病児・病後児保育","#byouji","bed"],["子育て支援センター","view:near?g=hub","hand"]])},
@@ -7135,17 +7153,94 @@ function acSecs(){
      ["わたしのスケジュール","#sched","cal"],["いま流行っている病気","#anshin","cross"],["ゴミの日","#gomi","docs"],["きょうのくらしメモ","#kurashi","bulb"],["ニュース","#news","mail"]]}
   ];
 }
-function acIc(ic){if(ic.startsWith("L:"))return lessonSvg(ic.slice(2));ic={yen:"compare",list:"check",book:"docs",ruler:"compare"}[ic]||ic;return relIc(ic)}
+const AC_AMB='<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1F2140" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 27V14a3 3 0 0 1 3-3h17v16z" fill="#fff"/><path d="M24 15h6l6 7v5H24z" fill="#DDEBFF"/><path d="M26.5 17.5h3.2l3.3 4h-6.5z" fill="#8FC2FF" stroke-width="1.6"/><rect x="11" y="6.5" width="6" height="4.5" rx="1.5" fill="#FF5A8A"/><circle cx="11" cy="29" r="3.6" fill="#fff"/><circle cx="29" cy="29" r="3.6" fill="#fff"/></g><path d="M14 14.5v8M10 18.5h8" stroke="#FF3D77" stroke-width="3" stroke-linecap="round"/><path d="M4 23h20" stroke="#3D8BFF" stroke-width="1.6"/></svg>';
+function acIc(ic){if(ic==="amb")return AC_AMB;if(ic.startsWith("L:"))return lessonSvg(ic.slice(2));ic={yen:"compare",list:"check",book:"docs",ruler:"compare"}[ic]||ic;return relIc(ic)}
 function acBtn(x,c){const [t,to,ic,sub]=x;
   const at=to.startsWith("view:")?`href="#" data-acv="${esc(to.slice(5))}" data-vt="${esc(t)}"`:to.startsWith("act:")?`href="#" data-acact="${to.slice(4)}"`:`href="${to}" data-acgo`;
-  return `<a class="acb" ${at} data-acn="${esc(t)}" style="--k:${c}"><span class="o">${acIc(ic)}</span><b>${esc(t)}${sub?`<small>${esc(sub)}</small>`:""}</b></a>`}
+  return `<a class="acb" ${at} data-acto="${esc(to)}" data-acn="${esc(t)}" style="--k:${c}"><span class="o">${acIc(ic)}</span><b>${esc(t)}${sub?`<small>${esc(sub)}</small>`:""}</b></a>`}
 function sheetCatsAll(){const S=acSecs();let n=0;S.forEach(x=>x.it.forEach(i=>{if(Array.isArray(i))n++}));
-  return `<div class="ac"><div class="ac-hd"><h3>カテゴリーいちらん</h3><p>妊娠から高校入学まで、Wolly街ナビのぜんぶ（${n}こ）。丸をタップすると、そのページへ行くよ。</p>
+  return `<div class="ac"><div class="ac-hd"><h3>カテゴリーいちらん</h3><p>妊娠から高校入学まで、Wolly街ナビのぜんぶ（${n}こ）。丸をタップすると、なにが調べられるか出るよ。</p>
     <label class="ac-q"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="acQ" type="search" placeholder="なまえでしぼる（例：歯・お金・サッカー）" autocomplete="off"></label></div>
     <nav class="ac-nav">${S.map((x,i)=>`<button type="button" data-acj="${i}" style="--c:${x.c}"><i>${x.e}</i>${esc(x.n)}</button>`).join("")}</nav>
     ${S.map((x,i)=>{const k=x.it.filter(Array.isArray).length;return `<section class="ac-sec" id="acs-${i}" style="--c:${x.c}"><div class="ac-st"><span class="n">${x.e}</span><span><b>${esc(x.n)}</b><small>${esc(x.s)}</small></span><em>${k}こ</em></div>
-      <div class="ac-g">${x.it.map(it=>Array.isArray(it)?acBtn(it,x.c):`<div class="ac-lg">${esc(it.lg)}</div>`).join("")}</div></section>`}).join("")}
+      <div class="ac-g">${x.it.map(it=>Array.isArray(it)?acBtn(it,x.c):`<div class="ac-lg">${esc(it.lg)}</div>`).join("")}</div>${x.nb?`<a class="ac-nb" href="#sched" data-acnb><span class="b">🔔</span><span><b>お知らせしてほしい</b><small>しめきり・申しこみの時期に届くお知らせを、えらべるよ</small></span><i>›</i></a>`:""}</section>`}).join("")}
     <p class="ac-none" id="acNone">見つからなかったよ。ほかのことばでためしてね</p></div>`}
+
+/* 丸をタップ → 何を調べられるかを、すきとおった画面でふわっと */
+const AC_D={"妊娠・出産ガイド":"赤ちゃんを考えたときから生まれたあとまで、やることを順番に。予定日を入れると日にちも出るよ。",
+"産婦人科":"近くの産婦人科・助産院を、地図で近い順にさがせるよ。里帰り先の県でもさがせるよ。",
+"不妊治療の病院":"不妊治療をしている病院を、地図で近い順に。さいたま市・埼玉県・東京都で見られるよ。",
+"妊婦の歯科健診":"妊娠中に無料で受けられる歯の健診のこと。受けられる歯医者さんもさがせるよ。",
+"乳幼児健診":"1か月・4か月・10か月・1歳6か月・3歳の健診のこと。お子さんの「いまの時期」もわかるよ。",
+"予防接種":"いつ・どのワクチンを受けるかのスケジュール。病気のことも絵で見られるよ。",
+"幼児の歯科健診":"子どもの歯の健診のこと。受けられる歯医者さんを地図でさがせるよ。",
+"子どもの急病":"夜・休日に子どもがぐあい悪くなったときの、電話・病院・薬局をまとめたよ。",
+"急患電話マップ":"夜・休日に相談できる電話（#8000など）と、あいている急患診療所がわかるよ。",
+"休日の歯医者さん":"日曜・祝日にみてもらえる歯医者さんのこと。場所と電話がわかるよ。",
+"声で電話をさがす":"行き先を話すだけで、保育園・学童・病院などの電話番号が出るよ。",
+"家の近くで探す":"小児科・歯医者・薬局・公園など、家の近くの場所を地図で近い順にさがせるよ。",
+"もらえるお金（ぜんぶ）":"手当・助成・補助など、子育てでもらえるお金をまとめて見られるよ。",
+"使えるかもしれない制度":"おうちのようすによって使えるかもしれない制度を、ひとつずつ見られるよ。",
+"保活ナビ":"保育園に入るまでの準備を、STEPの順番にまとめたよ。",
+"預け先を探す":"一時保育・病児保育・保育園など、子どもを預けられるところをえらべるよ。",
+"園をさがす":"保育園・幼稚園・支援センターをさがす入口だよ。",
+"近くの園を地図で":"家から近い保育園・幼稚園を、立体の地図で近い順に見られるよ。",
+"一時保育":"用事やリフレッシュのときに、短い時間だけ預けられる園と、使い方がわかるよ。",
+"病児・病後児保育":"病気のときに預けられる施設と、予約のしかたがわかるよ。",
+"子育て支援センター":"親子で遊んだり、子育ての相談ができる場所を地図でさがせるよ。",
+"週末どこ行く":"今週末のイベントと、お子さんの年齢に合うおでかけ先を見られるよ。",
+"公園":"駐車場のある公園や、公園の口コミを見られるよ。",
+"駐車場のある公園マップ":"駐車場のある公園を地図で。台数・遊べるもの・100の質問が見られるよ。",
+"家の近くの公園":"家の近くの公園を、遊具・トイレ・駐車場でしぼって近い順にさがせるよ。",
+"おでかけスポット":"博物館・プール・動物園・温泉など、親子で行けるおでかけ先を地図で見られるよ。",
+"今週のイベント":"今週・今月の子ども向けイベントや、無料のイベントを見られるよ。",
+"地域のお店":"近くのお店のお知らせ・オープン情報を見られるよ。",
+"Wolly限定クーポン":"Wollyだけのクーポン。いま準備しているよ。",
+"児童センター":"児童センター・放課後みんなのひろばを地図でさがせるよ。",
+"こども食堂":"近くのこども食堂を地図でさがせるよ。",
+"習い事（ぜんぶ）":"いまのっている習い事をぜんぶ。ジャンルごとにえらべるよ。",
+"小学校マップ":"市立小学校の場所・学区・人数を地図で見られるよ。",
+"中学校マップ":"市立中学校の場所・学区・人数を地図で見られるよ。",
+"入学準備":"入学までの流れ・健康診断・持ちもの・費用を順番に見られるよ。",
+"ランドセル":"ランドセルの人気の色・値段・えらび方を、絵でくらべられるよ。",
+"入学準備金":"小学校・中学校に入るときにもらえるお金のこと。もらえる人のめやすもわかるよ。",
+"学童・放課後":"学童（放課後児童クラブ）のしくみと、申しこみ方がわかるよ。",
+"学童マップ":"学童を地図で近い順にさがせるよ。",
+"学校生活":"給食・1年の予定・登下校・PTAなど、学校の毎日のことがわかるよ。",
+"学校生活・学習":"中学校の毎日の生活と、勉強のことがわかるよ。",
+"教育費・支援":"学校でかかるお金と、使える手助け（就学援助など）がわかるよ。",
+"学習サポート":"勉強を手伝ってくれる教室や、家での勉強のしかたがわかるよ。",
+"悩み・相談":"いじめ・友だち・学校のことを相談できるところがわかるよ。",
+"進学・転校":"引っこし・転校・中学校への進学の手つづきがわかるよ。",
+"転校・進学の手続き":"引っこし・転校・高校への進学の手つづきがわかるよ。",
+"特別支援教育":"特別支援学級・特別支援学校のことと、場所がわかるよ。",
+"部活動・放課後":"中学校の部活動や、放課後のすごし方がわかるよ。",
+"高校受験・進路":"高校受験のスケジュールや、進路のえらび方がわかるよ。",
+"わたしのスケジュール":"お知らせとじぶんの予定を、カレンダーでまとめて見られるよ。",
+"いま流行っている病気":"さいたま市でいまはやっている病気と、みんなのクチコミが見られるよ。",
+"ゴミの日":"住んでいるところのゴミの日がわかるよ。",
+"きょうのくらしメモ":"天気に合わせた、きょうのくらしのひとことを見られるよ。",
+"ニュース":"さいたま市の子育てのニュース・お店情報を見られるよ。"};
+function acDesc(t,to){if(AC_D[t])return AC_D[t];
+  let m=/^#m-(\d+)$/.exec(to);if(m&&MONEY[+m[1]]){const x=MONEY[+m[1]];return [x.one,x.num].filter(Boolean).join("。")+"。だれが・どこで申しこむかもわかるよ。"}
+  m=/^#h-(\d+)$/.exec(to);if(m&&HOKATSU[+m[1]]){const x=HOKATSU[+m[1]];return x.lead||x.k||""}
+  if(/^#l-/.test(to))return t+"の教室を、区ごと・家から近い順にさがせるよ。曜日や月謝も見られるよ。";
+  if(/^view:near\?g=/.test(to))return "家の近くの"+t+"を、地図で近い順にさがせるよ。";
+  return t+"のことを見られるよ。"}
+function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
+  const d=acDesc(t,a.dataset.acto||"");const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}"><span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p><button type="button" class="acp-go">ひらく ›</button><button type="button" class="acp-x">とじる</button></div>`;
+  document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
+  w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
+function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
+function acGo(a){const y=$("#sheet").scrollTop;
+  if(a.dataset.acv!=null){acFrom={y,view:1};openViewer(a.dataset.acv,a.dataset.vt);acPaint();return}
+  if(a.dataset.acact==="vtel"){acFrom=null;closeSheet();history.replaceState(null,"",location.pathname+location.search);try{window.openVoiceTel()}catch(_){}return}
+  const h=a.getAttribute("href");acFrom={y,home:/^#go-(event|shopnews|coupon)$/.test(h)};location.hash=h.slice(1);setTimeout(acPaint,50)}
+function acNotice(){const y=$("#sheet").scrollTop;window._schFold=Object.assign(window._schFold||{},{"お知らせの種類":true,"えらべるお知らせ":true});acFrom={y};location.hash="sched";
+  let n=0;const t=setInterval(()=>{const d=[...document.querySelectorAll("#sheetBody .sch-fold>summary")].find(s=>s.textContent.includes("えらべるお知らせ"));
+    if(d||++n>30){clearInterval(t);if(d){d.parentNode.open=true;d.closest(".sch-kinds").open=true;d.scrollIntoView({behavior:"smooth",block:"start"});d.parentNode.classList.add("ac-flash");setTimeout(()=>d.parentNode.classList.remove("ac-flash"),2400)}acPaint()}},100)}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")acPeekClose()});
 /* 一覧から入ったかどうか：入ったときだけ「‹ カテゴリー一覧にもどる」 */
 let acFrom=null;/* {y:一覧のスクロール位置, home:ホームへ移るカテゴリーか} */
 function acPaint(){const inList=sheetKind==="cats-all";document.body.classList.toggle("ac-open",inList&&document.body.classList.contains("sheet-open"));const b=$("#acBack");if(!b)return;const on=!!acFrom&&(!inList||viewerOpen),bar=$("#viewer .vbar"),ib=on&&viewerOpen&&bar;
@@ -7157,11 +7252,9 @@ document.body.insertAdjacentHTML("beforeend",`<button id="acBack" type="button">
 $("#acBack").addEventListener("click",acReturn);
 document.addEventListener("click",e=>{
   const j=e.target.closest("[data-acj]");if(j){const t=document.getElementById("acs-"+j.dataset.acj);if(t)t.scrollIntoView({behavior:"smooth",block:"start"});return}
+  const nb=e.target.closest("[data-acnb]");if(nb&&nb.closest("#sheetBody")){e.preventDefault();e.stopPropagation();acNotice();return}
   const a=e.target.closest(".acb");if(!a||!a.closest("#sheetBody"))return;
-  const y=$("#sheet").scrollTop;
-  if(a.dataset.acv!=null){e.preventDefault();e.stopPropagation();acFrom={y,view:1};openViewer(a.dataset.acv,a.dataset.vt);acPaint();return}
-  if(a.dataset.acact==="vtel"){e.preventDefault();acFrom=null;closeSheet();history.replaceState(null,"",location.pathname+location.search);try{window.openVoiceTel()}catch(_){}return}
-  acFrom={y,home:/^#go-(event|shopnews|coupon)$/.test(a.getAttribute("href"))};setTimeout(acPaint,50)},true);
+  e.preventDefault();e.stopPropagation();acPeekOpen(a)},true);
 document.addEventListener("input",e=>{if(e.target.id!=="acQ")return;const q=nz(e.target.value);const w=$("#sheetBody .ac");if(!w)return;w.classList.toggle("q",!!q);let any=0;
   w.querySelectorAll(".ac-sec").forEach(sec=>{let k=0;sec.querySelectorAll(".acb").forEach(b=>{const t=nz(b.dataset.acn);const on=!q||t.includes(q)||READ.some(([r,kj])=>r.startsWith(q)&&t.includes(nz(kj)));b.hidden=!on;if(on)k++});sec.hidden=!k;any+=k});
   $("#acNone").style.display=any?"none":"block"});
@@ -7401,7 +7494,7 @@ const oyaQ=v=>v==null||v===""?`<span class="lc-q">要確認</span>`:esc(v).repla
 function oyaNav(){const n=$("#oyaNav");if(!n)return;if(!OYA_ON){n.hidden=true;return}
   n.innerHTML=`<div class="oya-g">
    <a class="oya-b o1" href="#" data-view="weekend" data-vt="週末、こどもとどこ行く〜"><i aria-hidden="true">🌳</i><span><b>週末、こどもとどこ行く〜</b><small>イベント・あそび場</small></span><em aria-hidden="true">›</em></a>
-   <a class="oya-b o2" href="#th-lesson"><i aria-hidden="true">🤸</i><span><b>年齢と曜日で習い事を探す</b><small>習い事</small></span><em aria-hidden="true">›</em></a>
+   <!-- 12/18 年齢と曜日で習い事を探す は、カテゴリー一覧があるので外した（まなさん） -->
    <a class="oya-b o3" href="#oya-tsuchi"><i aria-hidden="true">🔔</i><span><b>うちの子に関係ある締切を知る</b><small>お知らせの見本・設定</small></span><em aria-hidden="true">›</em></a></div>`;
   n.onclick=e=>{const b=e.target.closest("[data-view]");if(b){e.preventDefault();oyaTap("週末どこ行く");openViewer(b.dataset.view,b.dataset.vt)}};  /* 12/08 週末どこ行く → pages/weekend.html */
   n.hidden=false}
@@ -8246,8 +8339,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12180151").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12180151").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12180210").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12180210").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
