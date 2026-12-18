@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-18T08:16:33+09:00",
+ "updatedAt": "2026-12-18T19:14:16+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3723001,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723001.html",
+   "title": "新規入会で300ポイントプレゼント！",
+   "shop": "ハンズ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723001/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3721357,
@@ -13,18 +25,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3721357/image1.jpg",
    "date": "2026-12-18",
    "added": "2026-12-18T08:16:33+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "info",
-   "id": 3721239,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3721239.html",
-   "title": "【お知らせ】12/17(木) 一部のお客様で三井ショッピングパークアプリ「ポイントQR」「アプリde支払い」が表示されない",
-   "shop": "",
-   "cat": "施設のお知らせ",
-   "img": "",
-   "date": "2026-12-17",
-   "added": "2026-12-17T19:13:44+09:00",
    "rank": 0
   },
   {
@@ -97,6 +97,31 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720451/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T19:13:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3719906,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3719906.html",
+   "title": "Yogibo クリスマスセール2026",
+   "shop": "Yogibo Store",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3719906/image1.jpg",
+   "date": "2026-12-17",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3719444,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3719444.html",
+   "title": "三井ショッピングパークカード《セゾン》会員様限定！ 総額100万円のお買物・お食事券プレゼント！ ららぽ de ステップアップ",
+   "shop": "",
+   "cat": "その他キャンペーン",
+   "period": "レシート対象期間：2026年12月26日（土）～12月30日（水）、引換期間： 2026年12月29日（火）・12月30日（水）",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3719444/image1.jpg",
+   "date": "",
+   "added": "2026-12-18T19:14:16+09:00",
    "rank": 0
   },
   {
@@ -526,6 +551,19 @@
    "rank": 0
   },
   {
+   "kind": "event",
+   "id": 3708219,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219.html",
+   "title": "期間限定 ポップアップ ガトーフェスタ ハラダ",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2027/1/5(火)～1/11(月・祝)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3708219/image1.jpg",
+   "date": "",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 0
+  },
+  {
    "kind": "shop",
    "id": 3708046,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708046.html",
@@ -669,6 +707,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3702365/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-04T08:15:50+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3702170,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702170.html",
+   "title": "「＝LOVE」とのスペシャルコラボキャンペーン 『三井アウトレットパーク・ららぽーとをLOVEでうめつくしちゃお！』開催！",
+   "shop": "",
+   "cat": "音楽・ライブ",
+   "period": "2027/1/8(金)～1/20(水)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3702170/image1.jpg",
+   "date": "",
+   "added": "2026-12-18T19:14:16+09:00",
    "rank": 0
   },
   {
@@ -1296,6 +1347,18 @@
    "rank": 1
   },
   {
+   "kind": "shop",
+   "id": 3723531,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723531.html",
+   "title": "日本の色 ハイネックニット★",
+   "shop": "COMME CA STYLE",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723531/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 2
+  },
+  {
    "kind": "event",
    "id": 3722791,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3722791.html",
@@ -1310,6 +1373,30 @@
   },
   {
    "kind": "shop",
+   "id": 3721839,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3721839.html",
+   "title": "タケオキクチで素敵なクリスマスを！",
+   "shop": "TAKEO KIKUCHI",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3721839/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3721672,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3721672.html",
+   "title": "タケオキクチで素敵なクリスマスを！",
+   "shop": "TAKEO KIKUCHI",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3721672/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3721344,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3721344.html",
    "title": "コンタクトケア用品 HAPPY BAG 販売中！",
@@ -1318,6 +1405,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3721344/image1.jpg",
    "date": "2026-12-18",
    "added": "2026-12-18T01:51:59+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "info",
+   "id": 3721239,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3721239.html",
+   "title": "【お知らせ】12/17(木)発生の三井ショッピングパークアプリ一部機能の不具合と解消方法について（12/18更新）",
+   "shop": "",
+   "cat": "施設のお知らせ",
+   "img": "",
+   "date": "2026-12-17",
+   "added": "2026-12-17T19:13:44+09:00",
    "rank": 2
   },
   {
@@ -1342,6 +1441,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720458/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T19:13:44+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3719683,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3719683.html",
+   "title": "タケオキクチで素敵なクリスマスを！",
+   "shop": "TAKEO KIKUCHI",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3719683/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
    "rank": 2
   },
   {
@@ -1477,6 +1588,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712509/image1.jpg",
    "date": "2026-12-07",
    "added": "2026-12-07T20:46:51+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3712254,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712254.html",
+   "title": "スニーカーのメンテナンス承ります！",
+   "shop": "Ｒｉａｔ！",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712254/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-18T19:14:16+09:00",
    "rank": 2
   },
   {

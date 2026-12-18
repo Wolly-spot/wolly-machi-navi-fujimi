@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-18T08:20:00+09:00",
+ "updatedAt": "2026-12-18T19:13:39+09:00",
  "events": [
-  {
-   "id": "e-lalaport-2000pt",
-   "kind": "point",
-   "title": "お買い物と宿泊で2,000ptもらえる（12/1〜）",
-   "desc": "対象カードで合計5,000円以上使うともらえるよ。エントリーはいらないよ。",
-   "date": "2026-12-01",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3694309.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-lalaport-2000pt.jpg",
-   "ai": true,
-   "added": "2026-11-30T19:40:00+09:00"
-  },
   {
    "id": "e-binuma-kidsfes",
    "kind": "free",
@@ -234,6 +221,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-mochi-1220.jpg",
    "ai": true,
    "added": "2026-12-17T08:30:00+09:00"
+  },
+  {
+   "id": "e-lalaport-cocacola-1226",
+   "kind": "mall",
+   "title": "名前入りコーラのラベル作り（12/26）",
+   "desc": "ららぽーと富士見で先着200本、予約なしだよ。抽選会もあるよ。",
+   "date": "2026-12-26",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844/image1.jpg",
+   "ai": false,
+   "added": "2026-12-18T19:13:39+09:00"
   }
  ],
  "shops": [
@@ -272,18 +272,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_3829.jpeg",
    "ai": false,
    "added": "2026-12-02T09:47:05+09:00"
-  },
-  {
-   "id": "s-jomonkaishin",
-   "kind": "info",
-   "title": "富士見の地酒「縄文海進」12/16発売",
-   "desc": "市の特産品の純米吟醸。今年も冬だけの発売だよ。",
-   "date": "2026-12-16",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/03bussan/2013-1210-1234-127.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-jomonkaishin.jpg",
-   "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
   },
   {
    "id": "s-kakigoya-aeon",
@@ -428,6 +416,18 @@
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/261208_3.jpg",
    "ai": false,
    "added": "2026-12-13T10:55:00+09:00"
+  },
+  {
+   "id": "s-lalaport-gatefesta-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見にガトーフェスタハラダ（1/5〜）",
+   "desc": "ラスクで人気のお店が1/11まで期間限定で出るよ。",
+   "date": "2027-01-05",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219/image1.jpg",
+   "ai": false,
+   "added": "2026-12-18T19:13:39+09:00"
   }
  ],
  "news": [
