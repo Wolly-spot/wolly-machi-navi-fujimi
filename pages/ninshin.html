@@ -613,4 +613,17 @@ function launch(btn){
   })();
 }
 document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".rk");if(b)launch(b)},true);
-})();</script><!--/wolly-rocket--></body></html>
+})();</script><!--/wolly-rocket--><!--wolly-round--><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&display=swap"><style>b,strong,th,dt{font-weight:500}</style><script>(function(){
+var R='"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif';
+var BODY=/^\s*("?(Zen Maru Gothic|Noto Sans JP|Zen Kaku Gothic New|Hiragino Sans|Hiragino Kaku Gothic ProN|Hiragino Maru Gothic ProN|M PLUS 1p|M PLUS 1|Yu Gothic|Meiryo)"?|-apple-system|system-ui|BlinkMacSystemFont|sans-serif)\s*(,|$)/i;
+var SKIP=/Bebas|Dela|DotGothic|Mochiy|Kiwi|Yuji|Kaisei|Shippori|Cormorant|Georgia|Outfit|Roboto|Mincho/;
+var VARS=["--font","--font-body","--round","--f-body","--f-b"];
+function walk(rs){for(var i=0;i<rs.length;i++){var r=rs[i];var st=r.style;if(st){var ff=st.fontFamily||"";
+  if(ff&&BODY.test(ff)&&!SKIP.test(ff))st.setProperty("font-family",R,st.getPropertyPriority("font-family"));
+  for(var v=0;v<VARS.length;v++){var val=st.getPropertyValue(VARS[v]);if(val&&BODY.test(val.trim())&&!SKIP.test(val))st.setProperty(VARS[v],R)}
+  if(st.fontWeight&&!SKIP.test(st.fontFamily||"")){var w=+st.fontWeight;if(w>=600)st.setProperty("font-weight","500",st.getPropertyPriority("font-weight"))}}
+  if(r.cssRules)walk(r.cssRules)}}
+function run(){for(var i=0;i<document.styleSheets.length;i++){var rs;try{rs=document.styleSheets[i].cssRules}catch(e){continue}if(rs)walk(rs)}
+  var bf=getComputedStyle(document.body).fontFamily||"";if(BODY.test(bf)&&!SKIP.test(bf))document.body.style.fontFamily=R}
+if(document.body)run();else document.addEventListener("DOMContentLoaded",run);
+setTimeout(run,700);setTimeout(run,2500)})();</script><!--/wolly-round--></body></html>
