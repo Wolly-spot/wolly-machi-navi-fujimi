@@ -1904,7 +1904,7 @@ a.kml-tip .kml-go{flex:0 0 auto;font-size:11px;font-weight:900;color:#5A5AEF;whi
 #sheetBody .ac{padding-bottom:30px}
 .ac-hd{margin:46px 2px 10px}
 .ac-hd h3{margin:0;font-size:21px;letter-spacing:.02em;color:#1F2140}
-.ac-hd p{margin:4px 0 0;font-size:12.5px;color:#6B6F8C}
+.ac-hd p{margin:4px 0 0;font-size:13px;color:#4A4E6C}.ac-hd .ac-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .ac-q{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 13px;border-radius:999px;background:#fff;box-shadow:0 0 0 2px #E8E6FF inset}
 .ac-q input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:16px;background:transparent;color:#1F2140}
 .ac-q svg{width:18px;height:18px;flex:none;stroke:#8A8DB0;fill:none;stroke-width:2.4;stroke-linecap:round}
@@ -1942,7 +1942,7 @@ body.ac-open .ac-nav{background:linear-gradient(rgba(255,255,255,.8),rgba(255,25
 .ac-dots i{width:17px;height:17px;border-radius:50%;border:2.5px solid #fff;margin-left:-7px;background:var(--c)}
 .ac-dots i:first-child{margin-left:0}
 .ac-tt{min-width:0}.ac-tt b{display:block;font-size:15px}.ac-tt small{display:block;font-size:11px;color:#6B6F8C;font-weight:600}
-.ac-go{margin-left:auto;flex:none;font-size:12px;font-weight:800;color:#fff;background:linear-gradient(100deg,#FF5FA2,#B977FF,#3D8BFF);border-radius:999px;padding:2px 13px 4px;font-size:20px;line-height:1.1}
+.ac-go{margin-left:auto;flex:none;display:flex;align-items:center;justify-content:center;width:42px;height:32px;padding:0;background:linear-gradient(100deg,#FF5FA2,#B977FF,#3D8BFF);border-radius:999px}.ac-go svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;display:block}
 @media (max-width:359px){.ac-dots i:nth-child(n+5){display:none}}
 
 .ac-entry{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-top:4px;padding:10px 14px;border-radius:20px;text-decoration:none;color:#1F2140;background:linear-gradient(110deg,#FFE6F2,#F1E8FF 35%,#E1F3FF 70%,#FFF4C2);box-shadow:0 0 0 1.5px #fff inset,0 8px 18px -12px #5A5AEF}
@@ -3014,7 +3014,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="members" id="membersStrip"></div>
       </div>
       <!--oya-html--><nav class="oya" id="oyaNav" aria-label="やりたいことからさがす" hidden></nav><!--/oya-html--><!--wguide--><section class="wg" id="wGuide"></section>
-      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--actop--><a class="ac-top" id="acTop" href="#cats-all"><span class="ac-dots"><i style="--c:#FF5FA2"></i><i style="--c:#1FB2E8"></i><i style="--c:#EFB300"></i><i style="--c:#B977FF"></i><i style="--c:#14ABA3"></i><i style="--c:#5A5AEF"></i><i style="--c:#E5508C"></i></span><span class="ac-tt"><b>カテゴリーから探す</b></span><span class="ac-go" aria-label="ひらく">›</span></a><!--/actop--><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
+      <!--/wguide--><!--kesa-html--><section class="kesa" id="kesaCard" hidden aria-label="けさの3秒"></section><!--/kesa-html--><!--actop--><a class="ac-top" id="acTop" href="#cats-all"><span class="ac-dots"><i style="--c:#FF5FA2"></i><i style="--c:#1FB2E8"></i><i style="--c:#EFB300"></i><i style="--c:#B977FF"></i><i style="--c:#14ABA3"></i><i style="--c:#5A5AEF"></i><i style="--c:#E5508C"></i></span><span class="ac-tt"><b>カテゴリーから探す</b></span><span class="ac-go" aria-label="ひらく"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></a><!--/actop--><!--lala--><section class="lala" id="lalaBox" hidden aria-label="ららぽーと富士見のお知らせ">
   <div class="lala-hd"><div><div class="eyebrow">LALAPORT FUJIMI</div><h2><span class="lala-xm" aria-hidden="true">🎄</span>ららぽーと富士見のお知らせ</h2></div><a class="more" href="https://mitsui-shopping-park.com/lalaport/fujimi/" target="_blank" rel="noopener">公式サイト ↗</a></div>
   <div class="lala-gar" aria-hidden="true"><span>❄️</span><span>🎁</span><span>⭐</span><span>🔔</span><span>🎅</span><span>❄️</span></div>
   <div class="filt lala-tabs" role="group" aria-label="お知らせの種類" id="lalaTabs"></div>
@@ -3290,7 +3290,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12182317";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12190027";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5674,7 +5674,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12182317");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12190027");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7129,17 +7129,14 @@ function acSecs(){
    {n:"赤ちゃん・健診",s:"0歳〜3歳ごろ",e:"👶",c:"#1FB2E8",it:[
      ["乳幼児健診","#kenshin","age"],["予防接種","#vaccine","plaster"],["幼児の歯科健診","#dk-kid","tooth"],["子どもの医療費","#m-3","cross"]]},
    {n:"急病・病院",s:"夜・休日・家の近くの病院",e:"🚑",c:"#3D8BFF",it:[
-     ["子どもの急病","#kyubyo","temp"],["急患電話マップ","#x-"+ky,"amb"],["休日の歯医者さん","#hdent","tooth"],["声で電話をさがす","act:vtel","phone"],
-     ["家の近くで探す","#near","map"]].concat(nr.filter(x=>!/産婦人科|不妊/.test(x[0])))},
-   {n:"もらえるお金",s:"手当・助成・補助・お手伝い",e:"💰",c:"#EFB300",nb:1,it:[["もらえるお金（ぜんぶ）","#okane","coin"],["使えるかもしれない制度","#seido","docs"]].concat(money)},
-   {n:"保活・預ける",s:"保育園さがし〜一時保育",e:"🏠",c:"#B977FF",it:[
-     ["保活ナビ","#hokatsu","house"]].concat(hk,[["預け先を探す","#azuke","nursery"],["園をさがす","#ensearch","map"],["近くの園を地図で","view:"+AZUKARI_ID+"?near=1","map"],
-     ["一時保育","#ichiji","bus"],["病児・病後児保育","#byouji","bed"],["子育て支援センター","view:near?g=hub","hand"]])},
+     ["急患電話マップ","#x-"+ky,"amb"],["休日の歯医者さん","#hdent","tooth"]].concat(nr.filter(x=>!/産婦人科|不妊/.test(x[0])))},
+   {n:"もらえるお金",s:"手当・助成・補助・お手伝い",e:"💰",c:"#EFB300",nb:1,it:(money.filter(x=>!["#m-2","#m-3","#m-5","#m-12","#m-15","#m-18","#m-19"].includes(x[1])))},
+   {n:"保活・預ける",s:"保育園さがし〜一時保育",e:"🏠",c:"#B977FF",it:hk.concat([["一時保育","#ichiji","bus"],["病児・病後児保育","#byouji","bed"],["子育て支援センター","view:near?g=hub","hand"]])},
    {n:"あそぶ・でかける",s:"公園・おでかけ・イベント",e:"🎡",c:"#14ABA3",it:[
-     ["週末どこ行く","view:weekend","bus"],["公園","#go-park","park"],["駐車場のある公園マップ","view:parkmap","park"],["家の近くの公園","view:near?g=park","slide"],
-     ["おでかけスポット","view:near?g=odekake","bus"],["今週のイベント","#go-event","cal"],["地域のお店","#go-shopnews","shop"],["Wolly限定クーポン","#go-coupon","coupon","制作中"],
+     ["週末どこ行く","view:weekend","bus"],["駐車場のある公園マップ","view:parkmap","park"],["家の近くの公園","view:near?g=park","slide"],
+     ["地域のお店","#go-shopnews","shop"],["Wolly限定クーポン","#go-coupon","coupon","制作中"],
      ["児童センター","view:near?g=jidou","kids"],["こども食堂","view:near?g=shokudo","meal"]]},
-   {n:"習い事",s:"いま"+LESSONS.length+"種類",e:"🎹",c:"#8E6CFF",it:[["習い事（ぜんぶ）","#go-lesson","lesson"]].concat(ls)},
+   {n:"習い事",s:"いま"+LESSONS.length+"種類",e:"🎹",c:"#8E6CFF",it:ls},
    {n:"小学校",s:"入学準備〜6年生",e:"🎒",c:"#5A5AEF",it:[
      ["小学校マップ","view:school?t=e","school"],["入学準備",AC_SG("e","prep"),"check"],["ランドセル",AC_SG("e","randoseru"),"bag"],["入学準備金","#m-19","coin"],
      ["学童・放課後",AC_SG("e","after"),"blocks"],["学童マップ","view:near?g=gakudo","blocks"],["学校生活",AC_SG("e","life"),"school"],["教育費・支援",AC_SG("e","money"),"coin"],
@@ -7159,7 +7156,7 @@ function acBtn(x,c){const [t,to,ic,sub]=x;
   const at=to.startsWith("view:")?`href="#" data-acv="${esc(to.slice(5))}" data-vt="${esc(t)}"`:to.startsWith("act:")?`href="#" data-acact="${to.slice(4)}"`:`href="${to}" data-acgo`;
   return `<a class="acb" ${at} data-acto="${esc(to)}" data-acn="${esc(t)}" style="--k:${c}"><span class="o">${acIc(ic)}</span><b>${esc(t)}${sub?`<small>${esc(sub)}</small>`:""}</b></a>`}
 function sheetCatsAll(){const S=acSecs();let n=0;S.forEach(x=>x.it.forEach(i=>{if(Array.isArray(i))n++}));
-  return `<div class="ac"><div class="ac-hd"><h3>カテゴリーいちらん</h3><p>妊娠から高校入学まで、Wolly街ナビのぜんぶ（${n}こ）。丸をタップすると、なにが調べられるか出るよ。</p>
+  return `<div class="ac"><div class="ac-hd"><h3 class="ac-sr">カテゴリーいちらん</h3><p>Wollyの子育て情報のすべての関連カテゴリーが探せます。</p>
     <label class="ac-q"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="acQ" type="search" placeholder="なまえでしぼる（例：歯・お金・サッカー）" autocomplete="off"></label></div>
     <nav class="ac-nav">${S.map((x,i)=>`<button type="button" data-acj="${i}" style="--c:${x.c}"><i>${x.e}</i>${esc(x.n)}</button>`).join("")}</nav>
     ${S.map((x,i)=>{const k=x.it.filter(Array.isArray).length;return `<section class="ac-sec" id="acs-${i}" style="--c:${x.c}"><div class="ac-st"><span class="n">${x.e}</span><span><b>${esc(x.n)}</b><small>${esc(x.s)}</small></span><em>${k}こ</em></div>
@@ -8339,8 +8336,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12182317").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12182317").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12190027").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12190027").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
