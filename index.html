@@ -1970,6 +1970,9 @@ body.ac-open .ac-nav{background:linear-gradient(rgba(255,255,255,.8),rgba(255,25
 #acPeek .acp-go{display:block;width:100%;border:0;border-radius:999px;padding:6px 13px 9px;font:inherit;font-size:26px;line-height:1;font-weight:800;color:#fff;background:var(--k);box-shadow:0 10px 20px -10px var(--k);cursor:pointer}
 #acPeek .acp-x{margin-top:8px;border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#6B6F8C;padding:8px 14px;cursor:pointer}
 /* 一覧から入ったときの「もどる」 */
+body.ac-ret #sheetBackBtn,body.ac-ret #vBack,body.ac-ret .pgback{display:none!important}
+#sheetBody .acb.ac-was .o{animation:acWas 1s ease 2}
+@keyframes acWas{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--k) 0%,transparent)}50%{box-shadow:0 0 0 9px color-mix(in srgb,var(--k) 45%,transparent)}}
 #acBack{position:fixed;z-index:9000;left:50%;top:calc(72px + env(safe-area-inset-top,0px));transform:translate(-50%,-14px);opacity:0;pointer-events:none;border:0;border-radius:999px;padding:11px 18px 11px 14px;font:inherit;font-size:13.5px;font-weight:800;color:#fff;background:linear-gradient(100deg,#FF5FA2,#B977FF 50%,#3D8BFF);box-shadow:0 0 0 2px #fff,0 10px 24px -8px rgba(90,90,239,.7);display:flex;align-items:center;gap:6px;transition:opacity .25s,transform .25s;white-space:nowrap}
 #acBack.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 #acBack i{font-style:normal;font-size:17px;line-height:1}
@@ -3290,7 +3293,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12190027";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12190053";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5674,7 +5677,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12190027");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12190053");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7231,22 +7234,25 @@ function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTM
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
 function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
 function acGo(a){const y=$("#sheet").scrollTop;
-  if(a.dataset.acv!=null){acFrom={y,view:1};openViewer(a.dataset.acv,a.dataset.vt);acPaint();return}
+  if(a.dataset.acv!=null){acFrom={to:a.dataset.acto,y,view:1};openViewer(a.dataset.acv,a.dataset.vt);acPaint();return}
   if(a.dataset.acact==="vtel"){acFrom=null;closeSheet();history.replaceState(null,"",location.pathname+location.search);try{window.openVoiceTel()}catch(_){}return}
-  const h=a.getAttribute("href");acFrom={y,home:/^#go-(event|shopnews|coupon)$/.test(h)};location.hash=h.slice(1);setTimeout(acPaint,50)}
+  const h=a.getAttribute("href");try{history.replaceState(Object.assign({},history.state,{acList:1}),"")}catch(_){}acFrom={hl:1,to:a.dataset.acto,y,home:/^#go-(event|shopnews|coupon)$/.test(h)};location.hash=h.slice(1);setTimeout(acPaint,50)}
 function acNotice(){const y=$("#sheet").scrollTop;window._schFold=Object.assign(window._schFold||{},{"お知らせの種類":true,"えらべるお知らせ":true});acFrom={y};location.hash="sched";
   let n=0;const t=setInterval(()=>{const d=[...document.querySelectorAll("#sheetBody .sch-fold>summary")].find(s=>s.textContent.includes("えらべるお知らせ"));
     if(d||++n>30){clearInterval(t);if(d){d.parentNode.open=true;d.closest(".sch-kinds").open=true;d.scrollIntoView({behavior:"smooth",block:"start"});d.parentNode.classList.add("ac-flash");setTimeout(()=>d.parentNode.classList.remove("ac-flash"),2400)}acPaint()}},100)}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")acPeekClose()});
 /* 一覧から入ったかどうか：入ったときだけ「‹ カテゴリー一覧にもどる」 */
 let acFrom=null;/* {y:一覧のスクロール位置, home:ホームへ移るカテゴリーか} */
-function acPaint(){const inList=sheetKind==="cats-all";document.body.classList.toggle("ac-open",inList&&document.body.classList.contains("sheet-open"));const b=$("#acBack");if(!b)return;const on=!!acFrom&&(!inList||viewerOpen),bar=$("#viewer .vbar"),ib=on&&viewerOpen&&bar;
+function acPaint(){const inList=sheetKind==="cats-all";document.body.classList.toggle("ac-open",inList&&document.body.classList.contains("sheet-open"));const b=$("#acBack");if(!b)return;const ret=!!acFrom&&(!inList||viewerOpen);document.body.classList.toggle("ac-ret",ret&&!acFrom.home);const on=ret&&!!acFrom.home,bar=$("#viewer .vbar"),ib=on&&viewerOpen&&bar;
   if(ib&&b.parentNode!==bar)bar.insertBefore(b,$("#vTitle"));else if(!ib&&b.parentNode!==document.body)document.body.appendChild(b);
   b.classList.toggle("inbar",!!ib);b.classList.toggle("on",on)}
-function acReturn(){const y=acFrom?acFrom.y:0;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();return}
-  closeViewer();location.hash="cats-all";setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y},60)}
+function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySelectorAll("#sheetBody .acb")].find(x=>x.dataset.acto===to);if(!c)return;const sh=$("#sheet"),r=c.getBoundingClientRect(),sr=sh.getBoundingClientRect();if(r.top<sr.top+150||r.bottom>sr.bottom-40)sh.scrollTop+=r.top-sr.top-sr.height*.4;c.classList.add("ac-was");setTimeout(()=>c.classList.remove("ac-was"),2200)},140)}
+function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
+  closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 document.body.insertAdjacentHTML("beforeend",`<button id="acBack" type="button"><i>‹</i>カテゴリー一覧にもどる</button>`);
 $("#acBack").addEventListener("click",acReturn);
+/* 12/19 一覧から入ったときは右上の×だけ。×で一覧の同じ場所へもどる（まなさん） */
+document.addEventListener("click",e=>{if(!document.body.classList.contains("ac-ret"))return;const x=e.target.closest("#sheetClose,#vClose");if(!x)return;e.preventDefault();e.stopImmediatePropagation();acReturn()},true);
 document.addEventListener("click",e=>{
   const j=e.target.closest("[data-acj]");if(j){const t=document.getElementById("acs-"+j.dataset.acj);if(t)t.scrollIntoView({behavior:"smooth",block:"start"});return}
   const nb=e.target.closest("[data-acnb]");if(nb&&nb.closest("#sheetBody")){e.preventDefault();e.stopPropagation();acNotice();return}
@@ -8336,8 +8342,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12190027").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12190027").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12190053").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12190053").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
