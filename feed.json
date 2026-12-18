@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:13:39+09:00",
+ "updatedAt": "2026-12-19T08:14:07+09:00",
  "events": [
   {
    "id": "e-binuma-kidsfes",
@@ -106,19 +106,6 @@
    "added": "2026-12-12T21:05:00+09:00"
   },
   {
-   "id": "e-fujiminojuku-shobo-1218",
-   "kind": "facility",
-   "title": "消防のお話と音楽隊コンサート（12/18）無料",
-   "desc": "ふじみ野交流センターで。先着40人くらい、電話などで申しこんでね。",
-   "date": "2026-12-18",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/bunka/fujiminojyuku.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujiminojuku-shobo-1218.jpg",
-   "ai": true,
-   "added": "2026-12-12T21:05:00+09:00"
-  },
-  {
    "id": "e-lalaport-dora-keyholder",
    "kind": "mall",
    "title": "ドラえもんのおなまえキーホルダー作り（12/19・20）",
@@ -184,19 +171,6 @@
    "added": "2026-12-14T08:30:00+09:00"
   },
   {
-   "id": "e-lalaport-dora-present",
-   "kind": "mall",
-   "title": "ドラえもんのプレゼントキャンペーン（〜12/25）",
-   "desc": "ららぽーと富士見でエントリーして応募してね。くわしくはページを見てね。",
-   "date": "2026-12-25",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664752.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664752/image1.jpg",
-   "ai": false,
-   "added": "2026-12-15T08:20:00+09:00"
-  },
-  {
    "id": "e-sakuratown-telemarket-1219",
    "kind": "free",
    "title": "サクラタウンで冬のマーケット（12/19・20）無料",
@@ -234,6 +208,32 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844/image1.jpg",
    "ai": false,
    "added": "2026-12-18T19:13:39+09:00"
+  },
+  {
+   "id": "e-aeon-mochitsuki-0101",
+   "kind": "kids",
+   "title": "お子さま餅つき大会（1/1）",
+   "desc": "元日にイオンタウンで子どもの餅つきだよ。親子でお正月を楽しんでね",
+   "date": "2027-01-01",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_2.html",
+   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img2.jpg",
+   "ai": false,
+   "added": "2026-12-19T08:14:07+09:00"
+  },
+  {
+   "id": "e-aeon-xmas-coupon-1225",
+   "kind": "point",
+   "title": "クリスマスごちそうクーポン（〜12/25）",
+   "desc": "イオンタウンでクリスマスのごちそうがおトクになるクーポンだよ",
+   "date": "2026-12-19",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261218_2.html",
+   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261218/img2.jpg",
+   "ai": false,
+   "added": "2026-12-19T08:14:07+09:00"
   }
  ],
  "shops": [
@@ -394,18 +394,6 @@
    "added": "2026-12-12T08:20:00+09:00"
   },
   {
-   "id": "s-lalaport-yokohamavanilla",
-   "kind": "event",
-   "title": "ららぽーと富士見に「横浜バニラ」（〜12/30）",
-   "desc": "塩バニラフィナンシェのお店がクリスマス限定で出店中だよ。",
-   "date": "2026-12-30",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708220.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708220/image1.jpg",
-   "ai": false,
-   "added": "2026-12-13T10:55:00+09:00"
-  },
-  {
    "id": "s-aeon-saimatsu-kanshaday",
    "kind": "coupon",
    "title": "イオンタウンふじみ野の歳末感謝デー（12/29・30）",
@@ -428,6 +416,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219/image1.jpg",
    "ai": false,
    "added": "2026-12-18T19:13:39+09:00"
+  },
+  {
+   "id": "s-lalaport-gundambase-popup",
+   "kind": "event",
+   "title": "ららぽーと富士見にガンダムベースのPOP UP（1/7〜）",
+   "desc": "ガンダムのお店が期間限定で来るよ。2/15までだよ",
+   "date": "2027-01-07",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/19/gundam/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/02/IMG_4624.jpeg",
+   "ai": false,
+   "added": "2026-12-19T08:14:07+09:00"
   }
  ],
  "news": [
@@ -536,32 +536,6 @@
    "added": "2026-12-03T08:30:00+09:00"
   },
   {
-   "id": "n-miyoshi-miyobus-anketo",
-   "kind": "mama",
-   "title": "MIYOバスのアンケート 〆12/21",
-   "desc": "三芳町のMIYOバスについての声を集めているよ。ネットでも答えられるよ。",
-   "date": "2026-12-21",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/town/keikaku/miyobus-anketo2026.html",
-   "important": false,
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-miyobus-anketo.jpg",
-   "ai": true,
-   "added": "2026-12-07T19:00:00+09:00"
-  },
-  {
-   "id": "n-fujiminoeki-homedoor",
-   "kind": "safety",
-   "title": "ふじみ野駅にホームドア（1/29〜順に）",
-   "desc": "ホームの安全がアップするよ。使えるようになるのは来年1/29から順番に。",
-   "date": "2027-01-29",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/09/fujiminoekidoor/",
-   "important": false,
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4108.jpeg",
-   "ai": false,
-   "added": "2026-12-09T19:20:00+09:00"
-  },
-  {
    "id": "n-fujimino-nenmatsu-kyujitsu",
    "kind": "mama",
    "title": "ふじみ野市 年末年始の休みと急患診療",
@@ -573,19 +547,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-nenmatsu-kyujitsu.jpg",
    "ai": true,
    "added": "2026-12-09T19:20:00+09:00"
-  },
-  {
-   "id": "n-fujimi-kodomofes-boshu",
-   "kind": "kids",
-   "title": "子どもフェスティバルの出演・出店募集 〆12/25",
-   "desc": "4/18の子どもフェスティバルのステージや縁日の参加を募集中だよ。",
-   "date": "2026-12-25",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2018-1214-1017-70.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-kodomofes-boshu.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-13T19:15:00+09:00"
   },
   {
    "id": "n-miyoshi-kodomokeikaku-iken",
@@ -612,6 +573,45 @@
    "ai": true,
    "important": false,
    "added": "2026-12-16T19:20:00+09:00"
+  },
+  {
+   "id": "n-fujimi-kousetsu-chui",
+   "kind": "safety",
+   "title": "雪の日の注意を確かめてね",
+   "desc": "雪が降ったときに気をつけることを富士見市がまとめているよ",
+   "date": "2026-12-18",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/08bousai/saigai_kisho/kikikanri0120230210.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-kousetsu-chui.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-19T08:14:07+09:00"
+  },
+  {
+   "id": "n-fujimi-junkanbus-akutenkou",
+   "kind": "safety",
+   "title": "悪天候のときの市内循環バス",
+   "desc": "天気が悪い日の循環バスの運行について、出かける前に見てね",
+   "date": "2026-12-18",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/toshi0120231002.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-junkanbus-akutenkou.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-19T08:14:07+09:00"
+  },
+  {
+   "id": "n-miyoshi-gomi-nenmatsu",
+   "kind": "mama",
+   "title": "三芳町 年末年始のごみの日",
+   "desc": "年末年始は収集日が変わるよ。出す前に確かめてね",
+   "date": "2026-12-18",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/life/gomi/nenmatsu_nenshi_gomi.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-gomi-nenmatsu.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-19T08:14:07+09:00"
   }
  ]
 }
