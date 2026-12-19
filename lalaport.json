@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:20:09+09:00",
+ "updatedAt": "2026-12-19T19:46:05+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1374,7 +1374,7 @@
    "kind": "event",
    "id": 3722791,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3722791.html",
-   "title": "※12/19(土)受付分終了※えらんで・ならべて・できあがり！オリジナル「おなまえキーホルダーづくり」ワークショップ",
+   "title": "えらんで・ならべて・できあがり！オリジナル「おなまえキーホルダーづくり」ワークショップ",
    "shop": "",
    "cat": "おすすめ",
    "period": "2026/12/19(土)～12/20(日)",
@@ -1490,6 +1490,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718418/image1.jpg",
    "date": "2026-12-14",
    "added": "2026-12-15T19:15:15+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3718053,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718053.html",
+   "title": "❤︎ リボンアイテム ❤︎",
+   "shop": "LUPIS",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718053/image1.jpg",
+   "date": "2026-12-14",
+   "added": "2026-12-19T19:46:05+09:00",
    "rank": 2
   },
   {

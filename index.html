@@ -3302,7 +3302,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
 }
 /* ==== /holo-map ==== */
-/*vcheck*/(function(){var V="12191919";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+/*vcheck*/(function(){var V="12191945";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -4920,7 +4920,7 @@ function sheetKyukan(i){
   const pop=(label,icon,inner)=>`<button class="ky-tap" type="button" data-kypop aria-expanded="false"><span class="kt-ic">${icon}</span>${label}<span class="kt-ar">${ico('<path d="M6 9l6 6 6-6"/>')}</span></button><div class="ky-pop" hidden><button class="iconbtn ky-x" type="button" data-kyx aria-label="閉じる">${ico('<path d="M6 6l12 12M18 6L6 18"/>')}</button>${inner}</div>`;
   const who=(icon,name,more)=>pop(`<span class="kt-l nojb">電話に出てくれるのはどんな人？</span>`,`<span class="kt-pp">${icon}</span>`,`<div class="ky-who"><span class="ky-pp">${icon}</span><div class="ky-wn"><small>電話に出てくれる人</small><b>${name}</b></div><p>${more}</p></div>`);
   return dhead(`<svg viewBox="0 0 24 24" style="width:44px;height:44px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round">${P[item.p]}</svg>`,st[0],TAG.health,item.t,esc(item.k))+
-   `<p class="lead" style="margin:0 0 12px;font-size:14.5px;line-height:1.8">${esc(item.lead)}</p><ul class="feat">${item.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+   `<div class="gr gr-ky" data-grslot${grCardHtml()?"":" hidden"}>${grCardHtml()}</div><p class="lead" style="margin:0 0 12px;font-size:14.5px;line-height:1.8">${esc(item.lead)}</p><ul class="feat">${item.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
    <button class="go ky-open" type="button" data-kyopen aria-expanded="false" aria-controls="kyBox">ページをひらく <span class="chev">${ico('<path d="M6 9l6 6 6-6"/>')}</span></button>
    <div class="ky-wrap" id="kyBox"><div class="ky-in"><section class="ky">
      <div class="ky-h"><span class="ky-ring">${svg(`<circle cx="20" cy="20" r="18" fill="#FFE9EF"/><g class="a-ring"><path d="M13 11c2 0 3 4 3 5.4s-2 2-2 3.4 4 6 6 6.6c1.4 0 2-2 3.4-2s5.4.6 5.4 2.6-2 4.6-4.6 4.6C17.6 31.6 9 23 9 16.4 9 13.6 11 11 13 11z" fill="none" stroke="#D2477A" stroke-width="2.2" stroke-linejoin="round"/></g>`,40)}</span><h4>夜中や休日に「どうしよう…」と思ったら</h4></div>
@@ -5686,7 +5686,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12191919");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12191945");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7246,7 +7246,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12191919" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12191945" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
 function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
@@ -7345,11 +7345,20 @@ function grAsk(k){const mo=monthsOf(k.b),R=grRecs(k),now=new Date(),M=now.getMon
   let sa=0;try{sa=schoolAge(k.b)}catch(e){}if(sa>=6&&sa<=15&&[4,5,9,10].includes(M)&&since>=3)return "学校の身体測定のあとかな？　結果を入れておく？";
   return ""}
 function grKids(){return getKidsG().map((k,i)=>Object.assign({i},k,kidColor(i))).filter(k=>{const mo=monthsOf(k.b);return mo>=0&&mo<=192})}
-function renderGrow(){typeof renderSosHelp==="function"&&renderSosHelp();const el=$("#wGrow");if(!el)return;const K=grKids();if(!K.length){el.hidden=true;el.innerHTML="";return}el.hidden=false;
+/* 12/19 すくすくメモのカード（ホーム・急患電話マップ・病院と薬局のマップの最初に同じものを出す） */
+function grCardHtml(){const K=grKids();if(!K.length)return "";
   const ask=K.map(k=>[k,grAsk(k)]).find(x=>x[1]);
-  el.innerHTML=`<button type="button" class="gr-card" data-noicon data-grow="${ask?ask[0].i:K[0].i}"><img class="gr-ch" src="${CH_TALK["c_grow"]||""}" alt=""><span class="gr-body"><b class="gr-t">すくすくメモ<small>いまの身長・体重のめやす</small></b>
+  return `<button type="button" class="gr-card" data-noicon data-grow="${ask?ask[0].i:K[0].i}"><img class="gr-ch" src="${CH_TALK["c_grow"]||""}" alt=""><span class="gr-body"><b class="gr-t">すくすくメモ<small>いまの身長・体重のめやす</small></b>
    ${K.map(k=>{const n=grNow(k);return `<span class="gr-row"><i style="--kc:${k.c}">${esc(k.hon)}</i><span class="gr-v"><em>${grFmt(n.h.v,"h")}</em>cm<em>${grFmt(n.w.v,"w")}</em>kg</span></span>`}).join("")}
    ${ask?`<span class="gr-ask">✏️ ${esc(ask[1])}</span>`:`<span class="gr-sub">${K.some(k=>grRecs(k).length)?"記録から、その子のペースで計算しているよ":"タップして記録すると、その子のペースで出せるよ"}</span>`}</span><span class="gr-go">›</span></button>`}
+function renderGrow(){typeof renderSosHelp==="function"&&renderSosHelp();const h=grCardHtml();
+  const el=$("#wGrow");if(el){el.hidden=!h;el.innerHTML=h}
+  document.querySelectorAll("[data-grslot]").forEach(x=>{x.hidden=!h;x.innerHTML=h});
+  try{const w=$("#vFrame")&&$("#vFrame").contentWindow;w&&w.postMessage({type:"wolly-grow-card",html:h},PAGES_ORIGIN)}catch(e){}}
+/* 写しのページ（病院・薬局のマップ）から：カードをちょうだい／タップされた */
+window.addEventListener("message",e=>{if(e.origin!==PAGES_ORIGIN||!e.data)return;const d=e.data;
+  if(d.type==="wolly-grow-req"){try{e.source.postMessage({type:"wolly-grow-card",html:grCardHtml()},PAGES_ORIGIN)}catch(x){}return}
+  if(d.type==="wolly-grow-open"){grPop(String(d.i||""))}});
 function grPop(i){const K=grKids();const k=K.find(x=>x.i===+i)||K[0];if(!k)return;const n=grNow(k),R=grRecs(k),ym=grYm();
   const basis=n.h.by||n.w.by?`${n.last?n.last.d.replace("-","年")+"月":""}の記録から、${esc(k.hon)}のペースで計算したよ`:`同じ月齢の子のまんなか（国の調査）だよ。記録すると、${esc(k.hon)}のペースで出せるよ`;
   openPop(`<div class="kp gr-pop" data-noicon>
@@ -8359,8 +8368,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12191919").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12191919").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12191945").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12191945").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
