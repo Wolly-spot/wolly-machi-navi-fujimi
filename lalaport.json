@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:16:24+09:00",
+ "updatedAt": "2026-12-19T19:13:25+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -13,6 +13,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723001/image1.jpg",
    "date": "2026-12-18",
    "added": "2026-12-18T19:14:16+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3722202,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3722202.html",
+   "title": "12月のおすすめ整体コースのご案内",
+   "shop": "整体×骨盤 カ・ラ・ダ ファクトリー",
+   "cat": "お知らせ・その他",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3722202/image1.jpg",
+   "date": "2026-12-19",
+   "added": "2026-12-19T19:13:25+09:00",
    "rank": 0
   },
   {
@@ -585,6 +597,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707832/image1.jpg",
    "date": "2026-12-12",
    "added": "2026-12-12T21:47:32+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3707772,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707772.html",
+   "title": "2本目から20%OFF！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707772/image1.jpg",
+   "date": "2026-12-19",
+   "added": "2026-12-19T19:13:25+09:00",
    "rank": 0
   },
   {
@@ -1324,6 +1348,18 @@
   },
   {
    "kind": "shop",
+   "id": 3723873,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723873.html",
+   "title": "huf® NEW MEMBERS CAMPAIGN",
+   "shop": "HUF",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723873/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-19T19:13:25+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3723531,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723531.html",
    "title": "日本の色 ハイネックニット★",
@@ -1338,7 +1374,7 @@
    "kind": "event",
    "id": 3722791,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3722791.html",
-   "title": "えらんで・ならべて・できあがり！オリジナル「おなまえキーホルダーづくり」ワークショップ",
+   "title": "※12/19(土)受付分終了※えらんで・ならべて・できあがり！オリジナル「おなまえキーホルダーづくり」ワークショップ",
    "shop": "",
    "cat": "おすすめ",
    "period": "2026/12/19(土)～12/20(日)",
@@ -1999,18 +2035,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3685448/image1.jpg",
    "date": "2026-11-10",
    "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3685060,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3685060.html",
-   "title": "【三井住友銀行】Olive体験＆資産形成相談会",
-   "shop": "三井住友銀行",
-   "cat": "ショップイベント",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3685060/image1.png",
-   "date": "2026-12-01",
-   "added": "2026-12-01T19:49:10+09:00",
    "rank": 2
   },
   {

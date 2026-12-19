@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:14:07+09:00",
+ "updatedAt": "2026-12-19T19:12:33+09:00",
  "events": [
   {
    "id": "e-binuma-kidsfes",
@@ -158,19 +158,6 @@
    "added": "2026-12-13T19:15:00+09:00"
   },
   {
-   "id": "e-lalaport-1500pt",
-   "kind": "point",
-   "title": "お店とネットで買って1,500pt（〜1/31）",
-   "desc": "要エントリー。施設とオンラインで各3,000円以上買うともらえるよ",
-   "date": "2026-12-01",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466/image1.jpg",
-   "ai": false,
-   "added": "2026-12-14T08:30:00+09:00"
-  },
-  {
    "id": "e-sakuratown-telemarket-1219",
    "kind": "free",
    "title": "サクラタウンで冬のマーケット（12/19・20）無料",
@@ -234,6 +221,19 @@
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261218/img2.jpg",
    "ai": false,
    "added": "2026-12-19T08:14:07+09:00"
+  },
+  {
+   "id": "e-binuma-music-hanabi-1226",
+   "kind": "free",
+   "title": "びん沼でミュージック花火（12/26）無料",
+   "desc": "ステージやキッチンカーもあるよ。冬の花火を見に行ってみてね。",
+   "date": "2026-12-26",
+   "area": "富士見市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/16/musichanabi2026/",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-music-hanabi.jpg",
+   "ai": true,
+   "added": "2026-12-19T19:12:33+09:00"
   }
  ],
  "shops": [
@@ -495,19 +495,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kodomo-seiboryoku-boshi.jpg",
    "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-fujimi-music-hanabi",
-   "kind": "kids",
-   "title": "びん沼でミュージック花火（12/26）",
-   "desc": "宝探しやステージのあと、17時半から花火が上がるよ。",
-   "date": "2026-12-26",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/sangyo/hanabi2026.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-music-hanabi.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-03T08:30:00+09:00"
   },
   {
    "id": "n-miyoshi-chosenkyo",
