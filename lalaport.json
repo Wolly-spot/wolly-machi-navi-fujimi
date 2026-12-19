@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:16:34+09:00",
+ "updatedAt": "2026-12-20T06:39:33+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -2835,23 +2835,23 @@
   {
    "kind": "pickup",
    "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/menscoat",
-   "title": "メンズコートの種類と選び方｜冬に暖かくて軽いは当たり前！おすすめアイテムを一挙に紹介。",
+   "url": "https://mitsui-shopping-park.com/ec/feature/boajacket",
+   "title": "ボアジャケットは「素材」と「丈」で選ぶ。失敗しないサイズ選びと鉄板レイヤード術を徹底解説【レディース・メンズ】",
    "shop": "",
    "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/1bf2e8b0-714e-4e13-a7ce-573dd4b579dc.jpg?width=984&height=628",
-   "date": "2026-12-18",
-   "added": "2026-12-18T06:35:52+09:00",
+   "img": "https://mitsui-shopping-park.com/ec/medias/d273a7d6-6dd8-4326-8117-d9f475572f38.jpg?width=984&height=628",
+   "date": "2026-12-19",
+   "added": "2026-12-20T06:39:33+09:00",
    "rank": 2
   },
   {
    "kind": "pickup",
    "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/ladiescoat",
-   "title": "レディースコートの種類を比較｜暖かさ・軽さ・丈で選ぶ冬コートの選び方",
+   "url": "https://mitsui-shopping-park.com/ec/feature/menscoat",
+   "title": "メンズコートの種類と選び方｜冬に暖かくて軽いは当たり前！おすすめアイテムを一挙に紹介。",
    "shop": "",
    "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/5698ba22-a97e-43e8-bd36-b8a1b8cc833f.jpg?width=984&height=628",
+   "img": "https://mitsui-shopping-park.com/ec/medias/1bf2e8b0-714e-4e13-a7ce-573dd4b579dc.jpg?width=984&height=628",
    "date": "2026-12-18",
    "added": "2026-12-18T06:35:52+09:00",
    "rank": 2
