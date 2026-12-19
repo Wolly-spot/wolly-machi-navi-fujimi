@@ -2016,6 +2016,15 @@ a.kml-tip .kml-go{flex:0 0 auto;font-size:11px;font-weight:900;color:#5A5AEF;whi
 .acb{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:#1F2140;-webkit-tap-highlight-color:transparent;min-width:0}
 .acb .o{position:relative;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff 0 45%,color-mix(in srgb,var(--k) 26%,#fff) 100%);box-shadow:0 0 0 3px var(--k),0 8px 16px -9px var(--k);transition:transform .18s}
 .acb .o svg{width:40px;height:40px}
+/*acAnim*/.acb .o.am svg{transform-origin:50% 80%;animation:acB0 2.8s ease-in-out var(--ad) infinite both}
+.acb .o.am1 svg{animation-name:acB1;animation-duration:3.2s}.acb .o.am2 svg{animation-name:acB2;animation-duration:2.6s}.acb .o.am3 svg{animation-name:acB3;animation-duration:3.6s}
+@keyframes acB0{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes acB1{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+@keyframes acB2{0%,100%{transform:scale(1)}45%{transform:scale(1.09)}60%{transform:scale(.97)}}
+@keyframes acB3{0%,60%,100%{transform:translateY(0) rotate(0)}70%{transform:translateY(-5px) rotate(-6deg)}80%{transform:translateY(0) rotate(4deg)}90%{transform:translateY(-2px) rotate(0)}}
+.acb .o::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.75) 48%,transparent 60%);background-size:260% 100%;background-position:120% 0;animation:acShine 5.5s ease-in-out var(--ad) infinite;pointer-events:none}
+@keyframes acShine{0%,70%{background-position:120% 0}100%{background-position:-60% 0}}
+@media (prefers-reduced-motion:reduce){.acb .o.am svg,.acb .o::after{animation:none}}
 .acb:active .o{transform:scale(.9)}
 .acb b{font-size:11.5px;line-height:1.3;text-align:center;font-weight:800;word-break:keep-all;overflow-wrap:anywhere;max-width:100%}
 .acb small{display:block;margin-top:1px;font-size:9.5px;font-weight:600;color:#7A7E9C;text-align:center;line-height:1.25}
@@ -3460,7 +3469,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12192324";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12192354";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5845,7 +5854,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12192324");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12192354");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7323,11 +7332,17 @@ function acSecs(){
   ];
 }
 const AC_AMB='<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1F2140" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 27V14a3 3 0 0 1 3-3h17v16z" fill="#fff"/><path d="M24 15h6l6 7v5H24z" fill="#DDEBFF"/><path d="M26.5 17.5h3.2l3.3 4h-6.5z" fill="#8FC2FF" stroke-width="1.6"/><rect x="11" y="6.5" width="6" height="4.5" rx="1.5" fill="#FF5A8A"/><circle cx="11" cy="29" r="3.6" fill="#fff"/><circle cx="29" cy="29" r="3.6" fill="#fff"/></g><path d="M14 14.5v8M10 18.5h8" stroke="#FF3D77" stroke-width="3" stroke-linecap="round"/><path d="M4 23h20" stroke="#3D8BFF" stroke-width="1.6"/></svg>';
-function acIc(ic){if(ic==="amb")return AC_AMB;if(ic.startsWith("L:"))return lessonSvg(ic.slice(2));ic={yen:"compare",list:"check",book:"docs",ruler:"compare"}[ic]||ic;return relIc(ic)}
-function acBtn(x,c){const [t,to,ic,sub]=x;
+/*acTint*/const AC_PAL=[["#FFCFE3","#FF9CC7","#FF4F96"],["#FFE88A","#FFD54A","#EBA600"],["#C4E7FF","#7CC8FF","#2A8CEB"],["#DCCEFF","#B79CFF","#7B57F2"],["#BAEEF1","#6FD6DA","#139A93"],["#FFC8EA","#FF9AD5","#E1479F"]];
+function acTint(h,n){const [l,m,a]=AC_PAL[n%AC_PAL.length];const SK=/^#(ffe0c8|e8b48c|8a5a44|ffd9b8|ffd9c2|fff3e8|f5c9a8|ffdcc2)$/i,DK=/^#(1f2140|1f2e8a|33365a)$/i;
+  const lum=c=>{c=c.replace("#","");if(c.length===3)c=c.split("").map(x=>x+x).join("");const v=[0,2,4].map(k=>parseInt(c.substr(k,2),16)/255);return .3*v[0]+.59*v[1]+.11*v[2]};
+  const fills=[...h.matchAll(/fill="(#[0-9a-f]{3,6}|white)"/gi)].map(x=>x[1].toLowerCase().replace("white","#fff"));const has=fills.some(f=>!SK.test(f)&&!DK.test(f));
+  const map=c=>{const f=c.toLowerCase().replace("white","#fff");if(DK.test(f)||(has&&SK.test(f)))return c;const L=lum(f);return L>.93?l:L>.72?m:a};
+  return h.replace(/(fill|stroke)="(#[0-9a-f]{3,6}|white)"/gi,(x,k,c)=>k==="stroke"&&DK.test(c)?x:`${k}="${map(c)}"`)}
+function acIc(ic,n){if(ic==="amb")return acTint(AC_AMB,n||0);if(ic.startsWith("L:"))return lessonSvg(ic.slice(2));ic={yen:"compare",list:"check",book:"docs",ruler:"compare"}[ic]||ic;return acTint(relIc(ic),n||0)}
+function acBtn(x,c){const [t,to,ic,sub]=x;const an=(window._acN=(window._acN||0)+1),al=ic.startsWith("L:");
   const at=to.startsWith("view:")?`href="#" data-acv="${esc(to.slice(5))}" data-vt="${esc(t)}"`:to.startsWith("act:")?`href="#" data-acact="${to.slice(4)}"`:`href="${to}" data-acgo`;
-  return `<a class="acb" ${at} data-ack="${esc(acKey(to,ic))}" data-acto="${esc(to)}" data-acn="${esc(t)}" style="--k:${c}"><span class="o">${acIc(ic)}</span><b>${esc(t)}${sub?`<small>${esc(sub)}</small>`:""}</b></a>`}
-function sheetCatsAll(){const S=acSecs();let n=0;S.forEach(x=>x.it.forEach(i=>{if(Array.isArray(i))n++}));
+  return `<a class="acb" ${at} data-ack="${esc(acKey(to,ic))}" data-acto="${esc(to)}" data-acn="${esc(t)}" style="--k:${c}"><span class="o${al?"":" am am"+(an%4)}" style="--ad:${(an%7)*.23}s">${acIc(ic,an+(an>>2))}</span><b>${esc(t)}${sub?`<small>${esc(sub)}</small>`:""}</b></a>`}
+function sheetCatsAll(){window._acN=0;const S=acSecs();let n=0;S.forEach(x=>x.it.forEach(i=>{if(Array.isArray(i))n++}));
   return `<div class="ac"><div class="ac-hd"><h3 class="ac-sr">カテゴリーいちらん</h3><p>Wollyの子育て情報のすべての関連カテゴリーが探せます。</p>
     <label class="ac-q"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="acQ" type="search" placeholder="なまえでしぼる（例：歯・お金・サッカー）" autocomplete="off"></label></div>
     <nav class="ac-nav">${S.map((x,i)=>`<button type="button" data-acj="${i}" style="--c:${x.c}"><i>${x.e}</i>${esc(x.n)}</button>`).join("")}</nav>
@@ -7396,7 +7411,7 @@ const AC_MP={"すくすくメモ":"マイページにお子さんの生まれた
 const AC_MP_T=["産婦人科","不妊治療の病院","妊婦の歯科健診","幼児の歯科健診","あずかりマップ","一時保育","病児・病後児保育","子育て支援センター","小学校マップ","学童マップ","特別支援教育","中学校マップ"];
 function acMp(t,a){if(AC_MP[t])return AC_MP[t];if(AC_MP_T.includes(t))return AC_MP_NEAR;const sec=a&&a.closest(".ac-sec");const n=sec?(sec.querySelector(".ac-st b")||{}).textContent:"";if(["急病・病院","あそぶ・でかける","習い事"].includes(n))return AC_MP_NEAR;return ""}
 /* キャラ（assets/char_talk/ac_<key>.webp → pages/ac-img/。あるものだけ出す） */
-const AC_IMG=new Set(["dk-kid", "dk-mom", "h-0", "h-1", "h-2", "h-3", "h-4", "h-5", "h-6", "h-7", "hdent", "kenshin", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-obgyn", "near-g-ortho", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-skin", "ninshin", "vaccine", "x-5"]);
+const AC_IMG=new Set(["dk-kid", "dk-mom", "h-0", "h-1", "h-2", "h-3", "h-4", "h-5", "h-6", "h-7", "h-8", "hdent", "kenshin", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-obgyn", "near-g-ortho", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-skin", "ninshin", "vaccine", "x-5"]);
 function acKey(to,ic){if(ic&&ic.startsWith("L:"))return "les-"+ic.slice(2);return to.replace(/^view:|^#/,"").replace(/[^a-z0-9]+/gi,"-").replace(/^-|-$/g,"")}
 function acDesc(t,to){if(AC_D[t])return AC_D[t];
   let m=/^#m-(\d+)$/.exec(to);if(m&&MONEY[+m[1]]){const x=MONEY[+m[1]];return [x.one,x.num].filter(Boolean).join("。")+"。だれが・どこで申しこむかもわかるよ。"}
@@ -7406,7 +7421,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12192324" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12192354" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
 function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
@@ -8462,8 +8477,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12192324").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12192324").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12192354").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12192354").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
