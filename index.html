@@ -1373,6 +1373,7 @@ body.spn-open{overflow:hidden}
 .gr-top b{font-size:14px;line-height:1.4;color:#2C2866}
 .gr-big{display:flex;gap:12px;margin-top:4px;font-size:13px;font-weight:800;color:#5B5F7A}.gr-pop .gr-big em{font-style:normal;font-size:28px;color:#2C2866;margin-right:2px;background:none!important;padding:0!important;border-radius:0;box-shadow:none}
 .gr-basis{font-size:11.5px;color:#6B6F8E;font-weight:700;margin:8px 0}
+.gr-baby{font-size:12px;line-height:1.7;color:#7A4A8C;background:#FFF1F8;border:1px solid #F7C9E0;border-radius:12px;padding:7px 10px;margin:0 0 10px}
 .gr-use{display:grid;gap:4px;margin:0 0 10px;padding:9px 11px;border-radius:14px;background:#FFF8E1;font-size:12px;font-weight:700;color:#5A4A12}.gr-use b{font-size:15px}
 .gr-form{display:grid;gap:7px;padding:11px;border-radius:16px;background:#F4F1FF;margin:0 0 10px}
 .gr-fh{margin:0 0 2px;font-weight:900;font-size:13.5px;color:#4A3FB0}.gr-fh small{display:block;font-size:10.5px;color:#7A7396;font-weight:700}
@@ -3422,7 +3423,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
           <div class="field"><span class="lab">お子さんの生まれた年月（何人でも・任意）</span><div class="kidlist" id="kidList"></div>
             <div class="kidadd" data-noicon><div class="ka-hd"><span class="ka-bb" aria-hidden="true">👶</span><span><b data-kanum>お子さんを登録しよう</b><small>年齢に合うお知らせが届くよ🔔</small></span></div><div class="ka-f"><span class="ka-l"><i>🎂</i>生まれた年月</span><input type="month" id="kidNew" aria-label="お子さんの生まれた年月"></div><div class="ka-f"><span class="ka-l"><i>🏷️</i>なまえ<em>空でもOK</em></span><input type="text" id="kidNewN" class="kid-name" maxlength="12" placeholder="いつもの呼び名で大丈夫" aria-label="なまえ（いつもの呼び名で大丈夫・空でもOK）"></div><div class="ka-f"><span class="ka-l"><i>🎈</i>男の子・女の子</span><span class="kid-g" id="kidNewG" role="group" aria-label="男の子・女の子"><button type="button" data-kidng="m" aria-pressed="false">男の子</button><button type="button" data-kidng="f" aria-pressed="false">女の子</button></span></div><button type="button" class="btn ghost" id="kidAdd">✓ 記録する</button></div>
             <small>ページには表示しないよ。お子さんの年齢に合う情報（健診・保活・習い事・学校など）を先に出すためだけに使い、この端末だけに覚えるんだ。</small></div>
-          <!--mpgr--><div class="field mp-gr"><span class="lab">すくすくメモ（いまの身長・体重のめやす）</span><div class="mgo" data-noicon><p class="mgo-h">✨ すくすくメモでできること</p><div class="mgo-f"><span class="mgo-s"><i>✏️</i><b>1回<br>入れるだけ</b></span><span class="mgo-a">→</span><span class="mgo-s"><i>📈</i><b>成長曲線に<br>合わせて<br>自動で計算</b></span><span class="mgo-a">→</span><span class="mgo-s bell"><i>🔔</i><b>半年ごとに<br>お知らせ</b></span></div><p class="mgo-t"><span class="nbk">お知らせが来たら、</span><span class="nbk">はかり直してね。</span><span class="nbk">いまの身長・体重のめやすが</span><span class="nbk">いつでもわかるよ</span></p></div><div class="gr" data-grslot hidden></div><p class="mpg-none" data-grnone>お子さんの生まれた年月を入れると、ここにめやすが出るよ。</p><div class="mpf" data-mpform data-noicon></div><p class="mpg-div"><span>📖 ここからは説明だよ（入力しなくてOK）</span></p><div class="mpg" data-noicon><section class="mpg-s mpg-a"><h5><span class="mq">？</span>どうして体重が大事なの？</h5><div class="mf"><span class="mt t-pk"><i>🏥</i>病院</span><span class="mt t-lv"><i>💊</i>薬局</span><span class="mbub">体重は<br>何kg？</span></div><p class="mcap">ほぼかならず聞かれるよ</p><div class="mdose nojb"><p class="mdh">💊 子どものお薬は<b>体重で量がきまる</b></p><div class="mdr"><span class="mkid s"><i>🧒</i><b>10<small>kg</small></b></span><span class="mar">→</span><span class="mpill"><i>💊</i><b>100〜150<small>mg</small></b></span></div><div class="mdr"><span class="mkid l"><i>🧒</i><b>15<small>kg</small></b></span><span class="mar">→</span><span class="mpill big"><i>💊</i><b>150〜225<small>mg</small></b></span></div><p class="mnote">熱さまし（アセトアミノフェン）1回のめやすの例。量はお医者さん・薬剤師さんが決めるよ</p></div><div class="mmini" data-notel><span><i>🥄</i>粉薬・シロップの量も</span><span><i>📞</i>#8000でも伝わる</span></div></section><section class="mpg-s mpg-c"><h5><span class="mq">！</span>こんなときは、はかってね</h5><div class="mtiles"><span class="mtl"><i>💊</i><b>お薬を<br>もらう前</b></span><span class="mtl"><i>🤒</i><b>吐いた・<br>下痢のあと</b></span><span class="mtl"><i>👶</i><b>赤ちゃんは<br>こまめに</b></span></div><p class="mdh2">📅 記録のめやす</p><div class="mtime"><span><em>0〜1歳</em><b>毎月</b></span><span><em>1〜3歳</em><b>3か月ごと</b></span><span><em>4歳〜</em><b>健診・<br>身体測定</b></span></div><p class="mcap mup"><span class="nbk">ちゃんとはかったときは、</span><span class="nbk">記録し直してね。</span><span class="nbk">計算の正確さがあがるよ</span><i>📈</i></p></section><section class="mpg-s mpg-d"><h5><span class="mq">♡</span>このスマホの中だけだから安心</h5><div class="msafe"><span class="mphone"><i>📱</i><em>🔒</em><b>このスマホ</b></span><span class="mno"><span><i>🏢</i>Wolly</span><span><i>🏥</i>病院</span><small>送らないよ</small></span></div><p class="mcap"><span class="nbk">スマホを変えると消えるので、</span><span class="nbk">母子手帳にも書いておくと安心</span></p></section></div></div><!--/mpgr--><div class="field"><label for="fDue">出産予定日（妊娠中の方・任意）</label><input type="date" id="fDue" aria-label="出産予定日"><small>入れると「Wollyからのお知らせ」で、母子手帳・妊婦健診・ワクチン・生まれたあとの手つづきの時期をお知らせするよ。この端末だけに覚えるんだ。生まれたら、お子さんの生まれた年月に入れ直してね。</small></div>
+          <!--mpgr--><div class="field mp-gr"><span class="lab">すくすくメモ（いまの身長・体重のめやす）</span><div class="mgo" data-noicon><p class="mgo-h">✨ すくすくメモでできること</p><div class="mgo-f"><span class="mgo-s"><i>✏️</i><b>1回<br>入れるだけ</b></span><span class="mgo-a">→</span><span class="mgo-s"><i>📈</i><b>成長曲線に<br>合わせて<br>自動で計算</b></span><span class="mgo-a">→</span><span class="mgo-s bell"><i>🔔</i><b>年齢に合わせて<br>お知らせ</b></span></div><p class="mgo-t"><span class="nbk">お知らせが来たら、</span><span class="nbk">はかり直してね。</span><span class="nbk">いまの身長・体重のめやすが</span><span class="nbk">いつでもわかるよ</span></p></div><div class="gr" data-grslot hidden></div><p class="mpg-none" data-grnone>お子さんの生まれた年月を入れると、ここにめやすが出るよ。</p><div class="mpf" data-mpform data-noicon></div><p class="mpg-div"><span>📖 ここからは説明だよ（入力しなくてOK）</span></p><div class="mpg" data-noicon><section class="mpg-s mpg-a"><h5><span class="mq">？</span>どうして体重が大事なの？</h5><div class="mf"><span class="mt t-pk"><i>🏥</i>病院</span><span class="mt t-lv"><i>💊</i>薬局</span><span class="mbub">体重は<br>何kg？</span></div><p class="mcap">ほぼかならず聞かれるよ</p><div class="mdose nojb"><p class="mdh">💊 子どものお薬は<b>体重で量がきまる</b></p><div class="mdr"><span class="mkid s"><i>🧒</i><b>10<small>kg</small></b></span><span class="mar">→</span><span class="mpill"><i>💊</i><b>100〜150<small>mg</small></b></span></div><div class="mdr"><span class="mkid l"><i>🧒</i><b>15<small>kg</small></b></span><span class="mar">→</span><span class="mpill big"><i>💊</i><b>150〜225<small>mg</small></b></span></div><p class="mnote">熱さまし（アセトアミノフェン）1回のめやすの例。量はお医者さん・薬剤師さんが決めるよ</p></div><div class="mmini" data-notel><span><i>🥄</i>粉薬・シロップの量も</span><span><i>📞</i>#8000でも伝わる</span></div></section><section class="mpg-s mpg-c"><h5><span class="mq">！</span>こんなときは、はかってね</h5><div class="mtiles"><span class="mtl"><i>💊</i><b>お薬を<br>もらう前</b></span><span class="mtl"><i>🤒</i><b>吐いた・<br>下痢のあと</b></span><span class="mtl"><i>👶</i><b>赤ちゃんは<br>こまめに</b></span></div><p class="mdh2">📅 記録のめやす</p><div class="mtime"><span><em>0〜1歳</em><b>毎月</b></span><span><em>1〜3歳</em><b>3か月ごと</b></span><span><em>4歳〜</em><b>健診・<br>身体測定</b></span></div><p class="mcap mup"><span class="nbk">ちゃんとはかったときは、</span><span class="nbk">記録し直してね。</span><span class="nbk">計算の正確さがあがるよ</span><i>📈</i></p></section><section class="mpg-s mpg-d"><h5><span class="mq">♡</span>このスマホの中だけだから安心</h5><div class="msafe"><span class="mphone"><i>📱</i><em>🔒</em><b>このスマホ</b></span><span class="mno"><span><i>🏢</i>Wolly</span><span><i>🏥</i>病院</span><small>送らないよ</small></span></div><p class="mcap"><span class="nbk">スマホを変えると消えるので、</span><span class="nbk">母子手帳にも書いておくと安心</span></p></section></div></div><!--/mpgr--><div class="field"><label for="fDue">出産予定日（妊娠中の方・任意）</label><input type="date" id="fDue" aria-label="出産予定日"><small>入れると「Wollyからのお知らせ」で、母子手帳・妊婦健診・ワクチン・生まれたあとの手つづきの時期をお知らせするよ。この端末だけに覚えるんだ。生まれたら、お子さんの生まれた年月に入れ直してね。</small></div>
           <!--kopt--><div class="field kopt"><span class="lab">あてはまるものがあれば（なくてもOK）</span><small>お知らせを、おうちに合わせるためにつかうよ。このスマホの中だけにしまって、Wollyには送らないよ。</small><label class="kopt-l"><input type="checkbox" data-kopt="hoiku"><span>保育園に通っている（認可外の保育施設もふくむ）</span></label><label class="kopt-l"><input type="checkbox" data-kopt="youchien"><span>幼稚園に通っている</span></label><label class="kopt-l"><input type="checkbox" data-kopt="gakudo"><span>学童を使っている</span></label><label class="kopt-l"><input type="checkbox" data-kopt="kaisha"><span>会社などで働いていて、健康保険は会社のもの</span></label><label class="kopt-l"><input type="checkbox" data-kopt="tagai"><span>ふたご・三つごなど</span></label></div><div class="field kopt kopt2"><span class="lab">くわしい支援の情報もほしい（なくてもOK）</span><small>えらんだことに合う制度の時期をお知らせするよ。だれにも見えないし、いつでも外せるよ。</small><label class="kopt-l"><input type="checkbox" data-kopt="hitori"><span>ひとりで子育てをしている</span></label><label class="kopt-l"><input type="checkbox" data-kopt="hattatsu"><span>発達や体のこと、病気のことで気になることがある</span></label><label class="kopt-l"><input type="checkbox" data-kopt="chiisaku"><span>小さく生まれた・生まれてすぐ入院した</span></label><label class="kopt-l"><input type="checkbox" data-kopt="kakei"><span>家計のことで、使える手助けを知りたい</span></label></div><!--/kopt--><div class="field"><span class="lab">文字の大きさ</span><div class="fsz" role="group" aria-label="文字の大きさ"><button type="button" data-fsz="0">ふつう</button><button type="button" data-fsz="1">大きめ</button><button type="button" data-fsz="2">とても大きく</button></div><small>この端末だけに覚えるよ。すぐに変わるんだ。</small></div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="btn" type="submit" id="saveBtn">登録する</button><span class="status" id="saveStatus" role="status"></span></div>
         </form>
@@ -3459,7 +3460,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12192143";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12192324";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5844,7 +5845,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12192143");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12192324");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -6010,7 +6011,7 @@ function kidNotices(){
   kids.forEach((b,n)=>{
     const who=kids.length>1||kidColor(n).g?kidColor(n).n:"お子さん",mo=monthsOf(b),a=schoolAge(b);
     const add=(o)=>out.push(Object.assign({who,mo,kids:[n]},o));
-    /*grre*/try{const gk=grKids().find(x=>x.i===n),R=gk?grRecs(gk):[],L=R[R.length-1];if(L){const nw=new Date(),ago=grMoAt(L.d,nw.getFullYear()+"-"+String(nw.getMonth()+1).padStart(2,"0"));if(ago>=6)add({ic:"age",tag:"はかり直し",pr:3,t:"身長・体重のはかり直し",d:"さいごに記録してから"+ago+"か月たったよ。はかり直しのめやすは半年。はかったら、すくすくメモに記録し直してね。計算の正確さがあがるよ。",to:"#mypage",go:"マイページのすくすくメモ"})}}catch(e){}
+    /*grre*/try{const gk=grKids().find(x=>x.i===n),R=gk?grRecs(gk):[],L=R[R.length-1];if(L){const nw=new Date(),ago=grMoAt(L.d,nw.getFullYear()+"-"+String(nw.getMonth()+1).padStart(2,"0"));const gm=monthsOf(gk.b),iv=gm<12?1:gm<48?3:6,ivt=gm<12?"1か月（赤ちゃんはすぐ大きくなるよ）":gm<48?"3か月":"半年";if(ago>=iv)add({ic:"age",tag:"はかり直し",pr:3,t:"身長・体重のはかり直し",d:"さいごに記録してから"+ago+"か月たったよ。はかり直しのめやすは"+ivt+"。はかったら、すくすくメモに記録し直してね。計算の正確さがあがるよ。",to:"#mypage",go:"マイページのすくすくメモ"})}}catch(e){}
     /* 予防接種は1つにまとめる（いまの時期の種類／来月からの種類） */
     const vNow=VACCINES.filter(([,,f,t])=>mo>=f&&mo<t),vNext=VACCINES.filter(([,,f])=>mo===f-1);
     if(vNow.length)add({ic:"plaster",tag:"いまの時期",pr:2,t:"予防接種（"+vNow.length+"種類）",d:vNow.map(([nm,d])=>"・"+nm+"："+d).join("\n"),to:"#vaccine",ch:"k_vac",say:"予防接種の時期だよ！母子手帳をわすれずにね",go:"予防接種のスケジュール"});
@@ -7318,7 +7319,7 @@ function acSecs(){
    {n:"高校入学",s:"受験・進路・お金",e:"🌸",c:"#E5508C",it:[
      ["高校受験・進路",AC_SG("j","exam"),"cap"],["進学支援金","#m-12","coin"]]},
    {n:"くらし・あんしん",s:"毎日のこと",e:"🛡️",c:"#5B7CA8",it:[
-     ["わたしのスケジュール","#sched","cal"],["いま流行っている病気","#anshin","cross"],["ゴミの日","#gomi","docs"],["きょうのくらしメモ","#kurashi","bulb"],["ニュース","#news","mail"]]}
+     ["わたしのスケジュール","#sched","cal"],["すくすくメモ","act:grow","age"],["いま流行っている病気","#anshin","cross"],["ゴミの日","#gomi","docs"],["きょうのくらしメモ","#kurashi","bulb"],["ニュース","#news","mail"]]}
   ];
 }
 const AC_AMB='<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1F2140" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 27V14a3 3 0 0 1 3-3h17v16z" fill="#fff"/><path d="M24 15h6l6 7v5H24z" fill="#DDEBFF"/><path d="M26.5 17.5h3.2l3.3 4h-6.5z" fill="#8FC2FF" stroke-width="1.6"/><rect x="11" y="6.5" width="6" height="4.5" rx="1.5" fill="#FF5A8A"/><circle cx="11" cy="29" r="3.6" fill="#fff"/><circle cx="29" cy="29" r="3.6" fill="#fff"/></g><path d="M14 14.5v8M10 18.5h8" stroke="#FF3D77" stroke-width="3" stroke-linecap="round"/><path d="M4 23h20" stroke="#3D8BFF" stroke-width="1.6"/></svg>';
@@ -7384,18 +7385,18 @@ const AC_D={"妊娠・出産ガイド":"不妊治療、妊娠〜出産1ヶ月後
 "特別支援教育":"特別支援学級・特別支援学校のことと、場所がわかるよ。",
 "部活動・放課後":"中学校の部活動や、放課後のすごし方がわかるよ。",
 "高校受験・進路":"高校受験のスケジュールや、進路のえらび方がわかるよ。",
-"わたしのスケジュール":"お知らせとじぶんの予定を、カレンダーでまとめて見られるよ。",
+"すくすくメモ":"お子さんのいまの身長・体重のめやす。1回はかって入れると、その子のペースで計算するよ。服のサイズや、お薬の前にも。","わたしのスケジュール":"お知らせとじぶんの予定を、カレンダーでまとめて見られるよ。",
 "いま流行っている病気":"さいたま市でいまはやっている病気と、みんなのクチコミが見られるよ。",
 "ゴミの日":"住んでいるところのゴミの日がわかるよ。",
 "きょうのくらしメモ":"天気に合わせた、きょうのくらしのひとことを見られるよ。",
 "ニュース":"さいたま市の子育てのニュース・お店情報を見られるよ。"};
 /* 12/19 マイページ登録のひとこと（今までの文の下に。まなさん） */
 const AC_MP_NEAR="マイページを登録すると家の近くを探せるよ。";
-const AC_MP={"予防接種":"マイページにお子さんの年齢を登録するとLINEでお知らせが届くよ。","わたしのスケジュール":"マイページを登録すると地域の決まってる情報がスケジュールでも確認できるよ。","ゴミの日":"マイページを登録するとゴミの日が見れるよ。"};
+const AC_MP={"すくすくメモ":"マイページにお子さんの生まれた年月を入れると見られるよ。","予防接種":"マイページにお子さんの年齢を登録するとLINEでお知らせが届くよ。","わたしのスケジュール":"マイページを登録すると地域の決まってる情報がスケジュールでも確認できるよ。","ゴミの日":"マイページを登録するとゴミの日が見れるよ。"};
 const AC_MP_T=["産婦人科","不妊治療の病院","妊婦の歯科健診","幼児の歯科健診","あずかりマップ","一時保育","病児・病後児保育","子育て支援センター","小学校マップ","学童マップ","特別支援教育","中学校マップ"];
 function acMp(t,a){if(AC_MP[t])return AC_MP[t];if(AC_MP_T.includes(t))return AC_MP_NEAR;const sec=a&&a.closest(".ac-sec");const n=sec?(sec.querySelector(".ac-st b")||{}).textContent:"";if(["急病・病院","あそぶ・でかける","習い事"].includes(n))return AC_MP_NEAR;return ""}
 /* キャラ（assets/char_talk/ac_<key>.webp → pages/ac-img/。あるものだけ出す） */
-const AC_IMG=new Set(["dk-kid", "dk-mom", "hdent", "kenshin", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-obgyn", "near-g-ortho", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-skin", "ninshin", "vaccine", "x-5"]);
+const AC_IMG=new Set(["dk-kid", "dk-mom", "h-0", "h-1", "h-2", "h-3", "h-4", "h-5", "h-6", "h-7", "hdent", "kenshin", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-obgyn", "near-g-ortho", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-skin", "ninshin", "vaccine", "x-5"]);
 function acKey(to,ic){if(ic&&ic.startsWith("L:"))return "les-"+ic.slice(2);return to.replace(/^view:|^#/,"").replace(/[^a-z0-9]+/gi,"-").replace(/^-|-$/g,"")}
 function acDesc(t,to){if(AC_D[t])return AC_D[t];
   let m=/^#m-(\d+)$/.exec(to);if(m&&MONEY[+m[1]]){const x=MONEY[+m[1]];return [x.one,x.num].filter(Boolean).join("。")+"。だれが・どこで申しこむかもわかるよ。"}
@@ -7405,12 +7406,13 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12192143" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12192324" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
 function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
 function acGo(a){const y=$("#sheet").scrollTop;
   if(a.dataset.acv!=null){acFrom={to:a.dataset.acto,y,view:1};openViewer(a.dataset.acv,a.dataset.vt);acPaint();return}
+  if(a.dataset.acact==="grow"){acFrom=null;closeSheet();history.replaceState(null,"",location.pathname+location.search);setTimeout(()=>{try{const K=grKids();if(K.length)grPop(K[0].i);else location.hash="mypage"}catch(_){location.hash="mypage"}},260);return}
   if(a.dataset.acact==="vtel"){acFrom=null;closeSheet();history.replaceState(null,"",location.pathname+location.search);try{window.openVoiceTel()}catch(_){}return}
   const h=a.getAttribute("href");try{history.replaceState(Object.assign({},history.state,{acList:1}),"")}catch(_){}acFrom={hl:1,to:a.dataset.acto,y,home:/^#go-(event|shopnews|coupon)$/.test(h)};location.hash=h.slice(1);setTimeout(acPaint,50)}
 function acNotice(){const y=$("#sheet").scrollTop;window._schFold=Object.assign(window._schFold||{},{"お知らせの種類":true,"えらべるお知らせ":true});acFrom={y};location.hash="sched";
@@ -7509,7 +7511,7 @@ function grCardHtml(){const K=grKids();if(!K.length)return "";
   const ask=K.map(k=>[k,grAsk(k)]).find(x=>x[1]);
   return `<button type="button" class="gr-card" data-noicon data-grow="${ask?ask[0].i:K[0].i}"><img class="gr-ch" src="${CH_TALK["c_grow"]||""}" alt=""><span class="gr-body"><b class="gr-t">すくすくメモ<small>いまの身長・体重のめやす</small></b>
    ${K.map(k=>{const n=grNow(k);return `<span class="gr-row"><i style="--kc:${k.c}">${esc(k.hon)}</i><span class="gr-v"><em>${grFmt(n.h.v,"h")}</em>cm<em>${grFmt(n.w.v,"w")}</em>kg</span></span>`}).join("")}
-   ${ask?`<span class="gr-ask">✏️ ${esc(ask[1])}</span>`:`<span class="gr-sub">${K.some(k=>grRecs(k).length)?"記録から、その子のペースで計算しているよ":"タップして記録すると、その子のペースで出せるよ"}</span>`}</span><span class="gr-go">›</span></button>`}
+   ${ask?`<span class="gr-ask">✏️ ${esc(ask[1])}</span>`:`<span class="gr-sub">${K.some(k=>monthsOf(k.b)<12)?"👶 赤ちゃんはすぐ変わるよ。はかった数字がいちばん":K.some(k=>grRecs(k).length)?"記録から、その子のペースで計算しているよ":"タップして記録すると、その子のペースで出せるよ"}</span>`}</span><span class="gr-go">›</span></button>`}
 function renderGrow(){typeof renderSosHelp==="function"&&renderSosHelp();const h=grCardHtml();
   const el=$("#wGrow");if(el){el.hidden=!h;el.innerHTML=h}
   document.querySelectorAll("[data-grslot]").forEach(x=>{x.hidden=!h;x.innerHTML=h});
@@ -7523,7 +7525,7 @@ function grPop(i){const K=grKids();const k=K.find(x=>x.i===+i)||K[0];if(!k)retur
   openPop(`<div class="kp gr-pop" data-noicon>
    ${K.length>1?`<div class="gr-kids">${K.map(x=>`<button type="button" class="gr-kid${x.i===k.i?" on":""}" data-grow="${x.i}" style="--kc:${x.c}">${esc(x.hon)}</button>`).join("")}</div>`:""}
    <div class="gr-top"><img src="${CH_TALK["c_grow"]||""}" alt=""><div><b>${esc(k.hon)}の<br>いまのめやす</b><div class="gr-big"><span><em>${grFmt(n.h.v,"h")}</em>cm</span><span><em>${grFmt(n.w.v,"w")}</em>kg</span></div></div></div>
-   <p class="gr-basis">${basis}</p>
+   <p class="gr-basis">${basis}</p>${n.mo<12?`<p class="gr-baby">👶 赤ちゃんはすぐ変わるから、はかった数字がいちばんだよ。1か月ごとに記録すると、めやすもずれにくいよ</p>`:""}
    <div class="gr-use"><span>👕 服のサイズ：だいたい <b>${grSize(n.h.v)}</b></span><span>🎢 遊具・プールの身長制限を見るときに</span></div>
    <form class="gr-form" data-grform="${k.i}"><p class="gr-fh">✏️ 記録する<small>健診・身体測定のあとに、数字を入れるだけ</small></p>
     <label><span>身長</span><input name="h" type="number" inputmode="decimal" step="0.1" min="30" max="200" placeholder="${grFmt(n.h.v,"h")}"><i>cm</i></label>
@@ -8460,8 +8462,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12192143").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12192143").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12192324").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12192324").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
