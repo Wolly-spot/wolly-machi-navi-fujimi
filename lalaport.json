@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:05:32+09:00",
+ "updatedAt": "2026-12-20T01:22:36+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -513,19 +513,6 @@
    "rank": 0
   },
   {
-   "kind": "event",
-   "id": 3709406,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
-   "title": "【クリスマス特別企画】「ぼのぼの」40周年！ ani☆Я・キャラトエと楽しむ冬のポップアップ",
-   "shop": "",
-   "cat": "お得情報",
-   "period": "2026/12/18(金)～12/27(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3709406/image1.png",
-   "date": "",
-   "added": "2026-12-10T08:37:23+09:00",
-   "rank": 0
-  },
-  {
    "kind": "shop",
    "id": 3709065,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709065.html",
@@ -645,19 +632,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707196/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-04T12:18:48+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
-   "id": 3707075,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3707075.html",
-   "title": "ReFa EPI W COOL体験販売会",
-   "shop": "",
-   "cat": "お得情報",
-   "period": "2026/12/1(火)～12/27(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3707075/image1.jpg",
-   "date": "",
-   "added": "2026-12-03T08:14:58+09:00",
    "rank": 0
   },
   {
@@ -1701,6 +1675,19 @@
    "rank": 2
   },
   {
+   "kind": "event",
+   "id": 3709406,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
+   "title": "【クリスマス特別企画】「ぼのぼの」40周年！ ani☆Я・キャラトエと楽しむ冬のポップアップ",
+   "shop": "",
+   "cat": "終了間近",
+   "period": "2026/12/18(金)～12/27(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3709406/image1.png",
+   "date": "",
+   "added": "2026-12-10T08:37:23+09:00",
+   "rank": 2
+  },
+  {
    "kind": "shop",
    "id": 3709400,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709400.html",
@@ -1770,6 +1757,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707870/image1.jpg",
    "date": "2026-12-03",
    "added": "2026-12-03T19:14:21+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
+   "id": 3707075,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3707075.html",
+   "title": "ReFa EPI W COOL体験販売会",
+   "shop": "",
+   "cat": "終了間近",
+   "period": "2026/12/1(火)～12/27(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3707075/image1.jpg",
+   "date": "",
+   "added": "2026-12-03T08:14:58+09:00",
    "rank": 2
   },
   {
