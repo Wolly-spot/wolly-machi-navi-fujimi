@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:46:05+09:00",
+ "updatedAt": "2026-12-19T21:09:17+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1345,6 +1345,18 @@
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3724510,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3724510.html",
+   "title": "HIPHOP新規メンバー大募集！！",
+   "shop": "ＪＥＵＧＩＡカルチャーセンター",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724510/image1.png",
+   "date": "2026-12-19",
+   "added": "2026-12-19T21:09:17+09:00",
+   "rank": 2
   },
   {
    "kind": "shop",
