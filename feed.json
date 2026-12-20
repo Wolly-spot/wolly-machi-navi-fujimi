@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T23:25:00+09:00",
+ "updatedAt": "2026-12-21T08:30:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -182,6 +182,45 @@
    "img": "",
    "ai": false,
    "added": "2026-12-20T23:25:00+09:00"
+  },
+  {
+   "id": "e-pippi-ookiku-1225",
+   "kind": "facility",
+   "title": "赤ちゃんの身長・体重はかろう（12/25）",
+   "desc": "子育て支援センターぴっぴの測定会だよ。予約なしで行けるよ。",
+   "date": "2026-12-25",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/shisetsu_asobiba/kosodateshien/kosodate-pippi_event/ookiku_nattakana.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-21T08:30:00+09:00"
+  },
+  {
+   "id": "e-nanbata-otoshidama-1226",
+   "kind": "free",
+   "title": "難波田城でお年玉袋づくり（12/26）",
+   "desc": "20分くらいの手づくり体験だよ。予約なし・原則無料。",
+   "date": "2026-12-26",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokotto-taiken.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-21T08:30:00+09:00"
+  },
+  {
+   "id": "e-nanbata-shogatsukazari-1227",
+   "kind": "kids",
+   "title": "難波田城でミニ正月飾りづくり（12/27）",
+   "desc": "先着20組の体験だよ。小さい子は大人といっしょに来てね。",
+   "date": "2026-12-27",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokotto-taiken.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-21T08:30:00+09:00"
   }
  ],
  "shops": [
@@ -380,19 +419,6 @@
  ],
  "news": [
   {
-   "id": "n-kousetsu-1220",
-   "kind": "safety",
-   "title": "20日の深夜から雪が降るかも",
-   "desc": "夜から朝の道は凍りやすいよ。お出かけや車に気をつけてね。",
-   "date": "2026-12-20",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/19/kousetsu/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/pksl58265_TP_V.jpg",
-   "ai": false,
-   "important": true,
-   "added": "2026-12-20T08:20:00+09:00"
-  },
-  {
    "id": "n-fujimi-influenza-2026",
    "kind": "safety",
    "title": "インフルエンザ流行警報が出たよ",
@@ -560,6 +586,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-20T23:25:00+09:00"
+  },
+  {
+   "id": "n-fujimi-lib-nenmatsu",
+   "kind": "mama",
+   "title": "富士見市立図書館は12/28〜1/4お休み",
+   "desc": "年末年始はお休みだよ。本は早めに借りておいてね。",
+   "date": "2026-12-28",
+   "src": "富士見市立図書館",
+   "url": "https://www.lib.fujimi.saitama.jp/news2/?id=296",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-21T08:30:00+09:00"
   }
  ]
 }
