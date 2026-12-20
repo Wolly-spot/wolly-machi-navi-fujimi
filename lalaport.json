@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:15:05+09:00",
+ "updatedAt": "2026-12-20T10:42:45+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1318,6 +1318,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724510/image1.png",
    "date": "2026-12-19",
    "added": "2026-12-19T21:09:17+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3724172,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3724172.html",
+   "title": "スケッチャーズ的 シューケアのススメ☆",
+   "shop": "スケッチャーズ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724172/image1.jpg",
+   "date": "2026-12-20",
+   "added": "2026-12-20T10:42:45+09:00",
    "rank": 2
   },
   {

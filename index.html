@@ -1987,7 +1987,16 @@ body.ac-open .ac-nav{background:linear-gradient(rgba(255,255,255,.8),rgba(255,25
 #acPeek .acp-c{position:relative}
 #acPeek .acp-c:has(.acp-ch){padding-top:64px;margin-top:40px}
 #acPeek .acp-ch{position:absolute;left:50%;top:-58px;width:118px;height:118px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 8px 10px rgba(40,40,90,.18));animation:acpFl 3.4s ease-in-out infinite}
-@keyframes acpFl{50%{transform:translate(-50%,-5px) rotate(-2deg)}}
+@keyframes acpFl{0%,100%{transform:translateX(-50%)}50%{transform:translate(-50%,-5px) rotate(-2deg)}}
+/*acpIn*/ /* 12/20 Monちゃんはカードのうしろから、ぴょこっと顔を出す（まなさん「あとから出る感じ」） */
+#acPeek .acp-c{isolation:isolate}
+#acPeek .acp-ch{opacity:0;animation:none;z-index:-1;transform:translate(-50%,58px) scale(.6)}
+#acPeek .acp-ch.in{opacity:1;transform:translateX(-50%);animation:acpIn .7s cubic-bezier(.25,1.45,.45,1) backwards,acpFl 3.4s ease-in-out .7s infinite}
+@keyframes acpIn{0%{opacity:0;transform:translate(-50%,58px) scale(.6)}35%{opacity:1}72%{transform:translate(-50%,-4px) scale(1.02) rotate(-3deg)}100%{transform:translateX(-50%)}}
+#acPeek .acp-c::after{content:"";position:absolute;left:50%;top:-6px;width:150px;height:28px;margin-left:-75px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--k) 38%,#fff),transparent);opacity:0;pointer-events:none;z-index:-1}
+#acPeek .acp-c:has(.acp-ch.in)::after{animation:acpGlow .9s ease-out .12s backwards;opacity:0}
+@keyframes acpGlow{0%{opacity:0;transform:scaleX(.4)}40%{opacity:.9}100%{opacity:0;transform:scaleX(1.25)}}
+@media (prefers-reduced-motion:reduce){#acPeek .acp-ch.in{animation:none}#acPeek .acp-c:has(.acp-ch.in)::after{animation:none}}
 #acPeek .acp-c:has(.acp-ch) .acp-o{width:54px;height:54px;margin-bottom:6px}
 #acPeek .acp-c:has(.acp-ch) .acp-o svg{width:32px;height:32px}
 #acPeek .acp-mp{margin:-2px 0 14px;padding:8px 12px;border-radius:14px;font-size:12.5px;line-height:1.6;color:#4A4D70;background:color-mix(in srgb,var(--k) 10%,#fff);text-align:left;display:flex;gap:6px;align-items:flex-start}
@@ -3489,7 +3498,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12200814";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12201039";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5884,7 +5893,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12200814");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12201039");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7470,7 +7479,7 @@ const AC_MP={"すくすくメモ":"マイページにお子さんの生まれた
 const AC_MP_T=["産婦人科","不妊治療の病院","妊婦の歯科健診","幼児の歯科健診","あずかりマップ","一時保育","病児・病後児保育","子育て支援センター","小学校マップ","学童マップ","特別支援教育","中学校マップ"];
 function acMp(t,a){if(AC_MP[t])return AC_MP[t];if(AC_MP_T.includes(t))return AC_MP_NEAR;const sec=a&&a.closest(".ac-sec");const n=sec?(sec.querySelector(".ac-st b")||{}).textContent:"";if(["急病・病院","あそぶ・でかける","習い事"].includes(n))return AC_MP_NEAR;return ""}
 /* キャラ（assets/char_talk/ac_<key>.webp → pages/ac-img/。あるものだけ出す） */
-const AC_IMG=new Set(["byouji", "dk-kid", "dk-mom", "h-0", "h-1", "h-2", "h-3", "h-4", "h-5", "h-6", "h-7", "h-8", "hdent", "ichiji", "kenshin", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-hub", "near-g-obgyn", "near-g-ortho", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-skin", "ninshin", "vaccine", "x-5"]);
+const AC_IMG=new Set(["byouji", "dk-kid", "dk-mom", "go-coupon", "go-shopnews", "h-0", "h-1", "h-2", "h-3", "h-4", "h-5", "h-6", "h-7", "h-8", "hdent", "ichiji", "kenshin", "les-baseball", "m-0", "m-1", "m-10", "m-11", "m-13", "m-14", "m-15", "m-16", "m-17", "m-18", "m-2", "m-3", "m-4", "m-5", "m-6", "m-7", "m-8", "m-9", "near-g-dent", "near-g-ent", "near-g-eye", "near-g-funin", "near-g-hub", "near-g-jidou", "near-g-obgyn", "near-g-ortho", "near-g-park", "near-g-ped", "near-g-pharm", "near-g-plastic", "near-g-shokudo", "near-g-skin", "ninshin", "parkmap", "vaccine", "weekend", "x-5"]);
 function acKey(to,ic){if(ic&&ic.startsWith("L:"))return "les-"+ic.slice(2);return to.replace(/^view:|^#/,"").replace(/[^a-z0-9]+/gi,"-").replace(/^-|-$/g,"")}
 function acDesc(t,to){if(AC_D[t])return AC_D[t];
   let m=/^#m-(\d+)$/.exec(to);if(m&&MONEY[+m[1]]){const x=MONEY[+m[1]];return [x.one,x.num].filter(Boolean).join("。")+"。だれが・どこで申しこむかもわかるよ。"}
@@ -7480,8 +7489,9 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12200814" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12201039" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b><p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
+  /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
 function acPeekClose(now){const w=$("#acPeek");if(!w)return;if(now){w.remove();return}w.classList.remove("on");setTimeout(()=>w.remove(),220)}
 function acGo(a){const y=$("#sheet").scrollTop;
@@ -7501,6 +7511,12 @@ function acPaint(){const inList=sheetKind==="cats-all";document.body.classList.t
 function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySelectorAll("#sheetBody .acb")].find(x=>x.dataset.acto===to);if(!c)return;const sh=$("#sheet"),r=c.getBoundingClientRect(),sr=sh.getBoundingClientRect();if(r.top<sr.top+150||r.bottom>sr.bottom-40)sh.scrollTop+=r.top-sr.top-sr.height*.4;c.classList.add("ac-was");setTimeout(()=>c.classList.remove("ac-was"),2200)},140)}
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
+/*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12201039`}
+let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
+  if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
+new MutationObserver(()=>{if(sheetKind==="cats-all")acPreWatch()}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
+document.addEventListener("pointerdown",e=>{const a=e.target.closest&&e.target.closest("#sheetBody .acb[data-ack]");if(a)acPre(a.dataset.ack)},true);
 document.body.insertAdjacentHTML("beforeend",`<button id="acBack" type="button"><i>‹</i>カテゴリー一覧にもどる</button>`);
 $("#acBack").addEventListener("click",acReturn);
 /* 12/19 一覧から入ったときは右上の×だけ。×で一覧の同じ場所へもどる（まなさん） */
@@ -8536,8 +8552,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12200814").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12200814").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12201039").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12201039").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
