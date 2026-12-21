@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:06:34+09:00",
+ "updatedAt": "2026-12-22T00:38:31+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -210,18 +210,6 @@
   },
   {
    "kind": "shop",
-   "id": 3718742,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718742.html",
-   "title": "ウィンター ベイクド アソートメント 18個入",
-   "shop": "ゴディバ",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718742/image1.jpg",
-   "date": "2026-12-16",
-   "added": "2026-12-17T19:13:44+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3718727,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718727.html",
    "title": "ゴディバ ホリデー クッキー アソートメント",
@@ -234,18 +222,6 @@
   },
   {
    "kind": "shop",
-   "id": 3718724,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718724.html",
-   "title": "2026ブラックフライデー ハッピーバッグ A",
-   "shop": "ゴディバ",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718724/image1.jpg",
-   "date": "2026-12-15",
-   "added": "2026-12-17T19:13:44+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3718536,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718536.html",
    "title": "ブライトリングから日本限定をご紹介！！",
@@ -253,18 +229,6 @@
    "cat": "限定",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718536/image1.jpg",
    "date": "2026-12-14",
-   "added": "2026-12-15T19:15:15+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3718119,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3718119.html",
-   "title": "Threec Christmas Fair",
-   "shop": "THREEC",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3718119/image1.jpg",
-   "date": "2026-12-15",
    "added": "2026-12-15T19:15:15+09:00",
    "rank": 0
   },
@@ -340,18 +304,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714668/image1.jpg",
    "date": "2026-12-11",
    "added": "2026-12-15T06:35:47+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3714289,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714289.html",
-   "title": "1F北海道うまいもの館にて「白い恋人」を販売！",
-   "shop": "北海道うまいもの館",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714289/image1.jpg",
-   "date": "2026-12-18",
-   "added": "2026-12-18T23:17:25+09:00",
    "rank": 0
   },
   {

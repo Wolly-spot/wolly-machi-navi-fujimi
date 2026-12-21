@@ -3238,6 +3238,117 @@ button.mm-fc{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer}
 .mmq-r p{margin:2px 0 0!important;font-size:14px!important;line-height:1.6!important;color:#33365A}
 .mmq .mmp-note a{color:inherit}
 /*/mmvis-css*/
+
+/*tk-css*/
+/* 特集の横スライド（正方形の表紙） */
+.tk-wrap{margin:22px -6px 8px}
+.tk-h{display:flex;align-items:baseline;justify-content:space-between;padding:0 10px 8px}
+.tk-h b{font-size:17px;color:#33365A}.tk-h span{font-size:11px;color:#8A88A8}
+.tk-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 10px 12px;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.tk-rail::-webkit-scrollbar{display:none}
+.tk-c{flex:0 0 min(84vw,380px);aspect-ratio:1/1;scroll-snap-align:center;border:0;border-radius:28px;padding:14px;background:var(--tkbg);box-shadow:0 0 0 2px #fff inset,0 14px 28px -16px rgba(70,50,160,.55);display:flex;flex-direction:column;gap:10px;text-align:left;font:inherit;color:#33365A;cursor:pointer;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.tk-c:active{transform:scale(.97)}
+.tk-top{display:flex;flex-direction:column;gap:2px}
+.tk-t{font-size:21px;line-height:1.25}.tk-top small{font-size:12px;color:#6B6890}
+.tk-logo{width:min(220px,58vw);height:auto;margin:-4px 0 -2px -4px}
+.tk-g{flex:1;display:grid;gap:8px;min-height:0}
+.tk-g4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}.tk-g6{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr}
+.tk-g1,.tk-g2{grid-template-columns:1fr 1fr}.tk-g3{grid-template-columns:repeat(3,1fr)}
+.tk-th{position:relative;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 0 0 2px #fff;min-height:0}
+.tk-e{position:absolute;inset:0;display:grid;place-items:start center;padding-top:10%;font-size:38px;background:radial-gradient(circle,#fff,#F4F1FF)}
+.tk-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tk-c2 .tk-th img{object-fit:contain;background:#fff;padding:4px 4px 22px}
+.tk-th i{position:absolute;left:0;right:0;bottom:0;padding:14px 7px 5px;font-style:normal;font-size:10.5px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(30,25,60,.72));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tk-th em{position:absolute;top:5px;left:5px;font-style:normal;font-size:10px;padding:2px 7px;border-radius:999px;background:#fff;color:#5A5AEF;box-shadow:0 2px 6px -2px rgba(0,0,0,.3)}
+.tk-go{align-self:flex-end;font-size:13px;padding:6px 14px;border-radius:999px;background:#fff;color:#5A5AEF;box-shadow:0 4px 10px -6px rgba(70,50,160,.6)}
+.tk-dots{display:flex;justify-content:center;gap:6px}.tk-dots i{width:6px;height:6px;border-radius:50%;background:#D8D2F0;transition:all .3s}.tk-dots i.on{width:18px;border-radius:4px;background:linear-gradient(90deg,#FF5FA2,#8E6CFF)}
+/* ひらいたとき */
+#tkOv{position:fixed;inset:0;z-index:80;background:rgba(250,248,255,.97);display:flex;flex-direction:column;transform:translateY(100%);transition:transform .32s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+#tkOv.on{transform:none;visibility:visible}
+.tko-bar{display:flex;justify-content:flex-end;padding:calc(10px + env(safe-area-inset-top)) 12px 4px}
+.tko-x{width:32px;height:32px;border-radius:50%;border:0;background:#ECE9F6;color:#33365A;font-size:18px;line-height:1}
+.tko-b{flex:1;overflow-y:auto;padding:0 14px calc(90px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+.tko-b>section{display:block!important;margin:0}
+body.tk-open{overflow:hidden}
+/* Buzz PickUp を大きく：1つ目を2×2の大きさ */
+#chiikiCard #bzRow.feedrow.gl > .fc:first-child{grid-column:span 2;grid-row:span 2}
+#chiikiCard #bzRow.feedrow.gl > .fc:first-child > b{font-size:14px!important}
+#chiikiCard #bzRow.feedrow.gl > .fc:first-child > .mm-n{font-size:12.5px!important;padding:4px 11px!important}
+#feedBuzz .mm-logo img{width:min(330px,86vw)!important}
+#feedBuzz{background:linear-gradient(160deg,#FFF0F7,#F3EEFF 60%,#EAF6FF);border-radius:28px;padding:16px 12px 10px!important;box-shadow:0 0 0 2px #fff inset,0 16px 30px -20px rgba(255,95,162,.6)}
+/* 特集の中身 */
+.tk-gd{display:grid;gap:6px;margin:10px 0;padding:12px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px #EEEAF8 inset}
+.tk-gv{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}.tk-gv small{font-size:11px;color:#8A88A8;line-height:1.4}
+.tk-bar{display:block;height:20px;width:var(--w);min-width:44px;border-radius:999px;background:linear-gradient(90deg,#FFB3D3,#B9A2FF 70%,#8FD3FF);position:relative;animation:tkGrow .9s cubic-bezier(.2,.8,.2,1) both}
+.tk-bar u{position:absolute;right:8px;top:50%;transform:translateY(-50%);text-decoration:none;font-size:11.5px;color:#fff;text-shadow:0 1px 2px rgba(60,40,120,.4)}
+@keyframes tkGrow{from{width:0}}
+.tk-gd>b{font-size:13px;color:#6B4FD8}.tk-gd span{display:flex;gap:8px;font-size:13px;line-height:1.5}.tk-gd>span{align-items:flex-start}.tk-gd>span>i{flex:none;font-style:normal;width:7.8em;color:#6B6890;font-size:12px;line-height:1.4}
+.tk-qs{display:grid;gap:6px;margin:8px 0 12px}
+.tk-q{border-radius:16px;background:#fff;box-shadow:0 0 0 1px #EEEAF8 inset;padding:10px 12px}
+.tk-q summary{font-size:14px;color:#33365A;cursor:pointer;list-style:none}.tk-q summary::before{content:"💡 "}
+.tk-q p{margin:6px 0 2px;font-size:13.5px;line-height:1.7}.tk-q a{font-size:11px;color:#8E6CFF}
+.tk-items{display:grid;gap:10px}
+.tk-it{display:flex;gap:10px;align-items:stretch;border:0;border-radius:18px;background:#fff;padding:8px;text-align:left;font:inherit;color:#33365A;box-shadow:0 0 0 1px #EEEAF8 inset,0 8px 16px -12px rgba(70,50,160,.5)}
+.tk-ip{position:relative;flex:none;width:96px;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#F4F1FF;display:grid;place-items:center;font-size:34px}
+.tk-ip img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.tk-no{position:absolute;top:4px;left:4px;font-size:11px;padding:2px 7px;border-radius:999px;color:#fff;background:linear-gradient(120deg,#FF5FA2,#8E6CFF)}
+.tk-ib{display:flex;flex-direction:column;gap:3px;min-width:0}.tk-ib>b{font-size:14px;line-height:1.35}.tk-ib small{font-size:11.5px;color:#8A88A8}
+.tk-ib em{font-style:normal;font-size:12px;line-height:1.45;color:#5A5AEF}
+.tk-tags{display:flex;flex-wrap:wrap;gap:4px}.tk-tags.c{justify-content:center;margin:6px 0}
+.tk-tag{font-style:normal;font-size:10.5px;padding:2px 8px;border-radius:999px;background:#F1ECFF;color:#6B4FD8}
+.tk-tag.ok{background:#DDF3FF;color:#1C78B8}.tk-tag.ng{background:#FFE3EE;color:#C2336E}
+.tk-src{font-size:11px;color:#8A88A8;line-height:1.6;margin-top:12px}
+/* ホームの指定の写し */
+#tkOv .feedrow.gl{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;overflow:visible;scroll-snap-type:none;margin:0!important;padding:2px 0 4px!important}
+#tkOv .feedrow.gl > :nth-child(n+7){display:none!important}
+#tkOv .feedrow.gl.gl-open > :nth-child(n+7){display:block!important}
+#tkOv .feedrow.gl.gl-open > .fc:nth-child(n+7){display:grid!important}
+#tkOv .feedrow.gl :is(.fc){display:grid;grid-template-columns:50px minmax(0,1fr);grid-template-rows:auto auto;grid-auto-rows:0;row-gap:0;column-gap:8px;align-items:start;align-content:start;width:auto!important;min-width:0!important;max-width:none!important;flex:none!important;height:auto!important;min-height:0!important;padding:7px!important;border-radius:14px!important;scroll-snap-align:none;box-shadow:0 0 0 1px #EEEAF8 inset,0 4px 10px -8px rgba(80,60,150,.4)!important;background:#fff!important}
+#tkOv .feedrow.gl :is(.fc) .fimg{grid-row:1/3;width:50px!important;height:50px!important;min-height:0!important;aspect-ratio:auto!important;margin:0!important;border-radius:11px!important;overflow:hidden;position:relative}
+#tkOv .feedrow.gl :is(.fc) .fimg svg{width:30px!important;height:30px!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#tkOv .feedrow.gl :is(.fc) .fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#tkOv .feedrow.gl :is(.fc) .flab{position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;margin:0!important;padding:1px 0!important;border-radius:0!important;font-size:8.5px!important;line-height:1.25!important;text-align:center;background:rgba(255,255,255,.88)!important;color:var(--fk,#6B4FD8)!important;white-space:nowrap;overflow:hidden;transform:none!important;box-shadow:none!important}
+#tkOv .feedrow.gl :is(.fc) > b{margin:0!important;font-size:12px!important;line-height:1.38!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:500}
+#tkOv .feedrow.gl :is(.fc) > p{display:none!important}
+#tkOv .feedrow.gl :is(.fc)::before,#tkOv .feedrow.gl :is(.fc)::after{display:none!important}
+#tkOv .feedrow.gl :is(.fc) > b{grid-column:2;grid-row:1}
+#tkOv .feedrow.gl :is(.fc) > small,#tkOv .feedrow.gl :is(.fc) > .mm-n{grid-row:2}
+#tkOv .feedrow.gl :is(.fc) > small,#tkOv .feedrow.gl :is(.fc) > .mm-n{grid-column:2;margin:2px 0 0!important;font-size:9.5px!important;color:#8A8EB0!important;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block}
+#tkOv .feedrow.gl :is(.fc) .ai,#tkOv .feedrow.gl :is(.fc) .fimg .fai{display:none}
+#tkOv #dlRow.gl .dl-day{position:absolute;inset:0 0 13px;display:grid;place-items:center;align-content:center}
+#tkOv #dlRow.gl .dl-day b{font-size:14px!important;line-height:1!important}
+#tkOv #dlRow.gl .dl-day small{display:none}
+#tkOv #mmRow.gl .mm-ic{position:absolute;inset:0 0 13px;display:grid;place-items:center;font-size:24px!important}
+#tkOv .feedrow.gl :is(.fc) .kidtag,#tkOv .feedrow.gl :is(.fc) .af-tags{transform:scale(.8);transform-origin:left top}
+#tkOv .gl-more{display:block;margin:4px auto 2px;padding:6px 16px;border:0;border-radius:999px;background:#F1ECFF;color:#6B4FD8;font:inherit;font-size:12px}
+#tkOv .feedrow.gl > .evw{position:relative;min-width:0;width:auto!important;flex:none!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important}
+#tkOv .feedrow.gl > .evw .evage{display:none!important}
+#tkOv .feedrow.gl > .evw .af-tags{position:absolute;z-index:2;left:4px;top:-6px;transform:scale(.78);transform-origin:left top}
+#tkOv .feedrow.gl > .evw .ev-act{display:flex;gap:4px;margin:3px 0 0!important;padding:0!important}
+#tkOv .feedrow.gl > .evw .ev-act > *{flex:1;min-width:0;padding:3px 0!important;font-size:10px!important;border-radius:8px!important;min-height:0!important;height:auto!important}
+#tkOv .feedrow.gl > .evw .ev-act svg{width:12px!important;height:12px!important}
+@media (max-width:339px){#tkOv .feedrow.gl{grid-template-columns:minmax(0,1fr)}}
+#tkOv #bzRow.gl .flab{display:none!important}
+#tkOv .feedrow.gl .mm-fc > .mm-n{color:#fff!important;background:var(--fk)!important;width:max-content;max-width:100%;padding:1px 8px!important;border-radius:999px;box-sizing:border-box;margin-top:4px!important;font-size:10px!important}
+#tkOv .feedrow.gl .mm-fc .fimg svg{width:100%!important;height:100%!important;position:static!important;transform:none!important}
+#tkOv #mmRow.gl .flab{left:auto!important;right:auto!important;top:3px!important;bottom:auto!important;left:3px!important;width:16px;height:16px;padding:0!important;border-radius:50%!important;display:grid;place-items:center;font-size:9.5px!important;background:var(--fk)!important;color:#fff!important}
+#tkOv #dlRow.gl .dl-chip{left:2px;top:2px;padding:0 4px;border-radius:6px;font-size:9.5px}
+#tkOv #dlRow.gl .dl-ai{display:none}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px 9px!important;padding:12px 2px 6px!important}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > :nth-child(n){display:flex!important}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc{flex-direction:column;align-items:stretch;position:relative;overflow:visible;padding:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc:active{transform:scale(1.06)}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc .fimg{width:100%!important;height:auto!important;aspect-ratio:1/1!important;border-radius:16px!important;background:#F4F1FF;box-shadow:0 0 0 2.5px #fff,0 8px 16px -8px rgba(70,50,160,.5)!important}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc .mm-pic{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;border-radius:0!important}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc .fimg svg{width:64%!important;height:64%!important}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc > b{margin:7px 0 0!important;font-size:11.5px!important;line-height:1.35!important;text-align:center;-webkit-line-clamp:2;color:#33365A}
+#tkOv :is(#mmRow,#bzRow).feedrow.gl > .fc > .mm-n{position:absolute!important;z-index:3;top:-7px;left:-5px;right:auto!important;margin:0!important;padding:3px 8px!important;border-radius:999px!important;font-size:10.5px!important;color:#fff!important;background:var(--fk)!important;box-shadow:0 0 0 2px #fff,0 4px 8px -3px rgba(0,0,0,.3)!important;transform:rotate(-8deg);white-space:nowrap}
+#tkOv #mmRow > .fc[data-mm="0"] > .mm-n::before{content:"👑"}
+#tkOv #bzRow > .fc > .mm-n{background:linear-gradient(120deg,#FF5FA2,#B977FF)!important}
+#tkOv #bzRow > .fc .flab{display:none!important}
+#tkOv :is(#mmRow,#bzRow) .mm-pic .mm-ex{display:none}
+#tkOv{background:#FAF8FF}
+/*/tk-css*/
 .kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
@@ -3680,7 +3791,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12220006";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12220038";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6075,7 +6186,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12220006");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12220038");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7262,16 +7373,75 @@ function ckBoard(){
 }
 function chiikiRender(){const el=document.getElementById("chiikiCard");if(!el)return;
   const ward=S&&S.profile&&S.profile.ward;
-  const html='<div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckBzSlot"></div><div id="ckShSlot"></div>';/* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
+  const html='<div id="ckBzSlot"></div><div class="tk-wrap"><div class="tk-h"><b>特集をえらぶ</b><span>← 横にスライド →</span></div><div id="tkRail" class="tk-rail"></div><div id="tkDots" class="tk-dots"></div></div><div id="tkPark" hidden><div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckShSlot"></div><div id="tkSecs"></div></div>';/*tkrail*//* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
   /* 11/26 今週のイベント・おトク情報（#feedEvents）をそのままカードの中へ。描き直すときは一度はずしてから戻す */
   /* 11/26 富士見・ふじみ野・三芳のお店情報（#feedShops）もイベントの下へ */
   const MV=[["feedDeadline","ckDlSlot"],["feedEvents","ckEvSlot"],["feedMama","ckMmSlot"],["feedBuzz","ckBzSlot"],["feedShops","ckShSlot"]].map(([i,sl])=>[document.getElementById(i),sl]);
   if(el.dataset.h!==html){MV.forEach(([x])=>{if(x&&el.contains(x))x.remove()});el.innerHTML=html;el.dataset.h=kqKey(html);
-    MV.forEach(([x,sl])=>{const slot=el.querySelector("#"+sl);if(x&&slot){x.classList.add("ck-s","ck-evs");slot.replaceWith(x)}})}
+    MV.forEach(([x,sl])=>{const slot=el.querySelector("#"+sl);if(x&&slot){x.classList.add("ck-s","ck-evs");slot.replaceWith(x)}});try{tkInit()}catch(e){console.warn(e)}}
   el.hidden=false}
 [400,2600,7500].forEach(ms=>setTimeout(()=>{try{chiikiRender()}catch(e){console.warn(e)}},ms));
 setInterval(()=>{try{chiikiRender()}catch(e){}},10*60e3);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)try{chiikiRender()}catch(e){}});
+
+/*tk-js*/
+/* 特集の横スライド：今の欄（締め切り・イベント・Mama's PickUp・お店情報・特集）を正方形の表紙にする。タップで中身を画面いっぱいに */
+const TK_URL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/tokushu.json":"https://wolly-spot.github.io/"+"wolly-machi-navi/pages/tokushu.json";
+const TK_SEC=[["feedMama","Mama's PickUp","今年いちばん売れたもの","linear-gradient(150deg,#FFE3F0,#EDE4FF 55%,#DDF3FF)","👑",6],
+  ["feedDeadline","今週の締め切り","もうすぐ終わるもの","linear-gradient(150deg,#FFF6CC,#FFE3EE)","⏰",4],
+  ["feedEvents","今週のイベント","おでかけ・おトク","linear-gradient(150deg,#DDF3FF,#E8E4FF)","🎈",4],
+  ["feedShops","富士見・ふじみ野・三芳のお店情報","OPEN・お知らせ・クーポン","linear-gradient(150deg,#FFF0D9,#FFE3F0)","🛍️",4]];
+let TK=null,tkMo=null;
+function tkThumbs(sec,n){return [...sec.querySelectorAll(".fc,.tk-it")].slice(0,n).map(c=>{const im=c.querySelector("img");const t=(c.querySelector("b")||{}).textContent||"";const l=(c.querySelector(".flab,.mm-n,.dl-d")||{}).textContent||"";const ip=c.querySelector(".tk-ip");return {src:im&&im.getAttribute("src")||"",t:t.trim(),l:l.trim(),e:ip&&!im?ip.textContent.trim().slice(0,2):""}})}
+function tkCover(id,title,sub,bg,ic,n,extra){const sec=document.getElementById(id);if(!sec)return "";
+  const th=tkThumbs(sec,n);if(!th.length&&!extra)return "";
+  const cnt=sec.querySelectorAll(".fc,.tk-it").length;
+  const logo=id==="feedMama"?`<img class="tk-logo" src="${esc(MM_IMG+"pickup.webp?v=3")}" alt="Mama's PickUp">`:`<b class="tk-t">${ic} ${esc(title)}</b>`;
+  const g=th.map(x=>`<span class="tk-th">${x.e?`<b class="tk-e">${esc(x.e)}</b>`:""}${x.src?`<img src="${esc(x.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<i>${esc(x.t)}</i>${x.l?`<em>${esc(x.l)}</em>`:""}</span>`).join("");
+  return `<button type="button" class="tk-c${/^tk-/.test(id)?" tk-c2":""}" data-tk="${id}" style="--tkbg:${bg}"><span class="tk-top">${logo}<small>${esc(sub)}${cnt?" ・ "+cnt+"件":""}</small></span><span class="tk-g tk-g${Math.min(n,th.length)}">${g||extra||""}</span><span class="tk-go">ひらく ›</span></button>`}
+function tkInit(){const rail=document.getElementById("tkRail");if(!rail)return;
+  const park=document.getElementById("tkPark");
+  const tks=(TK&&TK.list||[]).map(f=>tkCover("tk-"+f.id,f.title,f.sub||"",f.bg||"linear-gradient(150deg,#E8E4FF,#DDF3FF)",f.ic||"✨",4));const base=TK_SEC.map(a=>tkCover(...a));
+  const covers=[base[0],tks[0]||"",...base.slice(1),...tks.slice(1)].join("");/* Mama's PickUp → 水筒 → 締め切り・イベント・お店 → ほかの特集 */
+  const k=kqKey(covers);if(rail.dataset.k!==k){const sl=rail.scrollLeft;rail.innerHTML=covers;rail.dataset.k=k;rail.scrollLeft=sl;tkDots()}
+  if(!tkMo&&park){tkMo=new MutationObserver(()=>{clearTimeout(tkMo.t);tkMo.t=setTimeout(tkInit,250)});tkMo.observe(park,{childList:true,subtree:true,attributes:true,attributeFilter:["src","hidden"]})}}
+function tkDots(){const rail=document.getElementById("tkRail"),d=document.getElementById("tkDots");if(!rail||!d)return;const n=rail.children.length;
+  const i=Math.round(rail.scrollLeft/Math.max(1,(rail.children[0]||{}).offsetWidth+12||1));d.innerHTML=Array.from({length:n},(_,j)=>`<i class="${j===i?"on":""}"></i>`).join("")}
+document.addEventListener("scroll",e=>{if(e.target&&e.target.id==="tkRail"){cancelAnimationFrame(tkDots.r);tkDots.r=requestAnimationFrame(tkDots)}},true);
+/* タップで中身を画面いっぱいに（中の欄はそのまま動かすので、しぼりこみのボタンも使える） */
+function tkOpen(id){const sec=document.getElementById(id);if(!sec)return;
+  let ov=document.getElementById("tkOv");if(!ov){ov=document.createElement("div");ov.id="tkOv";ov.innerHTML='<div class="tko-bar"><button type="button" class="tko-x" aria-label="とじる">×</button></div><div class="tko-b"></div>';document.body.appendChild(ov);
+    ov.querySelector(".tko-x").onclick=()=>history.state&&history.state.tk?history.back():tkClose();
+    window.addEventListener("popstate",()=>{if(document.getElementById("tkOv").classList.contains("on"))tkClose()})}
+  const ph=document.createElement("i");ph.id="tkPh";sec.before(ph);sec.hidden=false;ov.querySelector(".tko-b").appendChild(sec);ov.querySelector(".tko-b").scrollTop=0;
+  ov.classList.add("on");document.body.classList.add("tk-open");try{history.pushState({tk:1},"")}catch(e){}
+  try{wTap&&wTap("特集："+((TK_SEC.find(a=>a[0]===id)||[])[1]||id))}catch(e){}}
+function tkClose(){const ov=document.getElementById("tkOv");if(!ov)return;const sec=ov.querySelector(".tko-b>section"),ph=document.getElementById("tkPh");
+  if(sec&&ph){ph.replaceWith(sec)}ov.classList.remove("on");document.body.classList.remove("tk-open")}
+document.addEventListener("click",e=>{const c=e.target.closest&&e.target.closest("[data-tk]");if(!c)return;e.preventDefault();tkOpen(c.dataset.tk)});
+/* 特集（水筒ランキングなど）：pages/tokushu.json */
+function tkSecHtml(f){const it=f.items||[];
+  const chips=x=>(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("");
+  const items=it.map((x,i)=>`<button type="button" class="tk-it" data-tki="${f.id}|${i}"><span class="tk-ip">${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:esc(f.ic||"✨")}${x.no?`<b class="tk-no">${esc(x.no)}</b>`:""}</span><span class="tk-ib"><b>${esc(x.name)}</b><small>${esc(x.maker||"")}${x.cap?" ・ "+esc(x.cap):""}</small><span class="tk-tags">${chips(x)}</span>${x.fit?`<em>👉 ${esc(x.fit)}</em>`:""}</span></button>`).join("");
+  const ex=(f.explain||[]).map(q=>`<details class="tk-q"><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p>${q.src?`<a href="${esc(q.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</details>`).join("");
+  const gv=g=>{const v=String(g.val);const m=v.match(/(\d+(?:\.\d+)?)\s*L/)&&!/ml/.test(v.split(/L/)[0].slice(-3))?null:null;const a=[...v.matchAll(/(\d+(?:\.\d+)?)\s*(ml|L|kcal)/gi)].map(x=>/^L$/i.test(x[2])&&x[2]==="L"?+x[1]*1000:+x[1]);const b=[...v.matchAll(/約?(\d{3,4})〜/g)].map(x=>+x[1]);const all=a.concat(b);return all.length?Math.max(...all):0};const gmax=Math.max(1,...(f.guide||[]).map(gv));
+  const gd=(f.guide||[]).length?`<div class="tk-gd"><b>${esc(f.guide_t||"めやす")}</b>${f.guide.map(g=>{const n=gv(g);return `<span class="tk-gr"><i>${esc(g.who)}</i><span class="tk-gv">${n?`<em class="tk-bar" style="--w:${Math.round(n/gmax*100)}%"><u>${n}</u></em>`:""}<small>${esc(g.val)}</small></span></span>`}).join("")}</div>`:"";
+  return `<section class="block tk-sec" id="tk-${f.id}" hidden><div class="head"><div><div class="eyebrow">${esc(f.eyebrow||"WOLLY 特集")}</div><h2>${esc(f.ic||"")} ${esc(f.title)}</h2></div></div><p class="sec-lead">${esc(f.lead||"")}</p>${gd}${ex?`<div class="tk-qs">${ex}</div>`:""}<div class="tk-items">${items}</div><p class="tk-src">${esc(f.note||"")}</p></section>`}
+function tkLoad(){fetch(TK_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.list)return;TK=d;const box=document.getElementById("tkSecs");if(!box)return;
+  const h=d.list.map(tkSecHtml).join("");if(box.dataset.h!==h){box.innerHTML=h;box.dataset.h=h}
+  tkInit()}).catch(()=>{})}
+[900,4000].forEach(ms=>setTimeout(tkLoad,ms));
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-tki]");if(!b||!TK)return;e.preventDefault();const [fid,i]=b.dataset.tki.split("|");
+  const f=TK.list.find(x=>x.id===fid);const x=f&&f.items[+i];if(!x)return;
+  const rows=(x.spec||[]).map(([k,v])=>`<div class="mmq-r"><i>${esc(k.split(" ")[0])}</i><div><b>${esc(k.split(" ").slice(1).join(" "))}</b><p>${esc(v)}</p></div></div>`).join("");
+  openPop(`<div class="mmp mmq" style="--fk:#8E6CFF;--fg:#F1ECFF"><div class="mmp-pic">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
+    ${x.src_name?`<p class="mmp-cr">写真：${esc(x.src_name)}</p>`:""}<h3>${esc(x.name)}</h3><p class="mmp-n">${esc(x.maker||"")}${x.no?" ・ "+esc(x.no):""}</p>
+    <div class="tk-tags c">${(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("")}</div>
+    <div class="mmq-l">${x.fit?`<div class="mmq-r"><i>👉</i><div><b>こんな子に合うよ</b><p>${esc(x.fit)}</p></div></div>`:""}${rows}</div>
+    ${(x.rank||[]).length?`<p class="mmp-note">📊 ${x.rank.map(esc).join("／")}</p>`:""}
+    ${x.url?`<a class="mmp-src" href="${esc(x.url)}" target="_blank" rel="noopener">メーカーの公式ページ ›</a>`:""}
+    <p class="mmp-note">値段・ランキングは変わるよ。買う前にお店や公式でたしかめてね。</p></div>`,f.title,"holo")});
+/*/tk-js*/
 /*hcats-js*/
 /* 12/20 今月のママ人気（毎月入れかえ。月・数字・文は ここだけ直す） */
 /*mmpop*/const MAMA_POP={m:"2026-12",lead:"全国のスーパー・コンビニ・ドラッグストアなどで、去年より売れた品目のランキング（2026年1〜10月）。",src:"インテージ「2026年 売れたものランキング」より",url:"https://www.intage.co.jp/news/9190/",about:"全国のスーパー・コンビニ・ドラッグストアなど約6,000店の、2026年1〜10月の売れた金額を、去年の同じ時期とくらべた伸び（％）。100%より大きいほど、去年よりたくさん売れているよ。ママだけでなく、みんなの買いものの数字だよ。",dt:{"omake": {"why": "推し活ブームで大人にも人気。人気キャラのおまけつきが伸びて、7年で4倍になったよ", "where": "全国のスーパーなどのお菓子売り場", "price": "162円（税込・メーカーのめやす）"}, "maga": {"why": "鉄分など体にいいからと、大人にも広がったよ", "where": "全国のドラッグストアなど・Amazon", "price": "4本で375円（税込・メーカーのめやす）"}, "souji": {"why": "手間がへるものが人気。アイロンいらずのしわ取りや、洗剤つきスポンジなどが伸びたよ", "where": "全国のお店", "price": "お店ごとにちがうよ（オープン価格）"}, "blush": {"why": "目元の印象まで整えられるチークが、人気を引っぱったよ", "where": "", "price": "638円（税込）"}, "tofu": {"why": "体にいいから。こうや豆腐は10月に去年の2倍以上に。豆乳もよく売れているよ", "where": "全国のお店（12月下旬から・期間限定）", "price": "125円（税別・200ml）"}, "tea": {"why": "抹茶ブームなどで値段が上がって、売れた金額がふえたよ（本数は少しへった）", "where": "全国のお店（12月14日発売）", "price": "220円（税別・650ml）"}},pic:{omake:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#FFF3C4"/><circle cx="84" cy="16" r="3" fill="#fff"/><circle cx="14" cy="86" r="3.5" fill="#fff"/>
@@ -7607,7 +7777,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12220006" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12220038" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -7631,7 +7801,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12220006`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12220038`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -8915,8 +9085,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12220006").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12220006").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12220038").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12220038").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
