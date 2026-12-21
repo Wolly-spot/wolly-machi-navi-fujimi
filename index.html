@@ -3286,6 +3286,52 @@ body.tk-open{overflow:hidden}
 .tk-wk>i{font-style:normal;font-size:26px}.tk-wk span{display:flex;flex-direction:column;flex:1}.tk-wk b{font-size:14.5px}.tk-wk small{font-size:11.5px;color:#6B6890}.tk-wk em{font-style:normal;color:#5A5AEF;font-size:18px}
 .tk-cp{margin-top:18px!important}
 #oyaNav{display:none!important}/* 12/22 締切の見本は外す（天気の枠の🔔お知らせと同じ） */
+/* 12/22 題名をワクワクする字体に・かわいいアイコン */
+.tk-tw{display:flex;align-items:center;gap:8px;margin:0}.tk-t{word-break:keep-all;overflow-wrap:anywhere}
+.tk-ti{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;font-style:normal;font-size:24px;transform:rotate(-8deg);box-shadow:0 0 0 3px color-mix(in srgb,var(--tc) 22%,#fff),0 6px 12px -6px rgba(80,50,160,.45)}
+.tk-t{font-family:"Mochiy Pop One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;font-size:22px!important;line-height:1.3!important;letter-spacing:.02em;color:var(--tc)!important;text-shadow:2px 0 #fff,-2px 0 #fff,0 2px #fff,0 -2px #fff,2px 2px #fff,-2px -2px #fff,2px -2px #fff,-2px 2px #fff,0 4px 0 color-mix(in srgb,var(--tc) 28%,#fff),0 8px 14px rgba(80,50,160,.22)}
+#tkOv .block .head h2:not(.tk-tw):not(.mm-logo){font-family:"Mochiy Pop One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;letter-spacing:.02em;color:#6A4DE8;text-shadow:2px 0 #fff,-2px 0 #fff,0 2px #fff,0 -2px #fff,0 4px 0 #E3DBFF}
+.tk-sec h2.tk-tw .tk-t{font-size:24px!important}
+.tk-h3{display:flex;align-items:center;gap:7px;margin:18px 2px 8px;font-family:"Mochiy Pop One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:16px;color:#4A3FA8}
+.tk-gd .tk-h3{margin:0 0 4px;font-size:15px}
+.tk-qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(150deg,#FFF0F7,#EEE9FF);font-style:normal;font-size:16px;box-shadow:0 0 0 2px #fff,0 3px 8px -4px rgba(80,50,160,.4)}
+.tk-q summary{display:flex;align-items:center;gap:9px}
+.tk-gi{display:inline-block;margin-right:4px;text-decoration:none;font-size:15px}
+.tk-ib em{display:flex;gap:5px;align-items:flex-start}.tk-ib em>i{font-style:normal}
+.tk-ill{position:absolute;right:4px;bottom:4px;z-index:2;font-style:normal;font-size:9.5px;padding:1px 6px;border-radius:999px;background:#fff;color:#7A5CFF;box-shadow:0 1px 4px rgba(80,50,160,.25)}
+
+/* 12/22 写真を楽しく：白い背景をパステルの台にとかす（mix-blend multiply）・ふわふわ・キラキラ・メダル。画像そのものは変えない */
+.tk-items .tk-it:nth-child(4n+1){--tp1:#FFE1EF;--tp2:#FFF4FA}.tk-items .tk-it:nth-child(4n+2){--tp1:#DDF0FF;--tp2:#F3FAFF}
+.tk-items .tk-it:nth-child(4n+3){--tp1:#ECE4FF;--tp2:#F8F5FF}.tk-items .tk-it:nth-child(4n+4){--tp1:#FFF3C9;--tp2:#FFFBEA}
+.tk-ip{background:radial-gradient(circle at 50% 58%,#fff 0 34%,var(--tp2,#F8F5FF) 35% 52%,var(--tp1,#ECE4FF) 53%)!important;box-shadow:inset 0 0 0 2px #fff,0 8px 16px -10px rgba(80,50,160,.45)}
+.tk-ip img{background:transparent!important;mix-blend-mode:multiply;padding:8px 8px 4px;box-sizing:border-box;animation:tkBob 3.6s ease-in-out infinite;filter:saturate(1.12) contrast(1.04)}
+.tk-items .tk-it:nth-child(2n) .tk-ip img{animation-delay:-1.8s}
+@keyframes tkBob{0%,100%{transform:translateY(2px) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+.tk-ip::after{content:"";position:absolute;left:22%;right:22%;bottom:7%;height:7%;border-radius:50%;background:rgba(80,50,160,.16);filter:blur(3px);animation:tkShadow 3.6s ease-in-out infinite;z-index:0}
+.tk-items .tk-it:nth-child(2n) .tk-ip::after{animation-delay:-1.8s}
+@keyframes tkShadow{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.8);opacity:.6}}
+.tk-ip img{z-index:1}
+.tk-sp{position:absolute;inset:0;z-index:2;pointer-events:none;font-style:normal}
+.tk-sp::before,.tk-sp::after{content:"✦";position:absolute;color:#fff;text-shadow:0 0 6px var(--tp1,#ECE4FF),0 0 2px #B9A8FF;font-size:13px;animation:tkTw 2.4s ease-in-out infinite}
+.tk-sp::before{right:9%;top:14%}.tk-sp::after{left:10%;bottom:20%;font-size:9px;animation-delay:-1.2s}
+@keyframes tkTw{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(30deg)}}
+.tk-md{position:absolute;right:3px;top:2px;z-index:3;font-size:22px;text-decoration:none;filter:drop-shadow(0 2px 2px rgba(80,50,160,.35));animation:tkMd 2.8s ease-in-out infinite;transform-origin:50% 0}
+@keyframes tkMd{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+.tk-no{z-index:3}
+/* 表紙の写真：色の台・シールのような白いふち・すこしななめ */
+.tk-c2 .tk-th{background:radial-gradient(circle at 50% 45%,#fff 0 36%,#FFF0F8 37% 58%,#EDE6FF 59%)!important}
+.tk-c2 .tk-th:nth-child(2){background:radial-gradient(circle at 50% 45%,#fff 0 36%,#EEF8FF 37% 58%,#DCEFFF 59%)!important}
+.tk-c2 .tk-th:nth-child(3){background:radial-gradient(circle at 50% 45%,#fff 0 36%,#FFFAE6 37% 58%,#FFF0BF 59%)!important}
+.tk-c2 .tk-th:nth-child(4){background:radial-gradient(circle at 50% 45%,#fff 0 36%,#F6F0FF 37% 58%,#E6DCFF 59%)!important}
+.tk-c2 .tk-th img{background:transparent!important;mix-blend-mode:multiply;padding:8px 10px 26px!important;filter:saturate(1.12)}
+.tk-c2 .tk-th:nth-child(odd){transform:rotate(-1.6deg)}.tk-c2 .tk-th:nth-child(even){transform:rotate(1.6deg)}
+.tk-c2 .tk-th{box-shadow:0 0 0 3px #fff,0 10px 16px -10px rgba(80,50,160,.5)!important}
+/* タップしたあとの大きい写真：うしろで光がまわる */
+.tk-pop .mmp-pic{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 55%,#fff 0 30%,#FFEAF5 31% 50%,#E6EEFF 51%)!important}
+.tk-pop .mmp-pic img{position:relative;z-index:1;mix-blend-mode:multiply;background:transparent!important;animation:tkBob 3.6s ease-in-out infinite}
+.tk-ray{position:absolute;left:50%;top:55%;width:180%;aspect-ratio:1/1;translate:-50% -50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.75) 0 10deg,rgba(255,255,255,0) 10deg 24deg);border-radius:50%;animation:tkSpin 18s linear infinite;z-index:0;mask:radial-gradient(circle,#000 30%,transparent 70%);-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%)}
+@keyframes tkSpin{to{rotate:360deg}}
+@media (prefers-reduced-motion:reduce){.tk-ip img,.tk-ip::after,.tk-sp::before,.tk-sp::after,.tk-md,.tk-ray,.tk-pop .mmp-pic img{animation:none!important}}
 /* 特集の中身 */
 .tk-gd{display:grid;gap:6px;margin:10px 0;padding:12px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px #EEEAF8 inset}
 .tk-gv{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}.tk-gv small{font-size:11px;color:#8A88A8;line-height:1.4}
@@ -3295,7 +3341,7 @@ body.tk-open{overflow:hidden}
 .tk-gd>b{font-size:13px;color:#6B4FD8}.tk-gd span{display:flex;gap:8px;font-size:13px;line-height:1.5}.tk-gd>span{align-items:flex-start}.tk-gd>span>i{flex:none;font-style:normal;width:7.8em;color:#6B6890;font-size:12px;line-height:1.4}
 .tk-qs{display:grid;gap:6px;margin:8px 0 12px}
 .tk-q{border-radius:16px;background:#fff;box-shadow:0 0 0 1px #EEEAF8 inset;padding:10px 12px}
-.tk-q summary{font-size:14px;color:#33365A;cursor:pointer;list-style:none}.tk-q summary::before{content:"💡 "}
+.tk-q summary{font-size:14px;color:#33365A;cursor:pointer;list-style:none}.tk-q summary::before{content:none}
 .tk-q p{margin:6px 0 2px;font-size:13.5px;line-height:1.7}.tk-q a{font-size:11px;color:#8E6CFF}
 .tk-items{display:grid;gap:10px}
 .tk-it{display:flex;gap:10px;align-items:stretch;border:0;border-radius:18px;background:#fff;padding:8px;text-align:left;font:inherit;color:#33365A;box-shadow:0 0 0 1px #EEEAF8 inset,0 8px 16px -12px rgba(70,50,160,.5)}
@@ -3801,7 +3847,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12220115";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12220206";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6196,7 +6242,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12220115");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12220206");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7402,17 +7448,23 @@ const TK_SEC=[["feedMama","Mama's PickUp","今年いちばん売れたもの","l
   ["feedEvents","今週のイベント","おでかけ・おトク","linear-gradient(150deg,#DDF3FF,#E8E4FF)","🎈",4],
   ["feedShops","富士見・ふじみ野・三芳のお店情報","OPEN・お知らせ・クーポン","linear-gradient(150deg,#FFF0D9,#FFE3F0)","🛍️",4]];
 let TK=null,tkMo=null;
+const TK_COL={feedDeadline:"#E2509A",feedEvents:"#2F8FE8",feedShops:"#B05CE0","tk-suito":"#2F8FE8","tk-buzzer":"#7A5CFF","tk-bento":"#E2509A"};/* 12/22 題名の色（緑・オレンジは使わない） */
+function tkIco(t,def){const m=[[/幼稚園|保育園|幼児/,"🧸"],[/小学.*(低|1〜2|1年)/,"🎒"],[/小学/,"📚"],[/中学|中・高/,"🏫"],[/スポーツドリンク|スポドリ/,"🏃"],[/炭酸/,"🥤"],[/直飲み|コップ/,"🧃"],[/部活|スポーツ/,"⚽"],[/ふだん|持ち歩/,"🚶"],[/食洗機|洗え/,"🧽"],[/kcal|容量/,"🍙"],[/詰め/,"🍱"],[/調整|量/,"⚖️"],[/食中毒/,"🧊"],[/衛生/,"🧼"],[/電池|動作/,"🔋"],[/音量|鳴る/,"📢"],[/どこにつけ|ランドセル/,"🎒"],[/練習/,"🙋"],[/配って|さいたま/,"🏙️"]];for(const [r,e] of m)if(r.test(t))return e;return def||"💡"}
+function tkBr(t){return esc(t).replace(/(ランキング|くらべ|何ml|お店情報|締め切り|イベント)/g,"<wbr>$1").replace(/(、|の)(?!$)/g,"$1<wbr>")}
+function tkFont(){/* 題名だけ「Mochiy Pop One」（Google Fonts・OFL）。使う字だけ読む */
+  const t=new Set();const add=x=>[...String(x||"")].forEach(c=>t.add(c));TK_SEC.forEach(a=>add(a[1]));(TK&&TK.list||[]).forEach(f=>{add(f.title);add(f.guide_t)});add("なるほどポイント売れている順0123456789位WOLLY特集");document.querySelectorAll("#tkPark .block .head h2").forEach(h=>add(h.textContent));
+  const href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap&text="+encodeURIComponent([...t].filter(c=>c.trim()).sort().join(""));let l=document.getElementById("tkFontL");if(l&&l.href===href)return;if(!l){l=document.createElement("link");l.id="tkFontL";l.rel="stylesheet";document.head.appendChild(l)}l.href=href}
 function tkThumbs(sec,n){return [...sec.querySelectorAll(".fc,.tk-it")].slice(0,n).map(c=>{const im=c.querySelector("img");const t=(c.querySelector("b")||{}).textContent||"";const l=(c.querySelector(".flab,.mm-n,.dl-d")||{}).textContent||"";const ip=c.querySelector(".tk-ip");return {src:im&&im.getAttribute("src")||"",t:t.trim(),l:l.trim(),e:ip&&!im?ip.textContent.trim().slice(0,2):""}})}
 function tkCover(id,title,sub,bg,ic,n,extra){const sec=document.getElementById(id);if(!sec)return "";
   const th=tkThumbs(sec,n);if(!th.length&&!extra)return "";
   const cnt=sec.querySelectorAll(".fc,.tk-it").length;if(id==="feedMama")th.forEach(x=>x.l="");
-  const logo=id==="feedMama"?`<img class="tk-logo" src="${esc(MM_IMG+"pickup.webp?v=3")}" alt="Mama's PickUp">`:`<b class="tk-t">${ic} ${esc(title)}</b>`;
+  const logo=id==="feedMama"?`<img class="tk-logo" src="${esc(MM_IMG+"pickup.webp?v=3")}" alt="Mama's PickUp">`:`<span class="tk-tw" style="--tc:${TK_COL[id]||"#6A4DE8"}"><i class="tk-ti" aria-hidden="true">${ic}</i><b class="tk-t">${tkBr(title)}</b></span>`;
   const g=th.map(x=>`<span class="tk-th">${x.e?`<b class="tk-e">${esc(x.e)}</b>`:""}${x.src?`<img src="${esc(x.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<i>${esc(x.t)}</i>${x.l?`<em>${esc(x.l)}</em>`:""}</span>`).join("");
   return `<button type="button" class="tk-c${/^tk-/.test(id)?" tk-c2":""}" data-tk="${id}" style="--tkbg:${bg}"><span class="tk-top">${logo}<small>${esc(sub)}${cnt?" ・ "+cnt+"件":""}</small></span><span class="tk-g tk-g${Math.min(n,th.length)}">${g||extra||""}</span><span class="tk-go">ひらく ›</span></button>`}
 function tkTidy(){/* 12/22 ホームの整理：Wolly限定クーポンはお店情報の中、イベントの上に「週末どこ行く」 */
   const sh=document.getElementById("feedShops"),cp=document.getElementById("row-coupon");if(sh&&cp&&!sh.contains(cp)){cp.classList.add("tk-cp");sh.appendChild(cp)}
   const nv=document.getElementById("thNav"),sc=nv&&nv.querySelector(".th-sch");if(sc&&!nv.querySelector(".th-wk")){const a=document.createElement("a");a.href="#";a.className="th-wk";a.style.setProperty("--th","#2FA4EA");a.dataset.tkview="weekend";a.dataset.vt="週末、こどもとどこ行く〜";a.innerHTML='<i></i>🌳 週末どこ行く';sc.after(a)}}
-function tkInit(){try{tkTidy()}catch(e){}const rail=document.getElementById("tkRail");if(!rail)return;
+function tkInit(){try{tkTidy()}catch(e){}try{tkFont()}catch(e){}const rail=document.getElementById("tkRail");if(!rail)return;
   const park=document.getElementById("tkPark");
   const tks=(TK&&TK.list||[]).map(f=>tkCover("tk-"+f.id,f.title,f.sub||"",f.bg||"linear-gradient(150deg,#E8E4FF,#DDF3FF)",f.ic||"✨",4));const base=TK_SEC.map(a=>tkCover(...a));
   const covers=[base[0],tks[0]||"",...base.slice(1),...tks.slice(1)].join("");/* Mama's PickUp → 水筒 → 締め切り・イベント・お店 → ほかの特集 */
@@ -7435,13 +7487,14 @@ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest
   try{oyaTap("週末どこ行く")}catch(x){}const op=document.getElementById("tkOv")&&document.getElementById("tkOv").classList.contains("on");if(op&&history.state&&history.state.tk)history.back();else if(op)tkClose();setTimeout(()=>{try{openViewer(v,t)}catch(x){}},op?350:0)});
 document.addEventListener("click",e=>{const c=e.target.closest&&e.target.closest("[data-tk]");if(!c)return;e.preventDefault();tkOpen(c.dataset.tk)});
 /* 特集（水筒ランキングなど）：pages/tokushu.json */
+function tkImg(u){return /^mm:/.test(u||"")?MM_IMG+u.slice(3):u}/* mm:＝Wollyの絵（pages/mama-img） */
 function tkSecHtml(f){const it=f.items||[];
   const chips=x=>(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("");
-  const items=it.map((x,i)=>`<button type="button" class="tk-it" data-tki="${f.id}|${i}"><span class="tk-ip">${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:esc(f.ic||"✨")}${x.no?`<b class="tk-no">${esc(x.no)}</b>`:""}</span><span class="tk-ib"><b>${esc(x.name)}</b><small>${esc(x.maker||"")}${x.cap?" ・ "+esc(x.cap):""}</small><span class="tk-tags">${chips(x)}</span>${x.fit?`<em>👉 ${esc(x.fit)}</em>`:""}</span></button>`).join("");
-  const ex=(f.explain||[]).map(q=>`<details class="tk-q"><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p>${q.src?`<a href="${esc(q.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</details>`).join("");
+  const items=it.map((x,i)=>`<button type="button" class="tk-it" data-tki="${f.id}|${i}"><span class="tk-ip">${/^mm:/.test(x.img||"")?`<i class="tk-ill">イラスト</i>`:""}${x.img?`<img src="${esc(tkImg(x.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:esc(f.ic||"✨")}${x.no?`<b class="tk-no">${esc(x.no)}</b>`:""}${i<3?`<u class="tk-md tk-md${i+1}" aria-hidden="true">${["🥇","🥈","🥉"][i]}</u>`:""}<em class="tk-sp" aria-hidden="true"></em></span><span class="tk-ib"><b>${esc(x.name)}</b><small>${esc(x.maker||"")}${x.cap?" ・ "+esc(x.cap):""}</small><span class="tk-tags">${chips(x)}</span>${x.fit?`<em><i aria-hidden="true">💖</i>${esc(x.fit)}</em>`:""}</span></button>`).join("");
+  const ex=(f.explain||[]).map(q=>`<details class="tk-q"><summary><i class="tk-qi" aria-hidden="true">${tkIco(q.q)}</i><span>${esc(q.q)}</span></summary><p>${esc(q.a)}</p>${q.src?`<a href="${esc(q.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</details>`).join("");
   const gv=g=>{const v=String(g.val);const m=v.match(/(\d+(?:\.\d+)?)\s*L/)&&!/ml/.test(v.split(/L/)[0].slice(-3))?null:null;const a=[...v.matchAll(/(\d+(?:\.\d+)?)\s*(ml|L|kcal)/gi)].map(x=>/^L$/i.test(x[2])&&x[2]==="L"?+x[1]*1000:+x[1]);const b=[...v.matchAll(/約?(\d{3,4})〜/g)].map(x=>+x[1]);const all=a.concat(b);return all.length?Math.max(...all):0};const gmax=Math.max(1,...(f.guide||[]).map(gv));
-  const gd=(f.guide||[]).length?`<div class="tk-gd"><b>${esc(f.guide_t||"めやす")}</b>${f.guide.map(g=>{const n=gv(g);return `<span class="tk-gr"><i>${esc(g.who)}</i><span class="tk-gv">${n?`<em class="tk-bar" style="--w:${Math.round(n/gmax*100)}%"><u>${n}</u></em>`:""}<small>${esc(g.val)}</small></span></span>`}).join("")}</div>`:"";
-  return `<section class="block tk-sec" id="tk-${f.id}" hidden><div class="head"><div><div class="eyebrow">${esc(f.eyebrow||"WOLLY 特集")}</div><h2>${esc(f.ic||"")} ${esc(f.title)}</h2></div></div><p class="sec-lead">${esc(f.lead||"")}</p>${gd}${ex?`<div class="tk-qs">${ex}</div>`:""}<div class="tk-items">${items}</div><p class="tk-src">${esc(f.note||"")}</p></section>`}
+  const gd=(f.guide||[]).length?`<div class="tk-gd"><b class="tk-h3"><i class="tk-qi" aria-hidden="true">📏</i>${esc(f.guide_t||"めやす")}</b>${f.guide.map(g=>{const n=gv(g);return `<span class="tk-gr"><i><u class="tk-gi" aria-hidden="true">${tkIco(g.who,"⭐")}</u>${esc(g.who)}</i><span class="tk-gv">${n?`<em class="tk-bar" style="--w:${Math.round(n/gmax*100)}%"><u>${n}</u></em>`:""}<small>${esc(g.val)}</small></span></span>`}).join("")}</div>`:"";
+  return `<section class="block tk-sec" id="tk-${f.id}" hidden><div class="head"><div><div class="eyebrow">${esc(f.eyebrow||"WOLLY 特集")}</div><h2 class="tk-tw" style="--tc:${TK_COL["tk-"+f.id]||"#6A4DE8"}"><i class="tk-ti" aria-hidden="true">${esc(f.ic||"✨")}</i><b class="tk-t">${tkBr(f.title)}</b></h2></div></div><p class="sec-lead">${esc(f.lead||"")}</p>${gd}${ex?`<b class="tk-h3"><i class="tk-qi" aria-hidden="true">🤔</i>なるほどポイント</b><div class="tk-qs">${ex}</div>`:""}<b class="tk-h3"><i class="tk-qi" aria-hidden="true">🏆</i>売れている順</b><div class="tk-items">${items}</div><p class="tk-src">${esc(f.note||"")}</p></section>`}
 function tkLoad(){fetch(TK_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.list)return;TK=d;const box=document.getElementById("tkSecs");if(!box)return;
   const h=d.list.map(tkSecHtml).join("");if(box.dataset.h!==h){box.innerHTML=h;box.dataset.h=h}
   tkInit()}).catch(()=>{})}
@@ -7449,7 +7502,7 @@ function tkLoad(){fetch(TK_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).t
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-tki]");if(!b||!TK)return;e.preventDefault();const [fid,i]=b.dataset.tki.split("|");
   const f=TK.list.find(x=>x.id===fid);const x=f&&f.items[+i];if(!x)return;
   const rows=(x.spec||[]).map(([k,v])=>`<div class="mmq-r"><i>${esc(k.split(" ")[0])}</i><div><b>${esc(k.split(" ").slice(1).join(" "))}</b><p>${esc(v)}</p></div></div>`).join("");
-  openPop(`<div class="mmp mmq" style="--fk:#8E6CFF;--fg:#F1ECFF"><div class="mmp-pic">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
+  openPop(`<div class="mmp mmq tk-pop" style="--fk:#8E6CFF;--fg:#F1ECFF"><div class="mmp-pic"><i class="tk-ray" aria-hidden="true"></i>${x.img?`<img src="${esc(tkImg(x.img))}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
     ${x.src_name?`<p class="mmp-cr">写真：${esc(x.src_name)}</p>`:""}<h3>${esc(x.name)}</h3><p class="mmp-n">${esc(x.maker||"")}${x.no?" ・ "+esc(x.no):""}</p>
     <div class="tk-tags c">${(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("")}</div>
     <div class="mmq-l">${x.fit?`<div class="mmq-r"><i>👉</i><div><b>こんな子に合うよ</b><p>${esc(x.fit)}</p></div></div>`:""}${rows}</div>
@@ -7792,7 +7845,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12220115" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12220206" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -7816,7 +7869,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12220115`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12220206`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9100,8 +9153,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12220115").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12220115").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12220206").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12220206").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
