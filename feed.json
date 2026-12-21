@@ -218,8 +218,8 @@
    "area": "富士見市",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokotto-taiken.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-shogatsukazari-1227.jpg",
+   "ai": true,
    "added": "2026-12-21T08:30:00+09:00"
   }
  ],
