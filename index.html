@@ -3161,6 +3161,40 @@ body *{overscroll-behavior-x:contain}
 #chiikiCard .feedrow.gl > .evw .ev-act svg{width:12px!important;height:12px!important}
 @media (max-width:339px){#chiikiCard .feedrow.gl{grid-template-columns:minmax(0,1fr)}}
 /*/hglance-css*/
+/*mmvis-css*/
+.fimg .mm-pic{position:absolute;inset:0;display:block}
+.fimg .mm-pic.ph{background:#F4EEFF}
+.fimg .mm-pic.ph img{position:absolute!important;inset:0;width:100%!important;height:100%!important;object-fit:cover}
+.fimg .bz-ph{display:grid!important;place-items:center;font-size:24px}
+.mmp-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.mmp-pic.bz-big{display:grid;place-items:center;font-size:60px;background:#FFF0F6}
+.mmp-pic.bz-big img{position:absolute;inset:0;object-fit:contain;background:#fff}
+.mmp-cr{margin:-6px 0 8px;text-align:center;font-size:10px;color:#8A8EB0}.mmp-cr a{color:inherit}
+#chiikiCard #bzRow.gl .flab{display:none!important}
+.fimg .mm-pic svg{width:100%!important;height:100%!important;display:block;position:static!important;transform:none!important}
+button.mm-fc{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer}
+#chiikiCard .feedrow.gl .mm-fc > .mm-n{color:#fff!important;background:var(--fk)!important;width:max-content;max-width:100%;padding:1px 8px!important;border-radius:999px;box-sizing:border-box;margin-top:4px!important;font-size:10px!important}
+#chiikiCard .feedrow.gl .mm-fc .fimg svg{width:100%!important;height:100%!important;position:static!important;transform:none!important}
+#chiikiCard #mmRow.gl .flab{left:auto!important;right:auto!important;top:3px!important;bottom:auto!important;left:3px!important;width:16px;height:16px;padding:0!important;border-radius:50%!important;display:grid;place-items:center;font-size:9.5px!important;background:var(--fk)!important;color:#fff!important}
+.fimg.dl-ph .dl-day{display:none!important}
+.fimg.dl-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fimg .dl-chip{position:absolute;z-index:2;left:6px;top:6px;padding:2px 7px;border-radius:8px;background:rgba(255,255,255,.92);color:#C23A75;font-size:12px;line-height:1.3}
+.fimg .dl-ai{position:absolute;z-index:2;right:4px;top:4px;padding:0 4px;border-radius:5px;background:rgba(0,0,0,.42);color:#fff;font-size:8px}
+#chiikiCard #dlRow.gl .dl-chip{left:2px;top:2px;padding:0 4px;border-radius:6px;font-size:9.5px}
+#chiikiCard #dlRow.gl .dl-ai{display:none}
+.mmp{text-align:left}
+.mmp-pic{position:relative;width:min(220px,62vw);aspect-ratio:1;margin:6px auto 12px;border-radius:26px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(80,60,150,.55)}
+.mmp-pic svg{width:100%;height:100%;display:block}
+.mmp-pic span{position:absolute;left:8px;top:8px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--fk);color:#fff;font-size:14px}
+.mmp h3{margin:0 0 4px;font-size:17px;text-align:center}
+.mmp-n{margin:0 auto 10px;width:max-content;max-width:100%;padding:3px 12px;border-radius:999px;background:var(--fg);color:var(--fk);font-size:13px}
+.mmp>p{font-size:13.5px;line-height:1.7}
+.mmp-d{margin:10px 0;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px #EEEAF8 inset}
+.mmp-d b{font-size:13px}.mmp-d p{margin:4px 0 0;font-size:12.5px;line-height:1.65}
+.mmp-d .mmp-s{color:#6E7196;font-size:11.5px}
+.mmp-src{display:block;margin:6px 0 2px;font-size:12px;color:#6B4FD8}
+.mmp-note{margin:4px 0 0;font-size:10.5px;color:#8A8EB0}
+/*/mmvis-css*/
 .kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
@@ -3366,11 +3400,17 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
         <div class="stamp"><i></i><span>毎日 自動更新</span></div>
       </section>
       <section class="block" id="feedMama" hidden>
-        <div class="head"><div><div class="eyebrow">MAMA'S PICK</div><h2>今月のママ人気</h2></div></div>
+        <div class="head"><div><div class="eyebrow">BEST OF 2026</div><h2>今年いちばん売れたもの</h2></div></div>
         <p class="sec-lead" id="mmLead"></p>
         <div class="feedrow" id="mmRow"></div>
         <div class="stamp"><i></i><span id="mmStamp">毎月 入れかえ</span></div>
       </section><!--/hcats-html-->
+      <!--bz-html--><section class="block" id="feedBuzz" hidden>
+        <div class="head"><div><div class="eyebrow">NOW TRENDING</div><h2>いまバズってるもの</h2></div></div>
+        <p class="sec-lead">SNSやニュースで話題・売り切れ・新発売で人気のもの。毎日ぜんぶ入れかえるよ。</p>
+        <div class="feedrow" id="bzRow"></div>
+        <div class="stamp"><i></i><span id="bzStamp">毎日 ぜんぶ入れかえ</span></div>
+      </section><!--/bz-html-->
       <!-- 富士見・ふじみ野・三芳のお店情報（OPEN・お知らせ・イベント・クーポン）。data/feed.json → GitHub Pages の feed.json -->
       <section class="block" id="feedShops" hidden>
         <div class="head"><div><div class="eyebrow">SHOP NEWS</div><h2>富士見・ふじみ野・三芳のお店情報</h2></div></div>
@@ -3597,7 +3637,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12211604";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12211822";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -5992,7 +6032,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12211604");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12211822");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7179,10 +7219,10 @@ function ckBoard(){
 }
 function chiikiRender(){const el=document.getElementById("chiikiCard");if(!el)return;
   const ward=S&&S.profile&&S.profile.ward;
-  const html='<div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckShSlot"></div>';/* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
+  const html='<div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckBzSlot"></div><div id="ckShSlot"></div>';/* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
   /* 11/26 今週のイベント・おトク情報（#feedEvents）をそのままカードの中へ。描き直すときは一度はずしてから戻す */
   /* 11/26 富士見・ふじみ野・三芳のお店情報（#feedShops）もイベントの下へ */
-  const MV=[["feedDeadline","ckDlSlot"],["feedEvents","ckEvSlot"],["feedMama","ckMmSlot"],["feedShops","ckShSlot"]].map(([i,sl])=>[document.getElementById(i),sl]);
+  const MV=[["feedDeadline","ckDlSlot"],["feedEvents","ckEvSlot"],["feedMama","ckMmSlot"],["feedBuzz","ckBzSlot"],["feedShops","ckShSlot"]].map(([i,sl])=>[document.getElementById(i),sl]);
   if(el.dataset.h!==html){MV.forEach(([x])=>{if(x&&el.contains(x))x.remove()});el.innerHTML=html;el.dataset.h=kqKey(html);
     MV.forEach(([x,sl])=>{const slot=el.querySelector("#"+sl);if(x&&slot){x.classList.add("ck-s","ck-evs");slot.replaceWith(x)}})}
   el.hidden=false}
@@ -7191,19 +7231,44 @@ setInterval(()=>{try{chiikiRender()}catch(e){}},10*60e3);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)try{chiikiRender()}catch(e){}});
 /*hcats-js*/
 /* 12/20 今月のママ人気（毎月入れかえ。月・数字・文は ここだけ直す） */
-const MAMA_POP={m:"2026-12",lead:"全国の売れ行きのデータから、いまママたちに人気のもの。",src:"全国の売れ行きデータより",items:[
- ["🌟","#FF5FA2","linear-gradient(150deg,#FFD3E4,#FF9EC4)","シール帳・ぼんぼんドロップシール","SNSで1位","ぷっくりしたシールを集めて、シール帳で交換するのが子どもたちに大人気だよ。"],
- ["🍬","#E5A800","linear-gradient(150deg,#FFF1BD,#FFD95E)","おまけつきのお菓子","売れ行き147%","おまけを楽しみに選ぶ子が多いみたい。冬休みのちょっとしたごほうびにも。"],
- ["🧽","#1FB2E8","linear-gradient(150deg,#D2F3FF,#7FD3FF)","しわ取り剤・お掃除グッズ","129%・124%","年末の大そうじに向けて、そろえるおうちがふえているよ。"],
- ["🥣","#8E6CFF","linear-gradient(150deg,#E3DAFF,#B9A6FF)","こうや豆腐・もずく・豆乳","120%・116%・111%","体にやさしい食材が人気。寒い日の汁ものにも使いやすいね。"],
- ["🥛","#E5508C","linear-gradient(150deg,#FFE1EC,#FF9EC4)","麦芽飲料・プロテイン","142%・119%","成長期の子の飲みものとして、えらぶ人がふえているみたい。"]]};
+/*mmpop*/const MAMA_POP={m:"2026-12",lead:"全国のスーパー・コンビニ・ドラッグストアなどで、去年より売れた品目のランキング（2026年1〜10月）。",src:"インテージ「2026年 売れたものランキング」より",url:"https://www.intage.co.jp/news/9190/",about:"全国のスーパー・コンビニ・ドラッグストアなど約6,000店の、2026年1〜10月の売れた金額を、去年の同じ時期とくらべた伸び（％）。100%より大きいほど、去年よりたくさん売れているよ。ママだけでなく、みんなの買いものの数字だよ。",pic:{omake:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#FFF3C4"/><circle cx="84" cy="16" r="3" fill="#fff"/><circle cx="14" cy="86" r="3.5" fill="#fff"/>
+<rect x="14" y="40" width="40" height="44" rx="5" fill="#FF9EC4" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 52h40" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="22" y="58" width="24" height="18" rx="4" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 67c3 3 9 3 12 0" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="30" cy="64" r="1.3" fill="#5B4E7A"/><circle cx="38" cy="64" r="1.3" fill="#5B4E7A"/>
+<path d="M20 40l6-10h16l6 10" fill="#FFD3E4" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="58" r="11" fill="#B9A6FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="62" cy="48" r="4.5" fill="#B9A6FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78" cy="48" r="4.5" fill="#B9A6FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="66" cy="57" r="1.5" fill="#5B4E7A"/><circle cx="74" cy="57" r="1.5" fill="#5B4E7A"/><path d="M67 62c2 2 4 2 6 0" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="63" cy="61" r="2" fill="#FFB3CF"/><circle cx="77" cy="61" r="2" fill="#FFB3CF"/>
+<path d="M62 70h16l-2 14H64z" fill="#B9A6FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(-20 78 24)"><path d="M66 24l-6-5v10zM90 24l6-5v10z" fill="#7FD3FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="78" cy="24" rx="12" ry="7" fill="#FFD95E" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M18 22l2 4 4 .5-3 2.5 1 4-4-2-4 2 1-4-3-2.5 4-.5z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`,souji:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#DDF5FF"/><circle cx="14" cy="14" r="3" fill="#fff"/><circle cx="88" cy="88" r="3" fill="#fff"/>
+<path d="M44 34c4 8 4 46 0 50h18c4-4 4-42 0-50z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M18 40l10-6 6 4v6l-6 4-10-4z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14 30l18-4 6 6-4 10" fill="none" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="44" width="20" height="40" rx="7" fill="#7FD3FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="28" y="28" width="12" height="16" rx="3" fill="#A88BFF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 32h8l2 4h-10" fill="#A88BFF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 58h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="56" cy="30" r="1.8" fill="#7FD3FF"/><circle cx="60" cy="25" r="1.5" fill="#7FD3FF"/><circle cx="61" cy="34" r="1.5" fill="#7FD3FF"/><circle cx="66" cy="29" r="1.2" fill="#7FD3FF"/>
+<path d="M56 50l10-6h14l10 6-6 8h-4v26H66V58h-4z" fill="#FFD3E4" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M72 44c0 4 4 6 4 0" fill="none" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="86" width="26" height="9" rx="3" fill="#FFD95E" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="82" width="26" height="5" rx="2" fill="#B9F0D8" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="90" r="3" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="58" cy="86" r="2" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`,tofu:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ECE5FF"/><circle cx="86" cy="14" r="3" fill="#fff"/><circle cx="12" cy="20" r="2.5" fill="#fff"/>
+<path d="M30 30c-3-6 3-8 0-14M40 30c-3-6 3-8 0-14M50 30c-3-6 3-8 0-14" fill="none" stroke="#B9A6FF" stroke-width="2" stroke-linecap="round"/>
+<path d="M10 46h60c0 20-12 32-30 32S10 66 10 46z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 50h52" stroke="#FFE7B0" stroke-width="5" stroke-linecap="round"/>
+<rect x="18" y="38" width="12" height="11" rx="2" fill="#FFF1BD" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="34" y="40" width="12" height="10" rx="2" fill="#FFF1BD" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 43h8M36 45h8" stroke="#E5C77A" stroke-width="1.2"/>
+<path d="M50 44c3-4 6 2 9-2s6 2 9-1" fill="none" stroke="#6E8F7A" stroke-width="2.4" stroke-linecap="round"/><path d="M48 47c3-3 6 2 9-1" fill="none" stroke="#6E8F7A" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M22 66c5 4 31 4 36 0" fill="none" stroke="#FFD3E4" stroke-width="2"/><ellipse cx="40" cy="82" rx="18" ry="3" fill="#D9CFF7"/>
+<path d="M70 44l6-8h10l4 8v42H70z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 36l2-6h6l2 6" fill="#FFD3E4" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="73" y="54" width="14" height="16" rx="3" fill="#FFF1BD" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="80" cy="62" rx="3.5" ry="4.5" fill="#E5C77A"/></svg>`,maga:`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#FFE1EC"/><circle cx="14" cy="16" r="3" fill="#fff"/><circle cx="88" cy="86" r="3" fill="#fff"/>
+<path d="M30 28c-3-6 3-8 0-14M40 28c-3-6 3-8 0-14" fill="none" stroke="#FF9EC4" stroke-width="2" stroke-linecap="round"/>
+<path d="M16 34h38l-4 44c0 4-3 6-7 6H27c-4 0-7-2-7-6z" fill="#fff" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M54 44c10 0 10 20-2 20" fill="none" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M19 42h32" stroke="#C99A6E" stroke-width="6" stroke-linecap="round"/>
+<circle cx="29" cy="60" r="1.6" fill="#5B4E7A"/><circle cx="41" cy="60" r="1.6" fill="#5B4E7A"/><path d="M32 65c2 2 4 2 6 0" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="25" cy="64" r="2.2" fill="#FFB3CF"/><circle cx="45" cy="64" r="2.2" fill="#FFB3CF"/>
+<path d="M66 40h20l-2 46H68z" fill="#B9A6FF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><rect x="64" y="30" width="24" height="10" rx="3" fill="#8E6CFF" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M68 54h16M68 62h16M68 70h16" stroke="#fff" stroke-width="1.4" opacity=".8"/>
+<path d="M14 88h44" stroke="#FFC4DA" stroke-width="3" stroke-linecap="round"/><path d="M70 20l2 4 4 .5-3 2.5 1 4-4-2-4 2 1-4-3-2.5 4-.5z" fill="#FFD95E" stroke="#5B4E7A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`},items:[
+ ["omake","#E5A800","#FFF3C4","おまけつきのお菓子","1位・147%","おまけを楽しみに選ぶ子が多いみたい。冬休みのちょっとしたごほうびにも。","小さなおもちゃやカードがついたお菓子。好きなキャラクターを集める「推し活」で、大人にも人気だよ。","1位「玩具メーカー菓子」：去年の同じ時期の147%（1.47倍）売れたよ。","omake.jpg|Tiia Monto|CC BY-SA 4.0|https://commons.wikimedia.org/wiki/File:Kinder_egg_open.jpg"],
+ ["maga","#E5508C","#FFE1EC","麦芽飲料・プロテイン","2位・142%","健康を気にして、えらぶ人がふえているみたい。","麦芽飲料は、牛乳にとかして飲む麦の粉の飲みもの。プロテインは、たんぱく質をとるための粉。どちらも健康を気にする人に人気だよ。","2位「麦芽飲料」142%、9位「プロテイン粉末」119%。","malt.jpg|Duncan Verrall|CC BY 2.0|https://commons.wikimedia.org/wiki/File:Mug_of_Horlicks.jpg"],
+ ["souji","#1FB2E8","#DDF5FF","しわ取り剤・お掃除グッズ","3位・129%","手間がへる「時短」のものが人気だよ。","シュッとかけるだけで服のしわがのびるスプレーや、洗剤がしみこんだスポンジなど。アイロンや準備の手間がへる「時短」のものが人気。","3位「しわ取り剤」129%、6位「住居用クリーナー」124%。","sponge.jpg|Whoisjohngalt|CC BY-SA 3.0|https://commons.wikimedia.org/wiki/File:MagicEraser.jpg"],
+ ["","#FF5FA2","#FFE3EE","ほほべに（チーク）","4位・127%","メイクのほほべにが、よくのびているよ。","ほおを明るく見せるメイク。クリームや粉のものがあるよ。","4位「ほほべに」：去年の同じ時期の127%売れたよ。","blush.jpg|Evi Michailidou|CC BY-SA 3.0|https://commons.wikimedia.org/wiki/File:Cream_Blusher_-_Κρεμώδες_ρουζ.jpg"],
+ ["tofu","#8E6CFF","#ECE5FF","こうや豆腐・もずく・豆乳","7位・120%","体にやさしい食材が人気。寒い日の汁ものにも使いやすいね。","こうや豆腐は日もちして、たんぱく質もとれる食材。もずくは海藻、豆乳は大豆の飲みもの。健康を気にする人がえらんでいるよ。","7位「こうや豆腐」120%、12位「もずく・めかぶ」116%、22位「豆乳」111%。","koyadofu.jpg|Lombroso|CC BY-SA 3.0|https://commons.wikimedia.org/wiki/File:Koya-dofu_(2012.07.31).jpg"],
+ ["","#5A5AEF","#E6E6FF","日本茶","8位・119%","おうちでお茶をいれる人がふえているみたい。","緑茶などのお茶の葉。おうちでゆっくりお茶をいれるのが見なおされているよ。","8位「日本茶」：去年の同じ時期の119%売れたよ。","tea.jpg|たね|CC BY-SA 3.0|https://commons.wikimedia.org/wiki/File:Green_tea_leaves.jpg"]]};/*/mmpop*/
 function renderMama(){const sec=document.getElementById("feedMama"),row=document.getElementById("mmRow");if(!sec||!row)return;
   const it=MAMA_POP.items||[];if(!it.length){sec.hidden=true;return}
   const mo=+MAMA_POP.m.slice(5);
-  sec.querySelector("h2").textContent="今月のママ人気（"+mo+"月号）";
+  sec.querySelector("h2").textContent="今年いちばん売れたもの";
   document.getElementById("mmLead").textContent=MAMA_POP.lead;
-  document.getElementById("mmStamp").textContent=MAMA_POP.src+"・毎月 入れかえ";
-  const h=it.map((x,i)=>`<div class="fc" style="--fk:${x[1]};--fg:${x[2]}"><div class="fimg"><span class="mm-ic" aria-hidden="true">${x[0]}</span><span class="flab">${i+1}位</span></div><b>${esc(x[3])}</b><span class="mm-n">${esc(x[4])}</span><p>${esc(x[5])}</p></div>`).join("");
+  document.getElementById("mmStamp").textContent=MAMA_POP.src+"・タップでくわしく";
+  const h=it.map((x,i)=>`<button type="button" class="fc mm-fc" data-mm="${i}" style="--fk:${x[1]};--fg:${x[2]}"><div class="fimg">${mmPic(x)}</div><b>${esc(x[3])}</b><span class="mm-n">${esc(x[4])}</span><p>${esc(x[5])}</p></button>`).join("");
   if(row.dataset.h!==h){row.innerHTML=h;row.dataset.h=h}sec.hidden=false}
 /* 12/20 今週の締め切り・最終日 */
 function dlEnd(t){const m=String(t||"").match(/[〜〆]\s*(\d{1,2})\/(\d{1,2})/);if(!m)return null;
@@ -7215,7 +7280,7 @@ function renderDeadline(){const sec=document.getElementById("feedDeadline"),row=
   if(!L.length){sec.hidden=true;return}
   const G=["linear-gradient(150deg,#FFD3E4,#FF8FBF)","linear-gradient(150deg,#E3DAFF,#A88BFF)","linear-gradient(150deg,#D2F3FF,#6CC8F5)"];
   const h=L.map(o=>{const n=o.n,hot=n<=1,lab=n===0?"きょうまで":n===1?"あしたまで":"あと"+n+"日",fk=hot?"#E5508C":"#8E6CFF",fg=hot?G[0]:n<=3?G[1]:G[2];
-    return `<a class="fc" href="${esc(o.x.url||"#")}" target="_blank" rel="noopener" style="--fk:${fk};--fg:${fg}"><div class="fimg"><span class="dl-day"><b>${o.d.getMonth()+1}/${o.d.getDate()}</b><small>（${W[o.d.getDay()]}）まで</small></span><span class="flab">${lab}</span></div><b>${esc(dlTitle(o.x.title))}</b><p>${esc(o.x.desc||"")}</p><small>${esc([o.x.area,o.x.src].filter(Boolean).join("・"))}</small></a>`}).join("");
+    return `<a class="fc" href="${esc(o.x.url||"#")}" target="_blank" rel="noopener" style="--fk:${fk};--fg:${fg}"><div class="fimg${o.x.img?" dl-ph":""}"><span class="dl-day"><b>${o.d.getMonth()+1}/${o.d.getDate()}</b><small>（${W[o.d.getDay()]}）まで</small></span>${o.x.img?`<img src="${esc(o.x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('dl-ph');this.remove()"><span class="dl-chip">${o.d.getMonth()+1}/${o.d.getDate()}</span>${o.x.ai?'<span class="dl-ai">イメージ</span>':""}`:""}<span class="flab">${lab}</span></div><b>${esc(dlTitle(o.x.title))}</b><p>${esc(o.x.desc||"")}</p><small>${esc([o.x.area,o.x.src].filter(Boolean).join("・"))}</small></a>`}).join("");
   if(row.dataset.h!==h){row.innerHTML=h;row.dataset.h=h}sec.hidden=false}
 [300,2600].forEach(ms=>setTimeout(()=>{try{renderMama();renderDeadline()}catch(e){console.warn(e)}},ms));
 /*hmall-js*/
@@ -7271,14 +7336,47 @@ function hmExtra(){const sec=document.getElementById("homeMall");if(!sec||sec.hi
     const keep=cur.filter(e=>!used[e.dataset.hmm]).slice(0,4-add.length).map(e=>e.outerHTML).join("");P.innerHTML=hh+keep;P.dataset.h=P.innerHTML;P.dataset.fx=1}}
 document.addEventListener("click",e=>{const u=e.target.closest&&e.target.closest("#homeMall [data-hmu]");if(!u||!u.dataset.hmu)return;e.preventDefault();e.stopPropagation();window.open(u.dataset.hmu,"_blank","noopener")},true);
 /* 4つの列を2列のタイルに：6こまで＋「ほか○件も見る」 */
-function glMore(){["dlRow","evRow","mmRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(!r)return;r.classList.add("gl");const n=r.querySelectorAll(":scope > .fc, :scope > .evw").length;
+function glMore(){["dlRow","evRow","mmRow","bzRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(!r)return;r.classList.add("gl");const n=r.querySelectorAll(":scope > .fc, :scope > .evw").length;
   let b=r.nextElementSibling&&r.nextElementSibling.classList.contains("gl-more")?r.nextElementSibling:null;
   if(n<=6){b&&b.remove();r.classList.remove("gl-open");return}
   if(!b){b=document.createElement("button");b.type="button";b.className="gl-more";r.after(b);b.addEventListener("click",()=>{r.classList.toggle("gl-open");glMore()})}
   b.textContent=r.classList.contains("gl-open")?"とじる ▴":"ほか"+(n-6)+"件も見る ▾"})}
 (function(){const go=()=>{try{glMore()}catch(e){}};const mo=new MutationObserver(()=>{clearTimeout(go._t);go._t=setTimeout(go,60)});
-  const w=()=>{["dlRow","evRow","mmRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(r&&!r._glw){r._glw=1;mo.observe(r,{childList:true})}});go()};[0,800,3000].forEach(t=>setTimeout(w,t))})();
+  const w=()=>{["dlRow","evRow","mmRow","bzRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(r&&!r._glw){r._glw=1;mo.observe(r,{childList:true})}});go()};[0,800,3000].forEach(t=>setTimeout(w,t))})();
 /*/hglance-js*/
+/*mmvis-js*/
+const MM_IMG=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/mama-img/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/mama-img/";
+const BZ_URL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/buzz.json":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/buzz.json";
+function mmPhoto(x){const f=(x[8]||"").split("|");return f[0]?{src:MM_IMG+f[0],by:f[1],lic:f[2],u:f[3]}:null}
+function mmPic(x,big){const ph=mmPhoto(x);const svg=MAMA_POP.pic[x[0]]||"";
+  return ph?`<span class="mm-pic ph"><img src="${esc(ph.src)}" alt="" loading="lazy" onerror="this.remove()"></span>`:`<span class="mm-pic" aria-hidden="true">${svg}</span>`}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-mm]");if(!b)return;e.preventDefault();
+  const x=(MAMA_POP.items||[])[+b.dataset.mm];if(!x)return;const i=+b.dataset.mm;const ph=mmPhoto(x);
+  openPop(`<div class="mmp" style="--fk:${x[1]};--fg:${x[2]}"><div class="mmp-pic">${ph?`<img src="${esc(ph.src)}" alt="">`:MAMA_POP.pic[x[0]]||""}</div>
+    ${ph?`<p class="mmp-cr">写真：<a href="${esc(ph.u)}" target="_blank" rel="noopener">${esc(ph.by)}（${esc(ph.lic)}）</a>・イメージ</p>`:""}
+    <h3>${esc(x[3])}</h3><p class="mmp-n">${esc(x[4])}</p><p>${esc(x[6])}</p>
+    <div class="mmp-d"><b>📊 この数字はなに？</b><p>${esc(x[7])}</p><p class="mmp-s">${esc(MAMA_POP.about)}</p></div>
+    <a class="mmp-src" href="${esc(MAMA_POP.url)}" target="_blank" rel="noopener">出どころ：${esc(MAMA_POP.src)} ›</a>
+    <p class="mmp-note">${ph?"写真は品目のイメージだよ（特定の商品ではないよ）。":"品目のランキングなので、絵はWollyが描いたイメージだよ。"}</p></div>`,"今年いちばん売れたもの","holo")});
+/* いまバズってるもの：pages/buzz.json（毎日ぜんぶ入れかえ。定期タスクが書きかえる） */
+let BUZZ=null;const BZ_TAG={"話題":"#FF5FA2","品薄":"#E5508C","新発売":"#5A5AEF","行列":"#8E6CFF","SNSで人気":"#1FB2E8"};
+function renderBuzz(){const sec=document.getElementById("feedBuzz"),row=document.getElementById("bzRow");if(!sec||!row||!BUZZ)return;
+  const it=(BUZZ.items||[]);if(!it.length){sec.hidden=true;return}
+  const h=it.map((x,i)=>{const c=BZ_TAG[x.tag]||"#FF5FA2";return `<button type="button" class="fc mm-fc bz-fc" data-bz="${i}" style="--fk:${c};--fg:linear-gradient(150deg,#FFF,#F4EEFF)"><div class="fimg"><span class="mm-pic ph bz-ph">🔥${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</span><span class="flab">${esc(x.tag||"話題")}</span></div><b>${esc(x.t)}</b><span class="mm-n">${esc(x.tag||"話題")}</span><p>${esc(x.why||"")}</p></button>`}).join("");
+  if(row.dataset.h!==h){row.innerHTML=h;row.dataset.h=h}
+  const t=BUZZ.at?new Date(BUZZ.at):null;document.getElementById("bzStamp").textContent="毎日 ぜんぶ入れかえ"+(t?"・"+(t.getMonth()+1)+"/"+t.getDate()+" 更新":"")+"・タップでくわしく";
+  sec.hidden=false}
+function loadBuzz(){fetch(BZ_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.items){BUZZ=d;renderBuzz()}}).catch(()=>{})}
+[200].forEach(ms=>setTimeout(loadBuzz,ms));
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-bz]");if(!b||!BUZZ)return;e.preventDefault();
+  const x=BUZZ.items[+b.dataset.bz];if(!x)return;const c=BZ_TAG[x.tag]||"#FF5FA2";
+  openPop(`<div class="mmp" style="--fk:${c};--fg:#FFF0F6"><div class="mmp-pic bz-big">🔥${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
+    <p class="mmp-cr">写真：${esc(x.src||"公式ページ")}</p>
+    <h3>${esc(x.t)}</h3><p class="mmp-n">${esc(x.tag||"話題")}${x.date?"・"+esc(x.date.slice(5).replace("-","/"))+" 発売":""}</p>
+    <div class="mmp-d"><b>🔥 どうして話題？</b><p>${esc(x.why||"")}</p></div><p>${esc(x.d||"")}</p>
+    ${x.url?`<a class="mmp-src" href="${esc(x.url)}" target="_blank" rel="noopener">くわしく：${esc(x.src||"公式ページ")} ›</a>`:""}
+    <p class="mmp-note">毎日ぜんぶ入れかえているよ。売り切れや値段は、お店や公式でたしかめてね。</p></div>`,"いまバズってるもの","holo")});
+/*/mmvis-js*/
 /*/hcats-js*//*/chiiki-js*//*allcats-js*/
 /* ===== カテゴリーいちらん（妊娠〜高校入学） ===== */
 const AC_SG=(t,g)=>"view:school?t="+t+(g?"&gg="+g:"");
@@ -7458,7 +7556,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12211604" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12211822" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -7482,7 +7580,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12211604`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12211822`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -8766,8 +8864,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12211604").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12211604").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12211822").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12211822").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
