@@ -94,6 +94,9 @@ body.dv-on{overflow:hidden}
 .ni .fb{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;background:radial-gradient(circle at 30% 25%,#fff 0,var(--cbg,#F3EEFF) 70%)}
 .ni .dt{position:absolute;z-index:2;left:6px;top:6px;max-width:calc(100% - 12px);padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.95);color:var(--cc,var(--lilac));font-size:11px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 3px 8px -4px rgba(0,0,0,.35)}
 .ni .dt.now{background:var(--cc,var(--lilac));color:#fff}
+.ni .kt{position:absolute;z-index:2;right:6px;bottom:6px;display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 12px)}
+.ni .kt i{font-style:normal;padding:2px 8px;border-radius:999px;background:var(--c);color:#fff;font-size:11px;font-weight:900;box-shadow:0 0 0 2px #fff,0 3px 8px -3px rgba(0,0,0,.4)}
+.ni a:has(.kt){box-shadow:0 0 0 2px color-mix(in srgb,var(--kc,#FF5FA2) 45%,#fff),0 8px 18px -14px rgba(110,60,160,.55)}
 .ni .nt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;padding:8px 10px 0;font-size:12.5px;line-height:1.45;overflow-wrap:anywhere}
 .ni .pr{padding:3px 10px 0;font-size:10.5px;color:var(--muted);font-weight:500}
 .ni .tg{display:flex;gap:3px;flex-wrap:wrap;margin-top:auto;padding:6px 10px 10px}
@@ -144,6 +147,25 @@ const carTxt=m=>m<60?m+"分":Math.floor(m/60)+"時間"+(m%60?m%60+"分":"");
 const favs=()=>{const a=LS.get("wolly.mallfav");return Array.isArray(a)?a:[]};
 function toggleFav(n){const a=favs();const i=a.indexOf(n);if(i<0)a.push(n);else a.splice(i,1);LS.set("wolly.mallfav",a);
   try{parent!==window&&parent.postMessage({type:"wolly-mallfav"},"*")}catch(e){}return i<0}
+/* 12/21 まなさん：お知らせの対象の年齢が書いてあって、マイページのお子さんの年齢に合うときだけ名前の札（街ナビ本体と同じ色・呼び名） */
+const KC={m:[["長男","#3D8BFF"],["次男","#1FB2E8"],["三男","#14ABA3"],["四男","#5A5AEF"],["五男","#8E6CFF"]],f:[["長女","#FF5FA2"],["次女","#B977FF"],["三女","#EFB300"],["四女","#E5508C"],["五女","#FF8FD0"]],x:["#7C8DB5","#A07FB8","#6FA0A8","#B58F7C","#8C8FA8"]};
+function kidsG(){let g=LS.get("wolly.kidsg");if(!Array.isArray(g)){const k=LS.get("wolly.kids");g=Array.isArray(k)?k.map(b=>({b,g:""})):[]}
+  return g.filter(x=>x&&/^\d{4}-\d{2}$/.test(x.b)).sort((a,b)=>a.b<b.b?-1:a.b>b.b?1:0)}
+const KIDS=(()=>{const k=kidsG(),now=new Date();return k.map((me,i)=>{const [y,m]=me.b.split("-").map(Number);const mo=(now.getFullYear()-y)*12+(now.getMonth()+1-m);
+  let rank,c;if(me.g==="m"||me.g==="f"){const n=k.slice(0,i).filter(x=>x.g===me.g).length;const t=KC[me.g][Math.min(n,4)];rank=t[0];c=t[1]}else{rank=(i+1)+"人目";c=KC.x[i%5]}
+  return {mo,n:(me.n||"").trim()||rank,c}})})();
+/* 文の中の年齢 → 月齢の範囲 [から, まで) */
+function ageRanges(t){const R=[],z=t.replace(/[０-９]/g,d=>String.fromCharCode(d.charCodeAt(0)-65248)).replace(/ベビーカステラ|ベビーザらス|ベビーカー|ベビー休憩|(?:小学生|中学生|高校生|大学生)(?:による|と|が|の(?:演奏|作品|みなさん))/g," ");let m;
+  const g1=/小学\s*(\d)\s*年生?\s*[〜～~\-]\s*(?:小学\s*)?(\d)\s*年生/g;while((m=g1.exec(z)))R.push([(+m[1]+5)*12+3,(+m[2]+6)*12+3]);
+  if(!R.length){const g2=/小学\s*(\d)\s*年生/g;while((m=g2.exec(z)))R.push([(+m[1]+5)*12+3,(+m[1]+6)*12+3])}
+  const re1=/(\d{1,2})\s*(?:歳|才)?\s*[〜～~\-]\s*(\d{1,2})\s*(?:歳|才)/g;while((m=re1.exec(z)))R.push([+m[1]*12,(+m[2]+1)*12]);
+  const re2=/(\d{1,2})\s*(?:歳|才)\s*(?:以上|から)/g;while((m=re2.exec(z)))R.push([+m[1]*12,216]);
+  const re3=/(\d{1,2})\s*(?:歳|才)\s*(?:以下|まで|未満)/g;while((m=re3.exec(z)))R.push([0,(+m[1]+(/未満/.test(m[0])?0:1))*12]);
+  if(!R.length){const re4=/(\d{1,2})\s*(?:歳|才)(?!\s*[〜～~\-])/g;while((m=re4.exec(z)))if(+m[1]<=15)R.push([+m[1]*12,(+m[1]+1)*12])}
+  [[/赤ちゃん|ベビー|乳児|ハイハイ/,[0,24]],[/未就学|幼児|園児/,[12,72]],[/年長/,[60,72]],[/小学生以下|小学生まで/,[0,144]],[/中学生以下|中学生まで/,[0,180]],
+   [/小学生(?!以下|まで)|低学年/,[72,144]],[/高学年/,[108,144]],[/中学生(?!以下|まで)/,[144,180]],[/高校生/,[180,216]]].forEach(([re,r])=>{if(re.test(z))R.push(r)});
+  return R}
+function kidsFor(t){if(!KIDS.length)return [];const R=ageRanges(t);if(!R.length)return [];return KIDS.filter(k=>R.some(r=>k.mo>=r[0]&&k.mo<r[1]))}
 /* イベント・お知らせの種類（scripts/fetch_mall_news.py と同じ分け方） */
 const CAT=[["kids","子どもイベント","🎈","#E8508F","#FFE6F1"],["sale","買い物・セール","🛍️","#8B6CF0","#F1ECFF"],["season","季節もの","🎍","#2E9BD6","#E4F4FF"],["food","食品の安売り","🥬","#4B4BD8","#FFF6C9"],["gourmet","グルメ・新しいお店","🍰","#D2558F","#FFEAF2"],["other","そのほか","📣","#6A7098","#EEF0F7"]];
 const CRX={kids:/子ども|子供|こども|キッズ|親子|ベビー|赤ちゃん|ファミリー|ワークショップ|工作|ヒーロー|キャラクター|ショー|縁日|親子体験|おもちゃ/,food:/食品|食料品|生鮮|野菜|鮮魚|精肉|惣菜|弁当|特売|朝市|物産/,season:/クリスマス|正月|新春|初売|福袋|年末|歳末|おせち|節分|バレンタイン|ひな|ハロウィン|夏祭|イルミ|入学|卒業|成人|振袖|七五三/,sale:/セール|SALE|ポイント|クーポン|割引|OFF|お得|おトク|抽選|キャンペーン|還元|特価|半額/,gourmet:/OPEN|オープン|新店|リニューアル|ポップアップ|POP|グルメ|カフェ|レストラン|スイーツ|お菓子|パン/};
@@ -184,7 +206,7 @@ function detail(p){const i=M.indexOf(p);const s=src(p);const on=favs().includes(
   const row=x=>{const c=CAT.find(z=>z[0]===x.c[0])||CAT[5];const now=x.s&&x.s<=TD;
     const dt=x.s?`<span class="dt${now?" now":""}" style="--cc:${c[3]}">${now?"開催中〜"+md(x.e||x.s):md(x.s)+(x.e&&x.e!==x.s?"〜":"")}</span>`:"";
     const pr=x.s&&x.e&&x.e!==x.s?`<span class="pr">${md(x.s)}〜${md(x.e)}</span>`:"";
-    return `<li class="ni"><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="im" style="--cbg:${c[4]}"><span class="fb" aria-hidden="true">${c[2]}</span>${x.i?`<img src="${esc(x.i)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" onload="if(this.naturalWidth<80)this.remove()">`:""}${dt}</span><span class="nt">${esc(x.t)}</span>${pr}<span class="tg">${x.c.map(k=>{const z=CAT.find(y=>y[0]===k);return `<i style="--cc2:${z[3]};--cbg2:${z[4]}">${z[2]}${z[1]}</i>`}).join("")}</span></a></li>`};
+    return `<li class="ni"><a href="${esc(x.u)}"${(()=>{const ks=kidsFor(x.t+" "+(x.a||""));return ks.length?` style="--kc:${ks[0].c}"`:""})()} target="_blank" rel="noopener"><span class="im" style="--cbg:${c[4]}"><span class="fb" aria-hidden="true">${c[2]}</span>${x.i?`<img src="${esc(x.i)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" onload="if(this.naturalWidth<80)this.remove()">`:""}${dt}${(()=>{const ks=kidsFor(x.t+" "+(x.a||""));return ks.length?`<span class="kt">${ks.map(k=>`<i style="--c:${k.c}">${esc(k.n)}</i>`).join("")}</span>`:""})()}</span><span class="nt">${esc(x.t)}</span>${pr}<span class="tg">${x.c.map(k=>{const z=CAT.find(y=>y[0]===k);return `<i style="--cc2:${z[3]};--cbg2:${z[4]}">${z[2]}${z[1]}</i>`}).join("")}</span></a></li>`};
   return `<div class="ph">${ph}<button type="button" class="fv" data-fav="${esc(p.name)}" aria-pressed="${on}">${on?IC.heart2:IC.heart}<span>${on?"フォロー中":"フォロー"}</span></button></div>
   <div class="bd"><span class="kd2">${esc(p.kind||"ショッピングモール")}</span><h1 class="nm">${esc(p.name)}</h1><p class="ad">${IC.pin}<span>${esc(p.addr||p.muni)}</span></p>
   <div class="qk"><div class="car">${IC.car}<span>${O.here?"いまいる場所":"家"}から車で約<br><b>${carTxt(p.m)}</b></span></div>${p.shops?`<div><i>🛍️ お店</i><span>約${esc(p.shops)}</span></div>`:""}${p.park?`<div><i>🅿️ 駐車場</i><span>${esc(p.park)}</span></div>`:""}${p.baby?`<div style="grid-column:1/-1"><i>🍼 赤ちゃん</i><span>${esc(p.baby)}</span></div>`:""}</div></div>
