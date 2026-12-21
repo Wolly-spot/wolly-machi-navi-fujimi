@@ -3085,6 +3085,7 @@ body *{overscroll-behavior-x:contain}
 .fimg .mm-rk{position:absolute;right:10px;bottom:6px;font-size:34px;line-height:1;color:#fff;font-family:var(--f-display);text-shadow:0 2px 8px rgba(31,33,64,.2)}
 .fc .mm-n{align-self:flex-start;font-size:11px;padding:2px 9px;border-radius:999px;background:var(--fk);color:#fff}
 /*/hcats-css*/
+/*htrim*/#wAge,#sec-navi,#sec-enjoy,#sec-school{display:none!important}/*/htrim*/
 /*hmall-css*/
 #homeMall{padding-top:6px}
 #homeMall .hm-box{position:relative;display:block;overflow:hidden;border-radius:26px;text-decoration:none;color:#2B2E52;min-height:560px;box-shadow:0 18px 40px -22px rgba(90,60,160,.55);isolation:isolate}
@@ -3116,7 +3117,50 @@ body *{overscroll-behavior-x:contain}
 #homeMall .hm-go{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px;padding:12px;border-radius:999px;background:linear-gradient(90deg,#FF5FA2,#8B6CF0 55%,#3D8BFF);color:#fff;font-size:14px}
 #homeMall .hm-go i{font-style:normal;font-size:18px;line-height:1}
 /*/hmall-css*/
-/*htrim*/#wAge,#sec-navi,#sec-enjoy,#sec-school{display:none!important}/*/htrim*/
+/*hglance-css*/
+#homeMall .hm-soon:empty{display:none}
+#homeMall .hm-soon{margin:0 0 10px;padding:10px 10px 6px;border-radius:18px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#homeMall .hm-sh{margin:0 0 6px;font-size:13px;color:#C23A75}
+#homeMall .hm-sh small{font-size:10.5px;color:#8A8EB0;margin-left:4px}
+#homeMall .hm-so{display:flex;gap:8px;align-items:center;padding:6px 0;border-top:1px dashed #EAE5F7}
+#homeMall .hm-so:first-of-type{border-top:0}
+#homeMall .hm-so i{flex:none;width:52px;padding:4px 0;border-radius:10px;background:#F1ECFF;color:#6B4FD8;font-style:normal;font-size:11px;text-align:center}
+#homeMall .hm-so i.hot{background:#FFE3EE;color:#D2386F}
+#homeMall .hm-so b{display:block;font-size:12px;line-height:1.35;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:500}
+#homeMall .hm-so span{min-width:0}
+#homeMall .hm-so small{display:block;font-size:10px;color:#8A8EB0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#homeMall .hm-ai{position:absolute;right:6px;bottom:6px;padding:1px 6px;border-radius:6px;background:rgba(0,0,0,.45);color:#fff;font-size:9px}
+/* きょうの地域の列：2列のタイル */
+#chiikiCard .feedrow.gl{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;overflow:visible;scroll-snap-type:none;margin:0!important;padding:2px 0 4px!important}
+#chiikiCard .feedrow.gl > :nth-child(n+7){display:none!important}
+#chiikiCard .feedrow.gl.gl-open > :nth-child(n+7){display:block!important}
+#chiikiCard .feedrow.gl.gl-open > .fc:nth-child(n+7){display:grid!important}
+#chiikiCard .feedrow.gl :is(.fc){display:grid;grid-template-columns:50px minmax(0,1fr);grid-template-rows:auto auto;grid-auto-rows:0;row-gap:0;column-gap:8px;align-items:start;align-content:start;width:auto!important;min-width:0!important;max-width:none!important;flex:none!important;height:auto!important;min-height:0!important;padding:7px!important;border-radius:14px!important;scroll-snap-align:none;box-shadow:0 0 0 1px #EEEAF8 inset,0 4px 10px -8px rgba(80,60,150,.4)!important;background:#fff!important}
+#chiikiCard .feedrow.gl :is(.fc) .fimg{grid-row:1/3;width:50px!important;height:50px!important;min-height:0!important;aspect-ratio:auto!important;margin:0!important;border-radius:11px!important;overflow:hidden;position:relative}
+#chiikiCard .feedrow.gl :is(.fc) .fimg svg{width:30px!important;height:30px!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#chiikiCard .feedrow.gl :is(.fc) .fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#chiikiCard .feedrow.gl :is(.fc) .flab{position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;margin:0!important;padding:1px 0!important;border-radius:0!important;font-size:8.5px!important;line-height:1.25!important;text-align:center;background:rgba(255,255,255,.88)!important;color:var(--fk,#6B4FD8)!important;white-space:nowrap;overflow:hidden;transform:none!important;box-shadow:none!important}
+#chiikiCard .feedrow.gl :is(.fc) > b{margin:0!important;font-size:12px!important;line-height:1.38!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:500}
+#chiikiCard .feedrow.gl :is(.fc) > p{display:none!important}
+#chiikiCard .feedrow.gl :is(.fc)::before,#chiikiCard .feedrow.gl :is(.fc)::after{display:none!important}
+#chiikiCard .feedrow.gl :is(.fc) > b{grid-column:2;grid-row:1}
+#chiikiCard .feedrow.gl :is(.fc) > small,#chiikiCard .feedrow.gl :is(.fc) > .mm-n{grid-row:2}
+#chiikiCard .feedrow.gl :is(.fc) > small,#chiikiCard .feedrow.gl :is(.fc) > .mm-n{grid-column:2;margin:2px 0 0!important;font-size:9.5px!important;color:#8A8EB0!important;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block}
+#chiikiCard .feedrow.gl :is(.fc) .ai,#chiikiCard .feedrow.gl :is(.fc) .fimg .fai{display:none}
+#chiikiCard #dlRow.gl .dl-day{position:absolute;inset:0 0 13px;display:grid;place-items:center;align-content:center}
+#chiikiCard #dlRow.gl .dl-day b{font-size:14px!important;line-height:1!important}
+#chiikiCard #dlRow.gl .dl-day small{display:none}
+#chiikiCard #mmRow.gl .mm-ic{position:absolute;inset:0 0 13px;display:grid;place-items:center;font-size:24px!important}
+#chiikiCard .feedrow.gl :is(.fc) .kidtag,#chiikiCard .feedrow.gl :is(.fc) .af-tags{transform:scale(.8);transform-origin:left top}
+#chiikiCard .gl-more{display:block;margin:4px auto 2px;padding:6px 16px;border:0;border-radius:999px;background:#F1ECFF;color:#6B4FD8;font:inherit;font-size:12px}
+#chiikiCard .feedrow.gl > .evw{position:relative;min-width:0;width:auto!important;flex:none!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important}
+#chiikiCard .feedrow.gl > .evw .evage{display:none!important}
+#chiikiCard .feedrow.gl > .evw .af-tags{position:absolute;z-index:2;left:4px;top:-6px;transform:scale(.78);transform-origin:left top}
+#chiikiCard .feedrow.gl > .evw .ev-act{display:flex;gap:4px;margin:3px 0 0!important;padding:0!important}
+#chiikiCard .feedrow.gl > .evw .ev-act > *{flex:1;min-width:0;padding:3px 0!important;font-size:10px!important;border-radius:8px!important;min-height:0!important;height:auto!important}
+#chiikiCard .feedrow.gl > .evw .ev-act svg{width:12px!important;height:12px!important}
+@media (max-width:339px){#chiikiCard .feedrow.gl{grid-template-columns:minmax(0,1fr)}}
+/*/hglance-css*/
 .kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
 .gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
 /*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
@@ -3352,6 +3396,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
             <h2 class="hm-h">モール全特集<small>（イベント・セール・安売り・グルメ）</small></h2>
             <p class="hm-sub" id="hmSub">埼玉県のモールのお知らせを、まとめているよ</p>
             <div class="hm-cats" id="hmCats"></div></div>
+            <div class="hm-soon" id="hmSoon"></div>
             <div class="hm-pick" id="hmPick"></div>
             <span class="hm-go">モールの特集をぜんぶ見る <i>›</i></span>
           </div>
@@ -3552,7 +3597,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12211446";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12211604";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -3977,7 +4022,7 @@ document.addEventListener("click",e=>{
   const a=e.target.closest("[data-sk]");if(a){shopKind=a.dataset.sk;renderFeed();$("#shopRow").scrollLeft=0;return}
   const b=e.target.closest("[data-nk]");if(b){newsKind=b.dataset.nk;renderFeed();$("#newsRow").scrollLeft=0}
 });
-function loadFeed(){fetch(FEED_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&(d.shops||d.news)){FEED=d;renderFeed();renderEvents();/*hc*/try{renderDeadline();renderMama();renderMall()}catch(e){};/*ck*/try{chiikiRender()}catch(e){};renderKidNotice();if(sheetKind==="news")fillNewsSheet(false)}}).catch(()=>{})}
+function loadFeed(){fetch(FEED_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&(d.shops||d.news)){FEED=d;try{hmSplitFeed(FEED)}catch(e){};renderFeed();renderEvents();/*hc*/try{renderDeadline();renderMama();renderMall()}catch(e){};/*ck*/try{chiikiRender()}catch(e){};renderKidNotice();if(sheetKind==="news")fillNewsSheet(false)}}).catch(()=>{})}
 
 /* ===== Wolly限定クーポン：Wolly の業務システムで「掲載中」になった広告（お店の紹介・クーポン・イベント） ===== */
 let COUPONS=null;
@@ -5947,7 +5992,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12211446");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12211604");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7198,12 +7243,42 @@ function renderMall(){const sec=document.getElementById("homeMall");if(!sec)retu
   const em=x=>{const c=HM_CAT.find(z=>(x.c||[]).includes(z[0]));return c?c[2]:"📣"};
   const h=pick.map(x=>{const on=x.s&&x.s<=td;return `<span class="hm-it" data-hmm="${esc(x.mall)}"><span class="hm-im">${em(x)}<img src="${esc(x.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="hm-dt">${on?"開催中"+(x.e?"〜"+hmD(x.e):""):(x.s?hmD(x.s)+"〜":"")}</span></span><p><small>${x.fav?"♥ ":""}${esc(x.mall)}</small><span>${esc(x.t)}</span></p></span>`}).join("");
   const P=document.getElementById("hmPick");if(P.dataset.h!==h){P.innerHTML=h;P.dataset.h=h}
-  sec.hidden=false}
+  sec.hidden=false;try{hmExtra()}catch(e){}}
 document.addEventListener("click",e=>{const it=e.target.closest&&e.target.closest("#homeMall [data-hmm]");if(!it)return;const a=it.closest(".hm-box");if(a){a.dataset.view="mall?m="+encodeURIComponent(it.dataset.hmm);a.dataset.vt=it.dataset.hmm;setTimeout(()=>{a.dataset.view="mall";a.dataset.vt="埼玉県のショッピングモール"},50)}},true);
 addEventListener("storage",e=>{if(e.key==="wolly.mallfav")renderMall()});
 addEventListener("message",e=>{if(e.data&&e.data.type==="wolly-mallfav")renderMall()});
 [300,2600].forEach(ms=>setTimeout(()=>{try{renderMall()}catch(e){console.warn(e)}},ms));
 /*/hmall-js*/
+/*hglance-js*/
+function hmIsMall(x){if(!x)return false;if(x.kind==="mall")return true;const t=(x.title||"")+" "+(x.src||"")+" "+(x.desc||"")+" "+(x.area||"");
+  return (typeof MALLS!=="undefined"?MALLS:[]).some(m=>(m.kw||[]).some(k=>k&&t.includes(k)))}
+function hmMallOf(x){const t=(x.title||"")+" "+(x.src||"")+" "+(x.desc||"")+" "+(x.area||"");const m=(typeof MALLS!=="undefined"?MALLS:[]).find(m=>(m.kw||[]).some(k=>k&&t.includes(k)));return m?m.n:""}
+function hmSplitFeed(d){if(!d||d._split)return;d._split=1;d._mall=[];["events","shops"].forEach(k=>{const a=d[k]||[];d[k]=a.filter(x=>{if(hmIsMall(x)){d._mall.push(Object.assign({_k:k},x));return false}return true})})}
+function hmExtra(){const sec=document.getElementById("homeMall");if(!sec||sec.hidden)return;
+  const t0=new Date();t0.setHours(0,0,0,0);const td=new Date(Date.now()+9*36e5).toISOString().slice(0,10),MN=new Set(MALLS.map(m=>m.n)),F=hmFavs();
+  const L=[];const seen={};
+  ((FEED&&FEED._mall)||[]).forEach(x=>{let d=null;try{d=dlEnd(x.title)}catch(e){}if(!d)return;const n=Math.round((d-t0)/864e5);if(n<0||n>7)return;const k=(x.title||"").slice(0,10);if(seen[k])return;seen[k]=1;L.push({n,d,t:(typeof dlTitle==="function"?dlTitle(x.title):x.title),mall:hmMallOf(x),u:x.url})});
+  Object.entries((HMN&&HMN.m)||{}).filter(([n])=>MN.has(n)).forEach(([mn,v])=>v.forEach(x=>{if(!x.e)return;const d=new Date(x.e+"T00:00:00");const n=Math.round((d-t0)/864e5);if(n<0||n>7)return;const k=x.t.slice(0,10);if(seen[k])return;seen[k]=1;L.push({n,d,t:x.t,mall:mn,u:x.u,fav:F.includes(mn)})}));
+  L.sort((a,b)=>(a.fav?0:1)-(b.fav?0:1)||a.d-b.d);const W="日月火水木金土";
+  const box=document.getElementById("hmSoon");if(box){const top=L.slice(0,5);
+    const h=top.length?`<p class="hm-sh">⏰ もうすぐ終わる<small>（7日以内・${L.length}件）</small></p>`+top.map(o=>`<span class="hm-so" ${o.mall?`data-hmm="${esc(o.mall)}"`:`data-hmu="${esc(o.u||"")}"`}><i class="${o.n<=1?"hot":""}">${o.n===0?"きょう":o.n===1?"あした":"あと"+o.n+"日"}</i><span><b>${esc(o.t)}</b><small>${o.d.getMonth()+1}/${o.d.getDate()}（${W[o.d.getDay()]}）まで${o.mall?"・"+esc(o.mall):""}</small></span></span>`).join(""):"";
+    if(box.dataset.h!==h){box.innerHTML=h;box.dataset.h=h}}
+  /* ピックアップ：Wollyが書いたモールの記事（画像あり・これから）を先に */
+  const P=document.getElementById("hmPick");if(!P)return;
+  const cur=[...P.querySelectorAll(".hm-it")];const fm=((FEED&&FEED._mall)||[]).filter(x=>x.img&&x._k==="events"&&(!x.date||x.date>=td)).sort((a,b)=>(a.date||"9")<(b.date||"9")?-1:1);
+  const used={};const add=[];fm.forEach(x=>{const mn=hmMallOf(x);if(!mn||used[mn]||add.length>=2)return;used[mn]=1;add.push({x,mn})});
+  if(add.length&&!P.dataset.fx){const hh=add.map(({x,mn})=>`<span class="hm-it" data-hmm="${esc(mn)}"><span class="hm-im">🎈<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="hm-dt">${x.date?hmD(x.date)+(x.date<=td?"・開催中":""):"もうすぐ"}</span>${x.ai?'<span class="hm-ai">イメージ</span>':""}</span><p><small>${esc(mn)}</small><span>${esc(x.title)}</span></p></span>`).join("");
+    const keep=cur.filter(e=>!used[e.dataset.hmm]).slice(0,4-add.length).map(e=>e.outerHTML).join("");P.innerHTML=hh+keep;P.dataset.h=P.innerHTML;P.dataset.fx=1}}
+document.addEventListener("click",e=>{const u=e.target.closest&&e.target.closest("#homeMall [data-hmu]");if(!u||!u.dataset.hmu)return;e.preventDefault();e.stopPropagation();window.open(u.dataset.hmu,"_blank","noopener")},true);
+/* 4つの列を2列のタイルに：6こまで＋「ほか○件も見る」 */
+function glMore(){["dlRow","evRow","mmRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(!r)return;r.classList.add("gl");const n=r.querySelectorAll(":scope > .fc, :scope > .evw").length;
+  let b=r.nextElementSibling&&r.nextElementSibling.classList.contains("gl-more")?r.nextElementSibling:null;
+  if(n<=6){b&&b.remove();r.classList.remove("gl-open");return}
+  if(!b){b=document.createElement("button");b.type="button";b.className="gl-more";r.after(b);b.addEventListener("click",()=>{r.classList.toggle("gl-open");glMore()})}
+  b.textContent=r.classList.contains("gl-open")?"とじる ▴":"ほか"+(n-6)+"件も見る ▾"})}
+(function(){const go=()=>{try{glMore()}catch(e){}};const mo=new MutationObserver(()=>{clearTimeout(go._t);go._t=setTimeout(go,60)});
+  const w=()=>{["dlRow","evRow","mmRow","shopRow"].forEach(id=>{const r=document.getElementById(id);if(r&&!r._glw){r._glw=1;mo.observe(r,{childList:true})}});go()};[0,800,3000].forEach(t=>setTimeout(w,t))})();
+/*/hglance-js*/
 /*/hcats-js*//*/chiiki-js*//*allcats-js*/
 /* ===== カテゴリーいちらん（妊娠〜高校入学） ===== */
 const AC_SG=(t,g)=>"view:school?t="+t+(g?"&gg="+g:"");
@@ -7383,7 +7458,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12211446" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12211604" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -7407,7 +7482,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12211446`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12211604`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -8691,8 +8766,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12211446").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12211446").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12211604").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12211604").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
