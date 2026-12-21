@@ -179,8 +179,8 @@
    "area": "富士見市",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/exhibitions/junior-tenzi.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-mizuko-junior-kouko-ten.jpg",
+   "ai": true,
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
