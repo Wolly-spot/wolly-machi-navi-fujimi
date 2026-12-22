@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-22T06:35:27+09:00",
+ "updatedAt": "2026-12-22T09:33:19+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3726176,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726176.html",
+   "title": "冬の静電気、花粉対策にも！ キズや汚れに強い「JINS無敵コーティング」が10%OFF！",
+   "shop": "JINS",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726176/image1.jpg",
+   "date": "2026-12-22",
+   "added": "2026-12-22T09:33:19+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3724877,

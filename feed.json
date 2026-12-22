@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:30:00+09:00",
+ "updatedAt": "2026-12-22T09:40:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -559,19 +559,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kouhatsu-jishin-chui-1219.jpg",
    "ai": true,
    "important": true,
-   "added": "2026-12-20T23:25:00+09:00"
-  },
-  {
-   "id": "n-miyoshi-gomi-kousetsu-1221",
-   "kind": "safety",
-   "title": "三芳町 雪でごみ収集がおくれるかも（12/21）",
-   "desc": "雪のぐあいで収集がおそくなるかも。次でよいごみは出すのを待ってね。",
-   "date": "2026-12-21",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/life/gomi/kousetsu.html",
-   "img": "",
-   "ai": false,
-   "important": false,
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
