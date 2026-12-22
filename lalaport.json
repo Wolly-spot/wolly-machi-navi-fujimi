@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-23T00:33:27+09:00",
+ "updatedAt": "2026-12-23T00:42:19+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3726686,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726686.html",
+   "title": "【もうすぐ終了！】＼アイシティ初めての方は／使い捨てレンズが店頭価格(税抜)から30%OFF！",
+   "shop": "アイシティ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726686/image1.jpg",
+   "date": "2026-12-23",
+   "added": "2026-12-23T00:42:19+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3726176,
@@ -145,18 +157,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720451/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T19:13:44+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3719906,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3719906.html",
-   "title": "Yogibo クリスマスセール2026",
-   "shop": "Yogibo Store",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3719906/image1.jpg",
-   "date": "2026-12-17",
-   "added": "2026-12-18T19:14:16+09:00",
    "rank": 0
   },
   {
@@ -1475,18 +1475,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3714872/image1.jpg",
    "date": "",
    "added": "2026-12-10T19:15:22+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3713804,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713804.html",
-   "title": "FREE GIFTBAG CAMPAIGN",
-   "shop": "HUF",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713804/image1.jpg",
-   "date": "2026-12-08",
-   "added": "2026-12-08T19:13:45+09:00",
    "rank": 2
   },
   {
