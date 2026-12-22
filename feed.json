@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:20:00+09:00",
+ "updatedAt": "2026-12-23T08:20:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -171,19 +171,6 @@
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
-   "id": "e-mizuko-junior-kouko-ten",
-   "kind": "facility",
-   "title": "小学生の考古学クラブの発表展（〜2/25）",
-   "desc": "水子貝塚資料館で、土器のスケッチや拓本が見られるよ。冬休みにどうぞ。",
-   "date": "2026-12-13",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/exhibitions/junior-tenzi.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-mizuko-junior-kouko-ten.jpg",
-   "ai": true,
-   "added": "2026-12-20T23:25:00+09:00"
-  },
-  {
    "id": "e-pippi-ookiku-1225",
    "kind": "facility",
    "title": "赤ちゃんの身長・体重はかろう（12/25）",
@@ -234,6 +221,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
    "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "id": "e-tonarie-minikadomatsu-1226",
+   "kind": "mall",
+   "title": "トナリエでミニ門松づくり（12/26）",
+   "desc": "11時から先着100名、300円だよ。お正月の飾りを親子で作ってみてね。",
+   "date": "2026-12-26",
+   "area": "ふじみ野市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/23/minikadomatsu/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4530.jpeg",
+   "ai": false,
+   "added": "2026-12-23T08:20:00+09:00"
   }
  ],
  "shops": [
