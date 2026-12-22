@@ -39,6 +39,12 @@ body.dv-on{overflow:hidden}
 .th img{width:100%;height:100%;object-fit:cover;display:block}
 .th svg{width:100%;height:100%;display:block}
 .tx{min-width:0;flex:1}
+.t{flex-wrap:wrap;align-content:flex-start}
+.hk{flex:1 0 100%;display:flex;align-items:flex-start;gap:4px;margin:2px 0 1px;padding:5px 7px;border-radius:10px;background:var(--hb,#F4F0FF);color:var(--hc,#6A7098);font-size:10.5px;line-height:1.4;font-weight:700;box-sizing:border-box}
+.hk i{font-style:normal;flex:none}.hk span{flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.hk em{flex:none;font-style:normal;font-size:9.5px;padding:1px 6px;border-radius:999px;background:var(--hc);color:#fff;align-self:center}
+.hk0{background:#F4F2FA;color:#7A7FA0;font-weight:500}
+#list li{display:flex}#list li>.t{height:100%}
 .tn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;font-weight:900;line-height:1.3;overflow-wrap:anywhere}
 .tm{display:flex;gap:4px;align-items:center;margin-top:3px;font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden}
 .tm .mn{color:var(--lilac);font-weight:900}
@@ -190,9 +196,22 @@ function ill(i){const C=ILLC[i%4];
 const src=p=>p.pimg||(p.img?"mall-img/"+p.img:"");
 function thErr(im){const t=im.parentNode;t.innerHTML=mini(+im.dataset.i)}
 function phErr(im){const t=im.parentNode;t.querySelectorAll("img,.cr").forEach(x=>x.remove());t.insertAdjacentHTML("afterbegin",ill(+im.dataset.i))}
+/* 12/22 まなさん：モールごとに、いちばんそそるお知らせをひとこと */
+const HK_ORD=["kids","gourmet","season","sale","food","other"];
+function addD(d,n){const x=new Date(d+"T00:00:00");x.setDate(x.getDate()+n);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
+function hookOf(p){const it=itemsOf(p).filter(x=>!x.s||x.s<=addD(TD,14));if(!it.length)return null;
+  const sc=x=>{const c=HK_ORD.findIndex(k=>x.c.includes(k));return (c<0?9:c)*10+(x.s&&x.s>TD?3:0)+(x.e&&x.e<=addD(TD,3)?-2:0)};
+  const x=it.slice().sort((a,b)=>sc(a)-sc(b))[0];const k=HK_ORD.find(c=>x.c.includes(c))||"other";const C=CAT.find(c=>c[0]===k);
+  let t=String(x.t).replace(/^【[^】]{0,14}】\s*/,"").replace(/[\s　]+/g," ");(p.kw||[]).concat([p.name]).forEach(w=>{if(w&&t.startsWith(w)&&t.length>w.length+6)t=t.slice(w.length).trim()});
+  t=t.replace(/^[\s・:：\-｜|]+/,"").replace(/^[にで](?=\S{4})/,"");let when="";
+  if(x.s&&x.s>TD)when=md(x.s).replace(/\(.\)/,"")+"から";else if(x.e){const n=Math.round((new Date(x.e+"T00:00:00")-new Date(TD+"T00:00:00"))/864e5);when=n<=0?"きょうまで":n<=7?"あと"+n+"日":""}
+  return {t,ic:C[2],c:C[3],bg:C[4],when}}
+function hookHtml(p){const h=hookOf(p);if(h)return `<span class="hk" style="--hc:${h.c};--hb:${h.bg}"><i>${h.ic}</i><span>${esc(h.t)}</span>${h.when?`<em>${esc(h.when)}</em>`:""}</span>`;
+  const f=p.shops?["🛍️",`お店${p.shops}店がそろうよ`]:p.kind==="駅ビル"?["🚉","駅ビルだから、電車のついでに寄れるよ"]:p.kind==="百貨店"?["🎁","ギフトさがしにも便利な百貨店"]:p.kind==="アウトレット"?["🏷️","アウトレット。ブランドのお店がおトクに"]:/イオン/.test(p.name)?["🛒","食品の売り場もあるイオン。お買いものついでに"]:p.baby?["👶","赤ちゃんの設備があるよ"]:["🏬","お知らせが出たら、ここにのせるよ"];
+  return `<span class="hk hk0"><i>${f[0]}</i><span>${esc(f[1])}</span></span>`}
 function tile(p,i){const s=src(p);const it=itemsOf(p);const kids=it.filter(x=>x.c.includes("kids")).length;
   return `<li><button type="button" class="t" data-m="${esc(p.name)}"><span class="th">${s?`<img src="${esc(s)}" alt="" loading="${i<14?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" data-i="${i}" onerror="thErr(this)">`:mini(i)}</span>
-   <span class="tx"><span class="tn">${esc(p.name)}</span><span class="tm"><span class="mn">🚗${carTxt(p.m)}</span>${it.length?`<span class="ev">📣${it.length}</span>`:""}${kids?`<span class="kd">🎈${kids}</span>`:""}</span></span>${favs().includes(p.name)?`<span class="hf">♥</span>`:""}</button></li>`}
+   <span class="tx"><span class="tn">${esc(p.name)}</span><span class="tm"><span class="mn">🚗${carTxt(p.m)}</span>${it.length?`<span class="ev">📣${it.length}</span>`:""}${kids?`<span class="kd">🎈${kids}</span>`:""}</span></span>${favs().includes(p.name)?`<span class="hf">♥</span>`:""}${hookHtml(p)}</button></li>`}
 let L=[];
 function draw(){M.forEach(p=>{p.m=carMin(km(O,p))});drawChips();drawFrom();const f=F.find(x=>x[0]===cur)[2];L=M.filter(f).sort((a,b)=>a.m-b.m);
   $("#cnt").textContent=L.length+"か所";$("#empty").hidden=!(cur==="fav"&&!L.length);$("#list").innerHTML=L.map(tile).join("")}
