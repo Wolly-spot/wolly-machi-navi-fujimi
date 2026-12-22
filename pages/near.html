@@ -823,7 +823,13 @@ function origin(){
     return {ll:c,reg:true,t:REGN()+(S.muni?"・"+S.muni:"")+"の"+G.word,s:"まんなかあたりから近い順に並べているよ。「いまいる場所」からもさがせるよ"};
   }
   const reg=isReg(),inW=S.area?`（${S.area}区の中だけ）`:"";
-  if(S.target)return {ll:[S.target.lat,S.target.lon],reg:true,tg:true,t:"「"+S.target.n+"」のまわり",s:"さがすで見つけた場所を1番にして、近くも並べています"};
+  /* 12/23 まなさん：さがすから来ても、分数は いまいる場所 → 登録した住所 → 区役所 から。見つけた場所は1番に（tgll）。どれもないときだけ、見つけた場所のまわり */
+  if(S.target){const tl=[S.target.lat,S.target.lon],nm="「"+S.target.n+"」を1番に";
+    if(S.here)return {ll:[S.here.lat,S.here.lon],tgll:tl,reg:true,tg:true,here:true,t:"いまいる場所から何分",s:nm+"して、近くも並べています（位置は保存しません）"};
+    const g0=prof&&prof.geo;
+    if(isReg()&&g0&&g0.ok&&g0.lat)return {ll:[g0.lat,g0.lon],tgll:tl,reg:true,tg:true,home:true,t:"登録した住所から何分",s:nm+"して、近くも並べています"};
+    if(isReg()&&WARD_LL[prof.ward])return {ll:WARD_LL[prof.ward],tgll:tl,reg:true,tg:true,t:prof.ward+"（区役所）から何分",s:nm+"しています。マイページで番地まで入れると、おうちから測れます"};
+    return {ll:tl,tgll:tl,reg:true,tg:true,t:"「"+S.target.n+"」のまわり",s:"さがすで見つけた場所を1番にして、近くも並べています。マイページに住所を登録すると、おうちから何分か出せるよ"};}
   if(S.here)return {ll:[S.here.lat,S.here.lon],reg:true,here:true,t:"いまいる場所から近い順"+inW,s:"位置情報を使っています（この画面の中だけ。保存しません）"};
   if(reg){
     const gg=prof.geo;
@@ -843,7 +849,7 @@ function renderAreas(){
 }
 /* いまいる場所（位置情報）から近い順。もう一度押すと元にもどる。位置は保存しない */
 document.addEventListener("click",e=>{const b=e.target.closest("[data-here]");if(!b)return;
-  S.target=null;
+  /* 12/23 さがすで見つけた場所はそのまま1番に（いまいる場所からの分数にかわるだけ） */
   if(S.here){S.here=null;renderAreas();refresh(true);return}
   if(!navigator.geolocation){alert("この端末では位置情報が使えません");return}
   b.classList.add("busy");b.lastChild.textContent="しらべています…";const stopBusy=()=>b.classList.remove("busy");
@@ -923,7 +929,9 @@ function match(r,skipArea){
   if(S.sat&&!f[0])return false;if(S.sun&&!f[1])return false;if(S.night&&!f[2])return false;
   return true;
 }
-function sorted(o){return DATA.filter(r=>match(r)).map(r=>({r,km:dist(o.ll,[r.la,r.lo])})).sort((a,b)=>a.km-b.km)}
+function sorted(o){const a=DATA.filter(r=>match(r)).map(r=>({r,km:dist(o.ll,[r.la,r.lo])})).sort((a,b)=>a.km-b.km);
+  if(o.tg&&S.target){const k=a.findIndex(x=>(S.target.id&&x.r.id===S.target.id)||(x.r.la===S.target.lat&&x.r.lo===S.target.lon));if(k>0)a.unshift(a.splice(k,1)[0])}/* 見つけた場所はいつも1番 */
+  return a}
 const kmT=km=>km<0.1?"0.1km未満":km.toFixed(1)+"km";
 const carT=km=>"車で約"+Math.max(1,Math.round(km*1.3/25*60))+"分";
 const walkT=km=>"歩いて約"+Math.max(1,Math.round(km*1.25/4.8*60))+"分";
@@ -1002,7 +1010,7 @@ function refresh(move){
   if(!DATA.length)return;
   const o=origin(),all=sorted(o);LAST=all;LO=o;
   if(PQ&&!PQ_DONE){PQ_DONE=true;const t=DATA.find(z=>z.id===PQ||z.n===PQ);
-    if(t&&t.la){S.target={lat:t.la,lon:t.lo,n:t.n};S.area=null;if(!mapOpen&&$("#tg"))setTimeout(()=>{if(!mapOpen)toggleMap()},50);setTimeout(()=>{const m=$("#map");m&&m.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"})},600);return refresh(true)}
+    if(t&&t.la){S.target={lat:t.la,lon:t.lo,n:t.n,id:t.id};S.area=null;if(!mapOpen&&$("#tg"))setTimeout(()=>{if(!mapOpen)toggleMap()},50);setTimeout(()=>{const m=$("#map");m&&m.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"})},600);return refresh(true)}
     const k=all.findIndex(z=>z.r.id===PQ||z.r.n===PQ);if(k>=0)setTimeout(()=>openFs(k),700)}
   $("#from").innerHTML=`<span class="dot">${I(o.home?IC.house:IC.pin)}</span><span>${esc(o.t)}<small>${esc(o.s)}</small></span>`;
   if(VOICE[g]){$("#from").insertAdjacentHTML("beforeend",`<button type="button" class="vbtn" id="vBtn"><span class="vh">♡</span>口コミあり</button>`);$("#vBtn").onclick=openVoice}
@@ -1265,7 +1273,7 @@ function place(o,rows){
   const el=$("#map");el.classList.remove("swap");void el.offsetWidth;el.classList.add("swap");
   const delay=first&&!RM?"2.4s":".35s";
   const hm=document.createElement("div");hm.innerHTML=`<div class="home${o.home?"":" guest"}">${I(o.home?IC.house:IC.star)}<i class="ring"></i></div>`;hm.style.zIndex=200;hm.title=o.home?"登録した住所":"さがす中心";
-  if(!o.tg)markers.push(new maplibregl.Marker({element:hm}).setLngLat([o.ll[1],o.ll[0]]).addTo(map));
+  if(!o.tg||o.home||o.here)markers.push(new maplibregl.Marker({element:hm}).setLngLat([o.ll[1],o.ll[0]]).addTo(map));
   const b=new maplibregl.LngLatBounds([o.ll[1],o.ll[0]],[o.ll[1],o.ll[0]]);
   window.HOLO_FIRST=10;
   rows.forEach((x,i)=>{const r=x.r,c=pc(r,i);if(i<10)b.extend([r.lo,r.la]);
@@ -1285,7 +1293,7 @@ function place(o,rows){
     if(c3&&c3.zoom>z0)to={center:c3.center,zoom:Math.min(15,c3.zoom),pitch:58,bearing:swing}}
   /* 11/19 地図をとじていたときに一覧の施設をタップ → 地図をひらいたあと、その施設へとぶ */
   if(window._wFocus){const f=window._wFocus;window._wFocus=null;const k=LAST.findIndex(z=>z.r===f);if(k>=0){first=false;openPin(LAST[k],k);[300,1300].forEach(d=>setTimeout(()=>window.wCenter&&wCenter("#map",map),d));return}}
-  if(o.tg&&rows[0]){const t={center:[o.ll[1],o.ll[0]],zoom:16.4,pitch:60,bearing:swing,offset:[0,110]};if(RM)map.jumpTo(t);else map.flyTo({...t,duration:2200,curve:1.5,essential:true});map.once("moveend",()=>openPin(rows[0],0));first=false;return}
+  if(o.tg&&rows[0]){const tc=o.tgll||o.ll;const t={center:[tc[1],tc[0]],zoom:16.4,pitch:60,bearing:swing,offset:[0,110]};if(RM)map.jumpTo(t);else map.flyTo({...t,duration:2200,curve:1.5,essential:true});map.once("moveend",()=>openPin(rows[0],0));first=false;return}
   if(RM)map.jumpTo(to);
   else if(first){
     map.flyTo({center:[o.ll[1],o.ll[0]],zoom:16,pitch:64,bearing:swing*2,duration:2600,curve:1.6,essential:true});
@@ -1483,7 +1491,7 @@ window.wEmbed=function(u,host,name){
     if(isReg()||S.here||S.target){if(!mapOpen){window._wFocus=x.r;toggleMap();wCenter("#map");return}wCenter("#map");
       const t0=Date.now(),go=()=>{if(map&&ready){openPin(x,i);wCenter("#map",map)}else if(Date.now()-t0<15000)setTimeout(go,250)};setTimeout(go,RM?0:450);return}
     /* 住所の登録がないとき：その施設を中心にした立体の地図にする（さがすから来たときと同じ） */
-    S.target={lat:x.r.la,lon:x.r.lo,n:x.r.n};S.area=null;if(!mapOpen)toggleMap();refresh(true);
+    S.target={lat:x.r.la,lon:x.r.lo,n:x.r.n,id:x.r.id};S.area=null;if(!mapOpen)toggleMap();refresh(true);
     setTimeout(()=>wCenter("#map",map),120)}
   const _o=openFs;openFs=function(i,from){_o(i,from);const x=LAST[i];if(!x||!x.r.u)return;
     const rv=document.querySelector("#fsP .fs-rv");if(!rv)return;const host=document.createElement("div");rv.parentNode.insertBefore(host,rv);wEmbed(x.r.u,host,x.r.n)};

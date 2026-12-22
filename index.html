@@ -3454,6 +3454,28 @@ body.tk-open{overflow:hidden}
 .tk-chip.on[data-tf="tk-bento"]{background:color-mix(in srgb,#F04A95 14%,#fff)!important;border-color:color-mix(in srgb,#F04A95 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#F04A95 40%,transparent)!important;text-shadow:none!important}
 #tk-bento .tk-h3{font-family:"Yomogi","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
 .tk-chip.on>span:last-child{-webkit-text-fill-color:#4A4A57!important;color:#4A4A57!important;text-shadow:none!important}
+/*nenmatsu-css*/
+#tk-nenmatsu .tk-ip,#tk-nenmatsu .tk-md,.tkp-nenmatsu .mmp-pic,.tkp-nenmatsu .tk-ray{display:none!important}
+#tk-nenmatsu .tk-it{background:linear-gradient(160deg,#fff,#FFF6FA 60%,#F3F0FF)!important;border-radius:18px!important;box-shadow:0 8px 20px -16px rgba(90,60,160,.45),inset 0 0 0 1px #F0DCEA!important;padding:14px 16px!important}
+#tk-nenmatsu .tk-ib b{font-size:15px;color:#3A2F55}
+#tk-nenmatsu .tk-tag{background:#fff!important;color:#C0407E!important;box-shadow:inset 0 0 0 1px #F6CFE0!important}
+.tk-c[data-tk="tk-nenmatsu"] .tk-t,#tk-nenmatsu .head h2 .tk-t{font-family:"Zen Kaku Gothic New",sans-serif!important;font-weight:400!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57!important;background:none!important;-webkit-text-stroke:0!important;text-shadow:none!important;filter:none!important;transform:none!important;letter-spacing:.05em}
+.tk-chip[data-tf="tk-nenmatsu"]>span:last-child{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none}
+.tk-c[data-tk="tk-nenmatsu"] .tk-th{background:linear-gradient(160deg,#fff,#FFF1F7 60%,#F1EDFF)!important}
+.tk-c[data-tk="tk-nenmatsu"] .tk-th i{top:0;bottom:auto;padding:10px 9px 0;background:none;color:#3A2F55;font-size:11px;font-weight:500;-webkit-line-clamp:3}
+.tk-c[data-tk="tk-nenmatsu"] .tk-th .tk-e{position:absolute!important;inset:auto 8px 6px auto!important;transform:none!important;font-size:24px!important;line-height:1!important;filter:none!important;animation:none!important}
+.tk-b.tel{background:linear-gradient(120deg,#FF6FA5,#9B7BFF)!important;color:#fff!important;box-shadow:0 4px 10px -4px rgba(155,123,255,.6)!important}
+.tkp-nenmatsu .tk-buy.big{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}.tkp-nenmatsu .tk-buy.big .tk-b{width:auto!important;height:auto!important;min-height:46px!important;aspect-ratio:auto!important;border-radius:14px!important;padding:10px 8px!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:13.5px!important}.tkp-nenmatsu .tk-buy.big .tk-b.tel{grid-column:1/-1;min-height:54px!important;font-size:16px!important}.tkp-nenmatsu .tk-buy.big .tk-b.off{background:#fff!important;color:#6A4DE8!important;box-shadow:inset 0 0 0 1px #DCD2FA!important}
+.tkp-nenmatsu h3{padding-right:34px;font-size:17px!important;line-height:1.35}
+.tk-lim{display:flex;align-items:center;gap:12px;margin:10px 0 4px;padding:12px 14px;border-radius:18px;text-decoration:none;color:#3A2F55;background:linear-gradient(120deg,#FFF0F6,#FFF8E1 55%,#F1EDFF);box-shadow:0 8px 20px -16px rgba(226,80,154,.6),inset 0 0 0 1.5px #F8CFE1}
+.tk-lim .tl-ic{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:26px;background:#fff;box-shadow:0 4px 10px -6px rgba(226,80,154,.5)}
+.tk-lim .tl-tt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tk-lim .tl-bd{align-self:flex-start;font-style:normal;font-size:10.5px;color:#fff;background:#E2509A;border-radius:999px;padding:2px 9px}
+.tk-lim b{font-size:14.5px;font-weight:500;line-height:1.35}
+.tk-lim small{font-size:11px;color:#8A6F95}
+.tk-lim .tl-go{flex:none;font-size:22px;color:#E2509A}
+.tk-lim:active{transform:scale(.98)}
+/*/nenmatsu-css*/
 /* /tk-fonts */
 .tk-gic{font-style:normal;font-size:44px;line-height:1;filter:drop-shadow(0 6px 8px rgba(120,80,200,.25))}.tk-nop{display:none}#tk-babycar .tk-it:not(:has(img)) .tk-ip{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:6px}#tk-babycar .tk-nop{display:block;font-size:11px;color:#7A6FA8}
 /* 水筒のカテゴリー（12/22） */
@@ -3995,7 +4017,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12230041";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12230209";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -4892,6 +4914,7 @@ function hsIndex(){
   ["埼玉県のプール","プール 屋内プール 市民プール 夏 水あそび ぷーる","家から近い順","view:pool","おでかけ"],
   ["ショッピングモール","モール 買いもの イオン ららぽーと セール イベント もーる","埼玉県の66か所","view:mall","お店"],
   ["週末、こどもとどこ行く〜","週末 土日 おでかけ あそび イベント しゅうまつ","今週末のイベントと場所","view:weekend","おでかけ"],
+  ["年末年始にあいている病院・薬局（期間限定）","年末年始 ねんまつ 正月 お正月 大みそか 元日 当番医 休日 急患 あいている 病院 薬局 歯医者 特集","特集","tk:tk-nenmatsu","特集"],
   ["水筒なにがいい？（口コミランキング）","水筒 すいとう ボトル マグ 部活 塾 ランキング 口コミ 特集","特集","tk:tk-suito","特集"],
   ["防犯ブザー徹底調査","防犯ブザー ぼうはん ブザー 防犯 GPS 見守り 入学 特集","特集","tk:tk-buzzer","特集"],
   ["お弁当箱、何mlがいい？","お弁当 弁当箱 べんとう ランチ 保温 特集","特集","tk:tk-bento","特集"],
@@ -6409,7 +6432,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12230041");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12230209");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7621,7 +7644,7 @@ const TK_SEC=[["feedMama","Mama's PickUp","今年いちばん売れたもの","l
   ["feedEvents","今週のイベント","おでかけ・おトク","linear-gradient(150deg,#DDF3FF,#E8E4FF)","🎈",4],
   ["feedShops","富士見・ふじみ野・三芳のお店情報","OPEN・お知らせ・クーポン","linear-gradient(150deg,#FFF0D9,#FFE3F0)","🛍️",4]];
 let TK=null,tkMo=null;
-const TK_COL={feedDeadline:"#E2509A",feedEvents:"#2F8FE8",feedShops:"#B05CE0","tk-suito":"#2F8FE8","tk-buzzer":"#7A5CFF","tk-bento":"#E2509A"};/* 12/22 題名の色（緑・オレンジは使わない） */
+const TK_COL={feedDeadline:"#E2509A",feedEvents:"#2F8FE8",feedShops:"#B05CE0","tk-suito":"#2F8FE8","tk-buzzer":"#7A5CFF","tk-bento":"#E2509A","tk-nenmatsu":"#E2509A"};/* 12/22 題名の色（緑・オレンジは使わない） */
 function tkIco(t,def){const m=[[/幼稚園|保育園|幼児/,"🧸"],[/小学.*(低|1〜2|1年)/,"🎒"],[/小学/,"📚"],[/中学|中・高/,"🏫"],[/スポーツドリンク|スポドリ/,"🏃"],[/炭酸/,"🥤"],[/直飲み|コップ/,"🧃"],[/部活|スポーツ/,"⚽"],[/ふだん|持ち歩/,"🚶"],[/食洗機|洗え/,"🧽"],[/kcal|容量/,"🍙"],[/詰め/,"🍱"],[/調整|量/,"⚖️"],[/食中毒/,"🧊"],[/衛生/,"🧼"],[/電池|動作/,"🔋"],[/音量|鳴る/,"📢"],[/どこにつけ|ランドセル/,"🎒"],[/練習/,"🙋"],[/配って|さいたま/,"🏙️"]];for(const [r,e] of m)if(r.test(t))return e;return def||"💡"}
 function tkT(t){const m=String(t).match(/^(.*?)([（(].*[）)])$/);return m?tkBr(m[1])+`<small class="tk-ts">${esc(m[2])}</small>`:tkBr(t)}
 function tkBr(t){return esc(t).replace(/(ランキング|くらべ|何ml|お店情報|お店$|締め切り|イベント)/g,"<wbr>$1").replace(/(、|の)(?!$)/g,"$1<wbr>")}
@@ -7635,15 +7658,24 @@ function tkCover(id,title,sub,bg,ic,n,extra){const sec=document.getElementById(i
   const logo=id==="feedMama"?`<img class="tk-logo" src="${esc(MM_IMG+"pickup.webp?v=3")}" alt="Mama's PickUp">`:`<span class="tk-tw" style="--tc:${TK_COL[id]||"#6A4DE8"}"><i class="tk-ti" aria-hidden="true">${ic}</i><b class="tk-t">${tkT(title)}</b></span>`;
   const g=th.map(x=>`<span class="tk-th">${x.e?`<b class="tk-e">${esc(x.e)}</b>`:""}${x.src?`<img src="${esc(x.src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<i>${esc(x.t)}</i>${x.l?`<em>${esc(x.l)}</em>`:""}</span>`).join("");
   return `<button type="button" class="tk-c${/^tk-/.test(id)?" tk-c2":""}" data-tk="${id}" style="--tkbg:${bg}"><span class="tk-top">${logo}<small>${esc(sub)}${cnt?" ・ "+cnt+"件":""}</small></span><span class="tk-g tk-g${Math.min(n,th.length)}">${g||extra||""}</span><span class="tk-go">ひらく ›</span></button>`}
+/*tklim 12/23 まなさん：期間限定の特集（until があるもの）は横スライドに入れず、「カテゴリーから探す」の下にお知らせとして出す */
+function tkLimited(){const at=document.getElementById("acTop");if(!at||!TK)return;const L=(TK.list||[]).filter(f=>f.until&&Date.now()<Date.parse(f.until));
+  document.querySelectorAll(".tk-lim").forEach(e=>{if(!L.some(f=>e.dataset.tkopen==="tk-"+f.id))e.remove()});
+  let prev=at;L.forEach(f=>{const id="tk-"+f.id;let e=document.querySelector('.tk-lim[data-tkopen="'+id+'"]');
+    const u=new Date(Date.parse(f.until)-1000),ud=(u.getMonth()+1)+"/"+u.getDate();const n=(f.items||[]).length;
+    const h=`<span class="tl-ic" aria-hidden="true">${esc(f.ic||"📣")}</span><span class="tl-tt"><em class="tl-bd">期間限定・${esc(ud)}まで</em><b>${esc(String(f.title||"").replace(/（期間限定）/,""))}</b><small>${esc(f.sub||"")}${n?" ・ "+n+"か所":""}</small></span><span class="tl-go" aria-hidden="true">›</span>`;
+    if(!e){e=document.createElement("a");e.className="tk-lim";e.href="#";e.dataset.tkopen=id}
+    if(e.dataset.h!==h){e.innerHTML=h;e.dataset.h=h}
+    if(prev.nextElementSibling!==e)prev.after(e);prev=e})}
 function tkTidy(){/* 12/22 ホームの整理：Wolly限定クーポンはお店情報の中、イベントの上に「週末どこ行く」 */
   const sh=document.getElementById("feedShops"),cp=document.getElementById("row-coupon");if(sh&&cp&&!sh.contains(cp)){cp.classList.add("tk-cp");sh.appendChild(cp)}
   const nv=document.getElementById("thNav"),sc=nv&&nv.querySelector(".th-sch");if(sc&&!nv.querySelector(".th-wk")){const a=document.createElement("a");a.href="#";a.className="th-wk";a.style.setProperty("--th","#2FA4EA");a.dataset.tkview="weekend";a.dataset.vt="週末、こどもとどこ行く〜";a.innerHTML='<i></i>🌳 週末どこ行く';sc.after(a)}}
-function tkInit(){try{tkTidy()}catch(e){}try{tkFont()}catch(e){}const rail=document.getElementById("tkRail");if(!rail)return;
+function tkInit(){try{tkTidy()}catch(e){}try{tkLimited()}catch(e){}try{tkFont()}catch(e){}const rail=document.getElementById("tkRail");if(!rail)return;
   const park=document.getElementById("tkPark");
   const tks=(TK&&TK.list||[]).map(f=>tkCover("tk-"+f.id,f.title,f.sub||"",f.bg||"linear-gradient(150deg,#E8E4FF,#DDF3FF)",f.ic||"✨",4));const base=TK_SEC.map(a=>tkCover(...a));
   const TK_ORD=["feedMama","tk-babycar","feedDeadline","feedEvents","feedShops","tk-buzzer","tk-suito","tk-bento"];/* 12/23 まなさんの順番 */
   const all=[...TK_SEC.map((a,i)=>[a[0],base[i]]),...(TK&&TK.list||[]).map((f,i)=>["tk-"+f.id,tks[i]])];
-  const covers=all.sort((a,b)=>{const x=TK_ORD.indexOf(a[0]),y=TK_ORD.indexOf(b[0]);return (x<0?99:x)-(y<0?99:y)}).map(a=>a[1]).join("");
+  const covers=all.filter(a=>!(TK&&TK.list||[]).some(f=>f.until&&"tk-"+f.id===a[0])).sort((a,b)=>{const x=TK_ORD.indexOf(a[0]),y=TK_ORD.indexOf(b[0]);return (x<0?99:x)-(y<0?99:y)}).map(a=>a[1]).join("");
   const k=kqKey(covers);if(rail.dataset.k!==k){const sl=rail.scrollLeft;rail.innerHTML=covers;rail.dataset.k=k;rail.scrollLeft=sl;tkDots()}
   if(!tkMo&&park){tkMo=new MutationObserver(()=>{clearTimeout(tkMo.t);tkMo.t=setTimeout(tkInit,250)});tkMo.observe(park,{childList:true,subtree:true,attributes:true,attributeFilter:["src","hidden"]})}}
 function tkDots(){const rail=document.getElementById("tkRail"),d=document.getElementById("tkDots");if(!rail||!d)return;const n=rail.children.length;
@@ -7683,10 +7715,10 @@ function tkImg(u){return /^mm:/.test(u||"")?MM_IMG+u.slice(3):u}/* mm:＝Wolly�
 const TK_CATS=[["rank","🏆","ランキング"],["bukatsu","⚽","部活・スポーツ"],["juku","📚","塾・習い事"],["age","🎒","年齢別"],["kinou","✨","機能"],["new","🆕","新商品"]];
 const TK_AGES=[["youji","🧸","幼稚園・保育園"],["low","🎒","小学校 低学年"],["high","📚","小学校 高学年"],["jhs","🏫","中学生"]];
 const TK_CLEAD={rank:"Amazonの売れ筋の順位の順だよ。★は口コミの平均。",bukatsu:"たくさん入って、冷たさが長もち・スポーツドリンクOKのものを中心に。",juku:"軽くて小さめ、カバンに入れやすいもの。",age:"メーカーがすすめる年齢・容量でわけたよ。",kinou:"スポドリOK・食洗機OK・軽い・2WAYなど、うれしい機能で。（炭酸OKの子ども用水筒はなかったよ）",new:"ここ1年くらいに出た新しい水筒と、新しくなったところ。"};
-function tkBuy(x,card){const b=x.buy||{};const L=[["amazon","Amazon","🛒","Amazonで見る"],["rakuten","楽天","🛒","楽天で見る"],["map","地図","🗺️","地図で見る"],["web","お店のページ","🏠","お店のページを見る"]].filter(([k])=>b[k]);if(!L.length)return "";
+function tkBuy(x,card){const b=x.buy||{};const L=[["tel","電話する","📞","電話する"],["amazon","Amazon","🛒","Amazonで見る"],["rakuten","楽天","🛒","楽天で見る"],["map","地図","🗺️","地図で見る"],["web","お店のページ","🏠","お店のページを見る"],["off","公式ページ","🏛️","公式ページを見る"]].filter(([k])=>b[k]);if(!L.length)return "";
   return card?`<span class="tk-buy">${L.map(([k,t,i])=>`<span role="link" tabindex="0" class="tk-b ${k}" data-buy="${esc(b[k])}">${i} ${t}</span>`).join("")}</span>`
-   :`<div class="tk-buy big">${L.map(([k,t,i,l])=>`<a class="tk-b ${k}" href="${esc(b[k])}" target="_blank" rel="noopener">${i} ${l}</a>`).join("")}</div><p class="tk-bn">${b.amazon||b.rakuten?"リンク先のお店で、値段・在庫をたしかめてね。":"行く前に、お店のページや電話でたしかめてね。"}</p>`}
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-buy]");if(!b)return;e.preventDefault();e.stopPropagation();try{wTap("特集 買う："+b.textContent.trim())}catch(x){}window.open(b.dataset.buy,"_blank","noopener")},true);
+   :`<div class="tk-buy big">${L.map(([k,t,i,l])=>`<a class="tk-b ${k}" href="${esc(b[k])}"${k==="tel"?"":` target="_blank" rel="noopener"`}>${i} ${l}</a>`).join("")}</div><p class="tk-bn">${b.amazon||b.rakuten?"リンク先のお店で、値段・在庫をたしかめてね。":b.tel?"行く前に、電話でたしかめてね。":"行く前に、お店のページや電話でたしかめてね。"}</p>`}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-buy]");if(!b)return;e.preventDefault();e.stopPropagation();try{wTap("特集 買う："+b.textContent.trim())}catch(x){}if(/^tel:/.test(b.dataset.buy))location.href=b.dataset.buy;else window.open(b.dataset.buy,"_blank","noopener")},true);
 function tkRv(x){const r=x.review;if(!r)return "";const st=Math.round((+r.stars||0)*2)/2;return `<span class="tk-rv"><u aria-hidden="true">${"★".repeat(Math.floor(st))}${st%1?"☆":""}</u><b>${esc(String(r.stars))}</b><small>${Number(r.count||0).toLocaleString()}件・${esc(r.site||"")}</small></span>${(r.points||[]).length?`<span class="tk-rvp">${r.points.slice(0,2).map(t=>`<i>💬 ${esc(t)}</i>`).join("")}</span>`:""}`}
 function tkCatsOf(f){return f.cats||TK_CATS}
 function tkCatBar(f){const it=f.items||[];const CS=tkCatsOf(f);const n=k=>k==="rank"?it.length:k==="age"?it.filter(x=>(x.age||[]).length).length:it.filter(x=>(x.cats||[]).includes(k)).length;
@@ -7702,12 +7734,12 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   if(b.dataset.tkc)tkCatGo(sec,b.dataset.tkc);else tkCatGo(sec,"age",b.dataset.tka)});
 function tkSecHtml(f){const it=f.items||[];
   const chips=x=>(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("");
-  const hasC=it.some(x=>(x.cats||[]).length);const items=it.map((x,i)=>`<button type="button" class="tk-it" data-tki="${f.id}|${i}" data-c="${esc((x.cats||[]).join(" "))}" data-a="${esc((x.age||[]).join(" "))}"><span class="tk-ip">${/^mm:/.test(x.img||"")?`<i class="tk-ill">イラスト</i>`:""}${x.img?`<img src="${esc(tkImg(x.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:`<em class="tk-gic">${esc(((f.cats||[]).find(c=>/^g-/.test(c[0])&&(x.cats||[]).includes(c[0]))||[0,f.ic||"✨"])[1])}</em><small class="tk-nop">写真はお店のページで見てね</small>`}${x.no?`<b class="tk-no">${esc(x.no)}</b>`:""}${i<3?`<u class="tk-md tk-md${i+1}" aria-hidden="true">${["🥇","🥈","🥉"][i]}</u>`:""}<em class="tk-sp" aria-hidden="true"></em></span><span class="tk-ib"><b>${esc(x.name)}</b><small>${esc(x.maker||"")}${x.cap?" ・ "+esc(x.cap):""}</small><span class="tk-tags">${chips(x)}</span>${x.fit?`<em><i aria-hidden="true">💖</i>${esc(x.fit)}</em>`:""}${tkRv(x)}${tkBuy(x,1)}${x.newf?`<span class="tk-new"><b>🆕 ${esc(x.newf.date||"")}</b>${esc(x.newf.feature||"")}</span>`:""}</span></button>`).join("");
+  const hasC=it.some(x=>(x.cats||[]).length);const items=it.map((x,i)=>`<button type="button" class="tk-it" data-tki="${f.id}|${i}" data-c="${esc((x.cats||[]).join(" "))}" data-a="${esc((x.age||[]).join(" "))}"><span class="tk-ip">${/^mm:/.test(x.img||"")?`<i class="tk-ill">イラスト</i>`:""}${x.img?`<img src="${esc(tkImg(x.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:`<em class="tk-gic">${esc(((f.cats||[]).find(c=>/^(g-|kyukan$|touban$|shika$|denwa$|yakkyoku$)/.test(c[0])&&(x.cats||[]).includes(c[0]))||[0,f.ic||"✨"])[1])}</em><small class="tk-nop">写真はお店のページで見てね</small>`}${x.no?`<b class="tk-no">${esc(x.no)}</b>`:""}${i<3?`<u class="tk-md tk-md${i+1}" aria-hidden="true">${["🥇","🥈","🥉"][i]}</u>`:""}<em class="tk-sp" aria-hidden="true"></em></span><span class="tk-ib"><b>${esc(x.name)}</b><small>${esc(x.maker||"")}${x.cap?" ・ "+esc(x.cap):""}</small><span class="tk-tags">${chips(x)}</span>${x.fit?`<em><i aria-hidden="true">💖</i>${esc(x.fit)}</em>`:""}${tkRv(x)}${tkBuy(x,1)}${x.newf?`<span class="tk-new"><b>🆕 ${esc(x.newf.date||"")}</b>${esc(x.newf.feature||"")}</span>`:""}</span></button>`).join("");
   const ex=(f.explain||[]).map(q=>`<details class="tk-q"><summary><i class="tk-qi" aria-hidden="true">${tkIco(q.q)}</i><span>${esc(q.q)}</span></summary><p>${esc(q.a)}</p>${q.src?`<a href="${esc(q.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</details>`).join("");
   const gv=g=>{const v=String(g.val);const m=v.match(/(\d+(?:\.\d+)?)\s*L/)&&!/ml/.test(v.split(/L/)[0].slice(-3))?null:null;const a=[...v.matchAll(/(\d+(?:\.\d+)?)\s*(ml|L|kcal)/gi)].map(x=>/^L$/i.test(x[2])&&x[2]==="L"?+x[1]*1000:+x[1]);const b=[...v.matchAll(/約?(\d{3,4})〜/g)].map(x=>+x[1]);const all=a.concat(b);return all.length?Math.max(...all):0};const gmax=Math.max(1,...(f.guide||[]).map(gv));
   const gd=(f.guide||[]).length?`<div class="tk-gd"><b class="tk-h3"><i class="tk-qi" aria-hidden="true">📏</i>${esc(f.guide_t||"めやす")}</b>${f.guide.map(g=>{const n=gv(g);return `<span class="tk-gr"><i><u class="tk-gi" aria-hidden="true">${tkIco(g.who,"⭐")}</u>${esc(g.who)}</i><span class="tk-gv">${n?`<em class="tk-bar" style="--w:${Math.round(n/gmax*100)}%"><u>${n}</u></em>`:""}<small>${esc(g.val)}</small></span></span>`}).join("")}</div>`:"";
   return `<section class="block tk-sec" id="tk-${f.id}" hidden><div class="head"><div><div class="eyebrow">${esc(f.eyebrow||"WOLLY 特集")}</div><h2 class="tk-tw" style="--tc:${TK_COL["tk-"+f.id]||"#6A4DE8"}"><i class="tk-ti" aria-hidden="true">${esc(f.ic||"✨")}</i><b class="tk-t">${tkT(f.title)}</b></h2></div></div><p class="sec-lead">${esc(f.lead||"")}</p>${gd}${ex?`<b class="tk-h3"><i class="tk-qi" aria-hidden="true">🤔</i>なるほどポイント</b><div class="tk-qs">${ex}</div>`:""}${hasC?tkCatBar(f):`<b class="tk-h3"><i class="tk-qi" aria-hidden="true">🏆</i>売れている順</b>`}<div class="tk-items"${hasC?' data-c="rank"':""}>${items}</div><p class="tk-src">${esc(f.note||"")}</p></section>`}
-function tkLoad(){fetch(TK_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.list)return;const TKA=(typeof OYA_AREA!=="undefined"&&OYA_AREA==="saitama")?"saitama":"fujimi";d.list=d.list.filter(f=>!f.area||f.area===TKA);/*tkarea*/TK=d;const box=document.getElementById("tkSecs");if(!box)return;
+function tkLoad(){fetch(TK_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.list)return;const TKA=(typeof OYA_AREA!=="undefined"&&OYA_AREA==="saitama")?"saitama":"fujimi";d.list=d.list.filter(f=>(!f.area||f.area===TKA)&&(!f.until||Date.now()<Date.parse(f.until)));/*tkarea*//*tkuntil：期間限定の特集は until をすぎたら出さない*/TK=d;const box=document.getElementById("tkSecs");if(!box)return;
   const h=d.list.map(tkSecHtml).join("");if(box.dataset.h!==h){box.innerHTML=h;box.dataset.h=h}
   tkInit()}).catch(()=>{})}
 [900,4000].forEach(ms=>setTimeout(tkLoad,ms));
@@ -7717,10 +7749,10 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
   openPop(`<div class="mmp mmq tk-pop tkp-${fid}" style="--fk:#8E6CFF;--fg:#F1ECFF"><div class="mmp-pic"><i class="tk-ray" aria-hidden="true"></i>${x.img?`<img src="${esc(tkImg(x.img))}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
     ${x.src_name?`<p class="mmp-cr">写真：${esc(x.src_name)}</p>`:""}<h3>${esc(x.name)}</h3><p class="mmp-n">${esc(x.maker||"")}${x.no?" ・ "+esc(x.no):""}</p>
     <div class="tk-tags c">${(x.tags||[]).map(t=>`<i class="tk-tag${/OK/.test(t)?" ok":""}${/NG|不可/.test(t)?" ng":""}">${esc(t)}</i>`).join("")}</div>
-    <div class="mmq-l">${tkBuy(x,0)}${x.fit?`<div class="mmq-r"><i>👉</i><div><b>${fid==="babycar"?"こんなときに":"こんな子に合うよ"}</b><p>${esc(x.fit)}</p></div></div>`:""}${x.review?`<div class="mmq-r"><i>⭐</i><div><b>口コミ</b><p>${esc(x.review.site)}で ★${esc(String(x.review.stars))}（${Number(x.review.count||0).toLocaleString()}件・${esc(x.review.read_at||"")}）</p>${(x.review.points||[]).length?`<ul class="tk-rvl">${x.review.points.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}${x.review.url?`<a href="${esc(x.review.url)}" target="_blank" rel="noopener">口コミを見る ›</a>`:""}</div></div>`:""}${x.newf?`<div class="mmq-r"><i>🆕</i><div><b>新しいところ（${esc(x.newf.date||"")}）</b><p>${esc(x.newf.feature||"")}</p>${x.newf.src?`<a href="${esc(x.newf.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</div></div>`:""}${rows}</div>
+    <div class="mmq-l">${tkBuy(x,0)}${x.fit?`<div class="mmq-r"><i>👉</i><div><b>${fid==="babycar"||fid==="nenmatsu"?"こんなときに":"こんな子に合うよ"}</b><p>${esc(x.fit)}</p></div></div>`:""}${x.review?`<div class="mmq-r"><i>⭐</i><div><b>口コミ</b><p>${esc(x.review.site)}で ★${esc(String(x.review.stars))}（${Number(x.review.count||0).toLocaleString()}件・${esc(x.review.read_at||"")}）</p>${(x.review.points||[]).length?`<ul class="tk-rvl">${x.review.points.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}${x.review.url?`<a href="${esc(x.review.url)}" target="_blank" rel="noopener">口コミを見る ›</a>`:""}</div></div>`:""}${x.newf?`<div class="mmq-r"><i>🆕</i><div><b>新しいところ（${esc(x.newf.date||"")}）</b><p>${esc(x.newf.feature||"")}</p>${x.newf.src?`<a href="${esc(x.newf.src)}" target="_blank" rel="noopener">出どころ ›</a>`:""}</div></div>`:""}${rows}</div>
     ${(x.rank||[]).length?`<p class="mmp-note">📊 ${x.rank.map(esc).join("／")}</p>`:""}
-    ${x.url&&fid!=="babycar"?`<a class="mmp-src" href="${esc(x.url)}" target="_blank" rel="noopener">メーカーの公式ページ ›</a>`:""}
-    <p class="mmp-note">${fid==="babycar"?"お店の決まりは変わることがあるよ。行く前にお店にたしかめてね。":"値段・ランキングは変わるよ。買う前にお店や公式でたしかめてね。"}</p></div>`,f.title,"holo")});
+    ${x.url&&fid!=="babycar"&&fid!=="nenmatsu"?`<a class="mmp-src" href="${esc(x.url)}" target="_blank" rel="noopener">メーカーの公式ページ ›</a>`:""}
+    <p class="mmp-note">${fid==="nenmatsu"?"当番は変わることがあるよ。行く前に電話でたしかめてね。命があぶないときは119番。":fid==="babycar"?"お店の決まりは変わることがあるよ。行く前にお店にたしかめてね。":"値段・ランキングは変わるよ。買う前にお店や公式でたしかめてね。"}</p></div>`,f.title,"holo")});
 /*mmstory*/
 /* 12/22 まなさん：Mama's PickUp は1つずつ画面いっぱいの写真で、縦にスライド */
 function mmStory(start){const it=(MAMA_POP&&MAMA_POP.items)||[];if(!it.length)return;
@@ -8081,7 +8113,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12230041" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12230209" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8105,7 +8137,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12230041`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12230209`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9389,8 +9421,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12230041").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12230041").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12230209").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12230209").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
