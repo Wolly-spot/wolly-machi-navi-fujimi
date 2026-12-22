@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T09:40:00+09:00",
+ "updatedAt": "2026-12-22T19:20:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -274,18 +274,6 @@
    "added": "2026-12-05T08:20:00+09:00"
   },
   {
-   "id": "s-manekiya-aeon",
-   "kind": "open",
-   "title": "イオンタウンふじみ野に「まねきや」12/15予定",
-   "desc": "買取専門店がオープンする予定だよ。",
-   "date": "2026-12-15",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/04/aeontown-4/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/5e508cd736a63d2cbdc6b3ca70ed21a9.jpg",
-   "ai": false,
-   "added": "2026-12-05T08:20:00+09:00"
-  },
-  {
    "id": "s-avail-vivamall-oi",
    "kind": "open",
    "title": "ビバモール埼玉大井に「アベイル」12/16",
@@ -428,6 +416,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
    "ai": false,
    "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "id": "s-mugitoro-kuranosuke-kyugyo",
+   "kind": "info",
+   "title": "川越街道の「むぎとろ」「蔵之介」はまだお休み",
+   "desc": "どちらも再開の時期は未定だよ。蔵之介は大井店が開いているよ。",
+   "date": "2026-12-21",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/21/mugitorokuranosuke/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4121.jpeg",
+   "ai": false,
+   "added": "2026-12-22T19:20:00+09:00"
   }
  ],
  "news": [
@@ -569,8 +569,8 @@
    "date": "2026-12-18",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/life/mynumber/huseiakusesu.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-mynumber-mail.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-20T23:25:00+09:00"
   },
@@ -599,6 +599,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "id": "n-fujimino-jinken-kouen-0206",
+   "kind": "mama",
+   "title": "木山裕策さんの講演会（2/6）無料",
+   "desc": "ステラ・ウェストで。申込み順で、未就学児の一時保育もあるよ。",
+   "date": "2027-02-06",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/22/sterawestkouenkai/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4487.jpeg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-22T19:20:00+09:00"
   }
  ]
 }
