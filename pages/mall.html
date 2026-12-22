@@ -412,7 +412,7 @@ document.addEventListener("click",function(e){var b=e.target.closest&&e.target.c
 var AB=null,AT=null;
 function sp(el){for(var n=el&&el.parentElement;n&&n!==document.body&&n!==document.documentElement;n=n.parentElement){var o=getComputedStyle(n).overflowY;if((o==="auto"||o==="scroll")&&n.scrollHeight>n.clientHeight+4)return n}return null}
 function own(t){var L=document.querySelectorAll(".totop,.wtotop,.lgup");for(var i=0;i<L.length;i++){var b=L[i];if(b.classList.contains("rk-auto")||!b.getClientRects().length)continue;
-  if(t!==window&&t.contains(b))return true;var cs=getComputedStyle(b);if(+cs.opacity>.4&&cs.visibility!=="hidden"&&cs.pointerEvents!=="none"){var r=b.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth)return true}}return false}
+  if(t!==window&&t.contains(b))return true;var cs=getComputedStyle(b);if(+cs.opacity>.4&&cs.visibility!=="hidden"&&cs.pointerEvents!=="none"){var r=b.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth){var e=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);if(e&&(e===b||b.contains(e)))return true}}}return false}
 function btn(){if(AB)return AB;AB=document.createElement("button");AB.type="button";AB.className="wtotop rk-auto";AB.setAttribute("aria-label","いちばん上へもどる");document.body.appendChild(AB);dress(AB);
   AB.addEventListener("click",function(){var t=AT;if(!t)return;setTimeout(function(){(t===window?window:t).scrollTo({top:0,behavior:"smooth"})},60)});return AB}
 function place(t){var b=btn();if(t===window){var tb=document.getElementById("tabbar");b.style.right="14px";b.style.left="auto";b.style.bottom=((tb&&tb.getClientRects().length)?(innerHeight-tb.getBoundingClientRect().top+14):22)+"px"}
