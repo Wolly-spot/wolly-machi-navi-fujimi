@@ -3267,6 +3267,14 @@ button.mm-fc{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer}
 .tk-th i{position:absolute;left:0;right:0;bottom:0;padding:14px 7px 5px;font-style:normal;font-size:10.5px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(30,25,60,.72));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tk-th em{position:absolute;top:5px;left:5px;font-style:normal;font-size:10px;padding:2px 7px;border-radius:999px;background:#fff;color:#5A5AEF;box-shadow:0 2px 6px -2px rgba(0,0,0,.3)}
 .tk-go{align-self:flex-end;font-size:13px;padding:6px 14px;border-radius:999px;background:#fff;color:#5A5AEF;box-shadow:0 4px 10px -6px rgba(70,50,160,.6)}
+.tk-chips{display:flex!important;gap:7px;overflow-x:auto;padding:2px 10px 10px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;justify-content:flex-start!important;align-items:center!important}
+.tk-chips::-webkit-scrollbar{display:none}
+.tk-chip{flex:none;display:flex;align-items:center;gap:5px;padding:6px 12px 6px 6px;border-radius:999px;border:1.5px solid #E6E0F7;background:#fff;color:#4A4870;font:inherit;font-size:12.5px;white-space:nowrap;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .2s}
+.tk-chip .tk-ci{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#F4F0FF;font-size:13px;line-height:1;overflow:hidden}
+.tk-chip .tk-ci svg,.tk-chip .tk-ci img{width:18px;height:18px}
+.tk-chip.on{background:linear-gradient(90deg,#FF5FA2,#8E6CFF);color:#fff!important;-webkit-text-fill-color:#fff;text-shadow:0 1px 2px rgba(80,40,140,.35);border-color:transparent;box-shadow:0 4px 12px rgba(142,108,255,.28)}
+.tk-chip.on .tk-ci{background:rgba(255,255,255,.9)}
+.tk-chip:active{transform:scale(.95)}
 .tk-dots{display:flex;justify-content:center;gap:6px}.tk-dots i{width:6px;height:6px;border-radius:50%;background:#D8D2F0;transition:all .3s}.tk-dots i.on{width:18px;border-radius:4px;background:linear-gradient(90deg,#FF5FA2,#8E6CFF)}
 /* ひらいたとき */
 #tkOv{position:fixed;inset:0;z-index:80;background:rgba(250,248,255,.97);display:flex;flex-direction:column;transform:translateY(100%);transition:transform .32s cubic-bezier(.2,.8,.2,1);visibility:hidden}
@@ -3899,7 +3907,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12221501";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12221511";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6312,7 +6320,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12221501");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12221511");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7505,7 +7513,7 @@ function ckBoard(){
 }
 function chiikiRender(){const el=document.getElementById("chiikiCard");if(!el)return;
   const ward=S&&S.profile&&S.profile.ward;
-  const html='<div id="ckBzSlot"></div><div class="tk-wrap"><div class="tk-h"><b>特集をえらぶ</b><span>← 横にスライド →</span></div><div id="tkRail" class="tk-rail"></div><div id="tkDots" class="tk-dots"></div></div><div id="tkPark" hidden><div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckBzSlot"></div><div id="ckShSlot"></div><div id="tkSecs"></div></div>';/*tkrail*//* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
+  const html='<div id="ckBzSlot"></div><div class="tk-wrap"><div class="tk-h tk-chips" id="tkChips" role="tablist" aria-label="特集"></div><div id="tkRail" class="tk-rail"></div><div id="tkDots" class="tk-dots"></div></div><div id="tkPark" hidden><div id="ckDlSlot"></div><div id="ckEvSlot"></div><div id="ckMmSlot"></div><div id="ckBzSlot"></div><div id="ckShSlot"></div><div id="tkSecs"></div></div>';/*tkrail*//* 11/26 見出し「きょうの地域」と掲示板は出さない（掲示板は公開したら ckBoard() を足す） *//* 急患は上の帯にあるので出さない */
   /* 11/26 今週のイベント・おトク情報（#feedEvents）をそのままカードの中へ。描き直すときは一度はずしてから戻す */
   /* 11/26 富士見・ふじみ野・三芳のお店情報（#feedShops）もイベントの下へ */
   const MV=[["feedDeadline","ckDlSlot"],["feedEvents","ckEvSlot"],["feedMama","ckMmSlot"],["feedBuzz","ckBzSlot"],["feedShops","ckShSlot"]].map(([i,sl])=>[document.getElementById(i),sl]);
@@ -7548,7 +7556,22 @@ function tkInit(){try{tkTidy()}catch(e){}try{tkFont()}catch(e){}const rail=docum
   const k=kqKey(covers);if(rail.dataset.k!==k){const sl=rail.scrollLeft;rail.innerHTML=covers;rail.dataset.k=k;rail.scrollLeft=sl;tkDots()}
   if(!tkMo&&park){tkMo=new MutationObserver(()=>{clearTimeout(tkMo.t);tkMo.t=setTimeout(tkInit,250)});tkMo.observe(park,{childList:true,subtree:true,attributes:true,attributeFilter:["src","hidden"]})}}
 function tkDots(){const rail=document.getElementById("tkRail"),d=document.getElementById("tkDots");if(!rail||!d)return;const n=rail.children.length;
-  const i=Math.round(rail.scrollLeft/Math.max(1,(rail.children[0]||{}).offsetWidth+12||1));d.innerHTML=Array.from({length:n},(_,j)=>`<i class="${j===i?"on":""}"></i>`).join("")}
+  const i=Math.round(rail.scrollLeft/Math.max(1,(rail.children[0]||{}).offsetWidth+12||1));d.innerHTML=Array.from({length:n},(_,j)=>`<i class="${j===i?"on":""}"></i>`).join("");tkChipsDraw()}
+/* 特集のカテゴリーの枠（12/22）：タップで横スライドがその特集まで動く */
+function tkChipsDraw(){const rail=document.getElementById("tkRail"),c=document.getElementById("tkChips");if(!rail||!c)return;
+  const kids=[...rail.children];const sig=kids.map(k=>k.dataset.tk).join("|");
+  if(c.dataset.sig!==sig){c.dataset.sig=sig;c.innerHTML=kids.map((k,j)=>{const t=k.querySelector(".tk-t"),ic=k.querySelector(".tk-ti");
+    const name=t?[...t.childNodes].filter(n=>!(n.nodeType===1&&n.classList.contains("tk-ts"))).map(n=>n.textContent).join("").trim():((k.querySelector("img.tk-logo")||{}).alt||"");
+    return `<button type="button" class="tk-chip" role="tab" data-tkj="${j}"><span class="tk-ci">${ic?ic.innerHTML:"👑"}</span><span>${esc(name)}</span></button>`}).join("")}
+  const i=Math.round(rail.scrollLeft/Math.max(1,(kids[0]||{}).offsetWidth+12||1));
+  c.querySelectorAll(".tk-chip").forEach((b,j)=>{const on=j===i;if(b.classList.contains("on")!==on){b.classList.toggle("on",on);b.setAttribute("aria-selected",on);
+    if(on&&!tkChipsDraw.tap)c.scrollTo({left:b.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:"smooth"})}})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-tkj]");if(!b)return;const rail=document.getElementById("tkRail"),c=document.getElementById("tkChips"),k=rail&&rail.children[+b.dataset.tkj];if(!k)return;
+  try{wTap("特集の枠："+b.textContent.trim())}catch(x){}
+  tkChipsDraw.tap=1;clearTimeout(tkChipsDraw.tt);tkChipsDraw.tt=setTimeout(()=>{tkChipsDraw.tap=0},900);
+  c.querySelectorAll(".tk-chip").forEach(x=>{x.classList.toggle("on",x===b)});c.scrollTo({left:b.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:"smooth"});
+  rail.scrollTo({left:k.offsetLeft-rail.offsetLeft-(rail.clientWidth-k.offsetWidth)/2,behavior:"smooth"})});
+document.addEventListener("scroll",e=>{if(e.target&&e.target.id==="tkRail"){cancelAnimationFrame(tkChipsDraw.r);tkChipsDraw.r=requestAnimationFrame(tkChipsDraw)}},true);
 document.addEventListener("scroll",e=>{if(e.target&&e.target.id==="tkRail"){cancelAnimationFrame(tkDots.r);tkDots.r=requestAnimationFrame(tkDots)}},true);
 /* タップで中身を画面いっぱいに（中の欄はそのまま動かすので、しぼりこみのボタンも使える） */
 function tkOpen(id){const sec=document.getElementById(id);if(!sec)return;
@@ -7967,7 +7990,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12221501" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12221511" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -7991,7 +8014,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12221501`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12221511`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9275,8 +9298,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12221501").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12221501").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12221511").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12221511").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
