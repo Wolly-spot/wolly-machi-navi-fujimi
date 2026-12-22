@@ -3211,6 +3211,18 @@ button.mm-fc{font:inherit;color:inherit;text-align:left;border:0;cursor:pointer}
 @keyframes mmBoing{0%{transform:none}30%{transform:scale(1.1,.9)}55%{transform:scale(.95,1.06) rotate(-2deg)}80%{transform:scale(1.02,.98)}100%{transform:none}}
 @keyframes mmFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @keyframes mmWiggle{0%,70%,100%{transform:rotate(0)}76%{transform:rotate(-2.5deg) scale(1.03)}84%{transform:rotate(2deg) scale(1.03)}92%{transform:rotate(-1deg)}}
+.mm-lg-bz .mm-sh{background:linear-gradient(105deg,transparent 18%,rgba(255,190,222,.45) 32%,rgba(255,255,255,.85) 44%,rgba(226,212,255,.6) 54%,rgba(190,230,255,.5) 64%,transparent 80%) -160% 0/260% 100% no-repeat!important;animation:mmPika 5.2s cubic-bezier(.45,0,.55,1) infinite 1s!important;mix-blend-mode:normal!important;opacity:.9}
+.mm-lg-bz::after{content:"";position:absolute;inset:-12% -8%;pointer-events:none;border-radius:40%;background:radial-gradient(closest-side,rgba(255,255,255,.75),rgba(255,200,230,.28) 50%,rgba(200,225,255,0) 78%);opacity:0;animation:mmPikaGlow 5.2s ease-in-out infinite 1s}
+.mm-lg-bz img{animation:mmFuwa 5s ease-in-out infinite!important}
+.mm-lg-bz:not(.mm-in){opacity:0;transform:translateY(8px)}
+.mm-lg-bz.mm-in{animation:mmFuwaIn 1.2s ease-out both!important}
+.mm-lg-bz.mm-boing{animation:none!important}
+@keyframes mmPika{0%{background-position:-160% 0}55%,100%{background-position:160% 0}}
+@keyframes mmPikaGlow{0%,20%{opacity:0}40%{opacity:.6}70%,100%{opacity:0}}
+@keyframes mmFuwa{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes mmFuwaIn{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mm-lg-bz .mm-sh,.mm-lg-bz::after,.mm-lg-bz img{animation:none!important;opacity:0}.mm-lg-bz img{opacity:1}}
+/*/bzpika*/
 @keyframes mmShine{0%{background-position:-160% 0}55%,100%{background-position:160% 0}}
 @media (prefers-reduced-motion:reduce){.mm-lg img,.mm-lg .mm-sh,.mm-lg.mm-in,.mm-lg.mm-boing{animation:none!important}.mm-lg:not(.mm-in){opacity:1;transform:none}}
 
@@ -3405,45 +3417,43 @@ body.tk-open{overflow:hidden}
 .rm-card:has(.tkp-babycar){width:100vw!important;max-width:100vw!important;border-radius:26px 26px 0 0!important}
 .tkp-babycar .mmp-pic{width:calc(100% + 32px)!important;margin:-18px -16px 14px!important;border-radius:0!important;box-shadow:none!important}
 .rm-card:has(.tkp-babycar) .rm-x{z-index:30!important;background:rgba(255,255,255,.92)!important;color:#5A4A78!important;box-shadow:0 4px 12px rgba(40,20,60,.25)!important}
-/* 12/22 特集ごとに似合う字体（まなさん：Mama's PickUp のように、ほかもおしゃれに）・色は特集ごとにばらばら（水色・赤・ターコイズ・金・紺・ピンク・むらさき） */
-.tk-c[data-tk="tk-suito"] .tk-t,#tk-suito .head h2 .tk-t,#tk-suito .head h2:not(.tk-tw):not(.mm-logo){font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif!important;font-weight:500!important;background:linear-gradient(100deg,#00A6E0,#2F7BFF);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(0,140,220,.45))}
-.tk-c[data-tk="tk-suito"] .tk-tw,#tk-suito .tk-tw{--tc:#1E8FE0!important}
-.tk-chip[data-tf="tk-suito"]>span:last-child{font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif;font-weight:500;background:linear-gradient(100deg,#00A6E0,#2F7BFF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="tk-suito"]{background:linear-gradient(100deg,#00A6E0,#2F7BFF)!important;box-shadow:0 4px 12px rgba(0,140,220,.35)!important}
-#tk-suito .tk-h3{font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif!important;font-weight:500!important;color:#1E8FE0!important}
-.tk-c[data-tk="feedDeadline"] .tk-t,#feedDeadline .head h2 .tk-t,#feedDeadline .head h2:not(.tk-tw):not(.mm-logo){font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;background:linear-gradient(100deg,#E8173E,#FF4F8B);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(232,23,62,.45))}
+/* 12/22 特集ごとに似合う字体（12/23 まなさん：細めのおしゃれな字体・色はうすめの黒。Mama's PickUp はロゴのまま） */
+.tk-c[data-tk="tk-babycar"] .tk-t,#tk-babycar .head h2 .tk-t,#tk-babycar .head h2:not(.tk-tw):not(.mm-logo){font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif!important;font-weight:300!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
+.tk-c[data-tk="tk-babycar"] .tk-tw,#tk-babycar .tk-tw{--tc:#E2509A!important}
+.tk-chip[data-tf="tk-babycar"]>span:last-child{font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif;font-weight:300;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="tk-babycar"]{background:color-mix(in srgb,#E2509A 14%,#fff)!important;border-color:color-mix(in srgb,#E2509A 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#E2509A 40%,transparent)!important;text-shadow:none!important}
+#tk-babycar .tk-h3{font-family:"Kiwi Maru","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="feedDeadline"] .tk-t,#feedDeadline .head h2 .tk-t,#feedDeadline .head h2:not(.tk-tw):not(.mm-logo){font-family:"Zen Kaku Gothic New","Zen Maru Gothic",sans-serif!important;font-weight:300!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
 .tk-c[data-tk="feedDeadline"] .tk-tw,#feedDeadline .tk-tw{--tc:#E8173E!important}
-.tk-chip[data-tf="feedDeadline"]>span:last-child{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;background:linear-gradient(100deg,#E8173E,#FF4F8B);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="feedDeadline"]{background:linear-gradient(100deg,#E8173E,#FF4F8B)!important;box-shadow:0 4px 12px rgba(232,23,62,.35)!important}
-#feedDeadline .tk-h3{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#E8173E!important}
-.tk-c[data-tk="feedEvents"] .tk-t,#feedEvents .head h2 .tk-t,#feedEvents .head h2:not(.tk-tw):not(.mm-logo){font-family:"Potta One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;background:linear-gradient(100deg,#0FA9A0,#2F8FE8);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(15,169,160,.45))}
+.tk-chip[data-tf="feedDeadline"]>span:last-child{font-family:"Zen Kaku Gothic New","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="feedDeadline"]{background:color-mix(in srgb,#E8173E 14%,#fff)!important;border-color:color-mix(in srgb,#E8173E 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#E8173E 40%,transparent)!important;text-shadow:none!important}
+#feedDeadline .tk-h3{font-family:"Zen Kaku Gothic New","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="feedEvents"] .tk-t,#feedEvents .head h2 .tk-t,#feedEvents .head h2:not(.tk-tw):not(.mm-logo){font-family:"Klee One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
 .tk-c[data-tk="feedEvents"] .tk-tw,#feedEvents .tk-tw{--tc:#12A39B!important}
-.tk-chip[data-tf="feedEvents"]>span:last-child{font-family:"Potta One","Zen Maru Gothic",sans-serif;font-weight:400;background:linear-gradient(100deg,#0FA9A0,#2F8FE8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="feedEvents"]{background:linear-gradient(100deg,#0FA9A0,#2F8FE8)!important;box-shadow:0 4px 12px rgba(15,169,160,.35)!important}
-#feedEvents .tk-h3{font-family:"Potta One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#12A39B!important}
-.tk-c[data-tk="feedShops"] .tk-t,#feedShops .head h2 .tk-t,#feedShops .head h2:not(.tk-tw):not(.mm-logo){font-family:"Kaisei Decol","Zen Maru Gothic",sans-serif!important;font-weight:700!important;background:linear-gradient(100deg,#C99200,#E8B400 60%,#F2C94C);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(190,140,0,.45))}
+.tk-chip[data-tf="feedEvents"]>span:last-child{font-family:"Klee One","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="feedEvents"]{background:color-mix(in srgb,#12A39B 14%,#fff)!important;border-color:color-mix(in srgb,#12A39B 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#12A39B 40%,transparent)!important;text-shadow:none!important}
+#feedEvents .tk-h3{font-family:"Klee One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="feedShops"] .tk-t,#feedShops .head h2 .tk-t,#feedShops .head h2:not(.tk-tw):not(.mm-logo){font-family:"Zen Old Mincho","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
 .tk-c[data-tk="feedShops"] .tk-tw,#feedShops .tk-tw{--tc:#C99200!important}
-.tk-chip[data-tf="feedShops"]>span:last-child{font-family:"Kaisei Decol","Zen Maru Gothic",sans-serif;font-weight:700;background:linear-gradient(100deg,#C99200,#E8B400 60%,#F2C94C);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="feedShops"]{background:linear-gradient(100deg,#C99200,#E8B400 60%,#F2C94C)!important;box-shadow:0 4px 12px rgba(190,140,0,.35)!important}
-#feedShops .tk-h3{font-family:"Kaisei Decol","Zen Maru Gothic",sans-serif!important;font-weight:700!important;color:#C99200!important}
-.tk-c[data-tk="tk-buzzer"] .tk-t,#tk-buzzer .head h2 .tk-t,#tk-buzzer .head h2:not(.tk-tw):not(.mm-logo){font-family:"Reggae One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;background:linear-gradient(100deg,#22229A,#4A4AE0);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(40,40,170,.45))}
+.tk-chip[data-tf="feedShops"]>span:last-child{font-family:"Zen Old Mincho","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="feedShops"]{background:color-mix(in srgb,#C99200 14%,#fff)!important;border-color:color-mix(in srgb,#C99200 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#C99200 40%,transparent)!important;text-shadow:none!important}
+#feedShops .tk-h3{font-family:"Zen Old Mincho","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="tk-buzzer"] .tk-t,#tk-buzzer .head h2 .tk-t,#tk-buzzer .head h2:not(.tk-tw):not(.mm-logo){font-family:"M PLUS 1","Zen Maru Gothic",sans-serif!important;font-weight:300!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
 .tk-c[data-tk="tk-buzzer"] .tk-tw,#tk-buzzer .tk-tw{--tc:#2B2BB0!important}
-.tk-chip[data-tf="tk-buzzer"]>span:last-child{font-family:"Reggae One","Zen Maru Gothic",sans-serif;font-weight:400;background:linear-gradient(100deg,#22229A,#4A4AE0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="tk-buzzer"]{background:linear-gradient(100deg,#22229A,#4A4AE0)!important;box-shadow:0 4px 12px rgba(40,40,170,.35)!important}
-#tk-buzzer .tk-h3{font-family:"Reggae One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#2B2BB0!important}
-.tk-c[data-tk="tk-bento"] .tk-t,#tk-bento .head h2 .tk-t,#tk-bento .head h2:not(.tk-tw):not(.mm-logo){font-family:"Yusei Magic","Zen Maru Gothic",sans-serif!important;font-weight:400!important;background:linear-gradient(100deg,#FF4F9A,#FF8FD0);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(255,79,154,.45))}
+.tk-chip[data-tf="tk-buzzer"]>span:last-child{font-family:"M PLUS 1","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="tk-buzzer"]{background:color-mix(in srgb,#2B2BB0 14%,#fff)!important;border-color:color-mix(in srgb,#2B2BB0 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#2B2BB0 40%,transparent)!important;text-shadow:none!important}
+#tk-buzzer .tk-h3{font-family:"M PLUS 1","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="tk-suito"] .tk-t,#tk-suito .head h2 .tk-t,#tk-suito .head h2:not(.tk-tw):not(.mm-logo){font-family:"Zen Maru Gothic","Zen Maru Gothic",sans-serif!important;font-weight:300!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
+.tk-c[data-tk="tk-suito"] .tk-tw,#tk-suito .tk-tw{--tc:#1E8FE0!important}
+.tk-chip[data-tf="tk-suito"]>span:last-child{font-family:"Zen Maru Gothic","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="tk-suito"]{background:color-mix(in srgb,#1E8FE0 14%,#fff)!important;border-color:color-mix(in srgb,#1E8FE0 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#1E8FE0 40%,transparent)!important;text-shadow:none!important}
+#tk-suito .tk-h3{font-family:"Zen Maru Gothic","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-c[data-tk="tk-bento"] .tk-t,#tk-bento .head h2 .tk-t,#tk-bento .head h2:not(.tk-tw):not(.mm-logo){font-family:"Yomogi","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important;-webkit-text-fill-color:#4A4A57;background:none!important;text-shadow:none!important;filter:none!important;letter-spacing:.05em;transform:none!important}
 .tk-c[data-tk="tk-bento"] .tk-tw,#tk-bento .tk-tw{--tc:#F04A95!important}
-.tk-chip[data-tf="tk-bento"]>span:last-child{font-family:"Yusei Magic","Zen Maru Gothic",sans-serif;font-weight:400;background:linear-gradient(100deg,#FF4F9A,#FF8FD0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="tk-bento"]{background:linear-gradient(100deg,#FF4F9A,#FF8FD0)!important;box-shadow:0 4px 12px rgba(255,79,154,.35)!important}
-#tk-bento .tk-h3{font-family:"Yusei Magic","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#F04A95!important}
-.tk-c[data-tk="tk-babycar"] .tk-t,#tk-babycar .head h2 .tk-t,#tk-babycar .head h2:not(.tk-tw):not(.mm-logo){font-family:"RocknRoll One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;background:linear-gradient(100deg,#7A4CFF,#C77DFF);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;filter:drop-shadow(1.1px 0 #33365A) drop-shadow(-1.1px 0 #33365A) drop-shadow(0 1.1px #33365A) drop-shadow(0 -1.1px #33365A) drop-shadow(2.2px 0 #fff) drop-shadow(-2.2px 0 #fff) drop-shadow(0 2.2px #fff) drop-shadow(0 -2.2px #fff) drop-shadow(0 4px 0 rgba(122,76,255,.45))}
-.tk-c[data-tk="tk-babycar"] .tk-tw,#tk-babycar .tk-tw{--tc:#7E55F0!important}
-.tk-chip[data-tf="tk-babycar"]>span:last-child{font-family:"RocknRoll One","Zen Maru Gothic",sans-serif;font-weight:400;background:linear-gradient(100deg,#7A4CFF,#C77DFF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.02em}
-.tk-chip.on[data-tf="tk-babycar"]{background:linear-gradient(100deg,#7A4CFF,#C77DFF)!important;box-shadow:0 4px 12px rgba(122,76,255,.35)!important}
-#tk-babycar .tk-h3{font-family:"RocknRoll One","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#7E55F0!important}
-.tk-chip.on>span:last-child{background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important}
-.tk-c[data-tk="feedEvents"] .tk-t,#feedEvents .head h2{letter-spacing:.04em}
-.tk-c[data-tk="feedDeadline"] .tk-t,#feedDeadline .head h2:not(.tk-tw){transform:skewX(-6deg);display:inline-block}
+.tk-chip[data-tf="tk-bento"]>span:last-child{font-family:"Yomogi","Zen Maru Gothic",sans-serif;font-weight:400;color:#4A4A57;-webkit-text-fill-color:#4A4A57;background:none;letter-spacing:.03em}
+.tk-chip.on[data-tf="tk-bento"]{background:color-mix(in srgb,#F04A95 14%,#fff)!important;border-color:color-mix(in srgb,#F04A95 45%,#fff)!important;box-shadow:0 4px 12px -4px color-mix(in srgb,#F04A95 40%,transparent)!important;text-shadow:none!important}
+#tk-bento .tk-h3{font-family:"Yomogi","Zen Maru Gothic",sans-serif!important;font-weight:400!important;color:#4A4A57!important}
+.tk-chip.on>span:last-child{-webkit-text-fill-color:#4A4A57!important;color:#4A4A57!important;text-shadow:none!important}
 /* /tk-fonts */
 .tk-gic{font-style:normal;font-size:44px;line-height:1;filter:drop-shadow(0 6px 8px rgba(120,80,200,.25))}.tk-nop{display:none}#tk-babycar .tk-it:not(:has(img)) .tk-ip{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:6px}#tk-babycar .tk-nop{display:block;font-size:11px;color:#7A6FA8}
 /* 水筒のカテゴリー（12/22） */
@@ -3755,7 +3765,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
       </section><!--/hcats-html-->
       <!--bz-html--><section class="block" id="feedBuzz" hidden>
         <div class="head"><div><!--mmlogo2--><h2 class="mm-logo"><span class="mm-lg mm-lg-bz"><img data-mmlogo="buzzpick.webp" alt="Buzz PickUp（いまバズってるもの）" width="270" height="82"><i class="mm-sh"></i></span></h2><span class="mm-sub">いまバズってるもの</span><!--/mmlogo2--></div></div>
-        <p class="sec-lead">SNSやニュースで話題・売り切れ・新発売で人気のもの。毎日ぜんぶ入れかえるよ。</p>
+        <p class="sec-lead" data-keep>SNSやニュースで話題・売り切れ・新発売で人気のもの。毎日更新して入れ替えるよ。</p>
         <div class="feedrow" id="bzRow"></div>
         <div class="stamp"><i></i><span id="bzStamp">毎日 ぜんぶ入れかえ</span></div>
       </section><!--/bz-html-->
@@ -3985,7 +3995,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12222224";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12230032";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6399,7 +6409,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12222224");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12230032");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7617,7 +7627,7 @@ function tkT(t){const m=String(t).match(/^(.*?)([（(].*[）)])$/);return m?tkBr
 function tkBr(t){return esc(t).replace(/(ランキング|くらべ|何ml|お店情報|お店$|締め切り|イベント)/g,"<wbr>$1").replace(/(、|の)(?!$)/g,"$1<wbr>")}
 function tkFont(){/* 題名だけ「Mochiy Pop One」（Google Fonts・OFL）。使う字だけ読む */
   const t=new Set();const add=x=>[...String(x||"")].forEach(c=>t.add(c));TK_SEC.forEach(a=>add(a[1]));(TK&&TK.list||[]).forEach(f=>{add(f.title);add(f.guide_t)});add("なるほどポイント売れている順0123456789位WOLLY特集");document.querySelectorAll("#tkPark .block .head h2").forEach(h=>add(h.textContent));
-  const href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Kiwi+Maru:wght@500&family=Dela+Gothic+One&family=Potta+One&family=Kaisei+Decol:wght@700&family=Reggae+One&family=Yusei+Magic&family=RocknRoll+One&display=swap&text="+encodeURIComponent([...t].filter(c=>c.trim()).sort().join(""));let l=document.getElementById("tkFontL");if(l&&l.href===href)return;if(!l){l=document.createElement("link");l.id="tkFontL";l.rel="stylesheet";document.head.appendChild(l)}l.href=href}
+  const href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Kiwi+Maru:wght@300&family=Zen+Kaku+Gothic+New:wght@300;400&family=Klee+One&family=Zen+Old+Mincho&family=M+PLUS+1:wght@300;400&family=Zen+Maru+Gothic:wght@300;400&family=Yomogi&display=swap&text="+encodeURIComponent([...t].filter(c=>c.trim()).sort().join(""));let l=document.getElementById("tkFontL");if(l&&l.href===href)return;if(!l){l=document.createElement("link");l.id="tkFontL";l.rel="stylesheet";document.head.appendChild(l)}l.href=href}
 function tkThumbs(sec,n){return [...sec.querySelectorAll(".fc,.tk-it")].slice(0,n).map(c=>{const im=c.querySelector("img");const t=(c.querySelector("b")||{}).textContent||"";const l=(c.querySelector(".flab,.mm-n,.dl-d")||{}).textContent||"";const ip=c.querySelector(".tk-ip");return {src:im&&im.getAttribute("src")||"",t:t.trim(),l:l.trim(),e:ip&&!im?ip.textContent.trim().slice(0,2):""}})}
 function tkCover(id,title,sub,bg,ic,n,extra){const sec=document.getElementById(id);if(!sec)return "";
   const th=tkThumbs(sec,n);if(!th.length&&!extra)return "";
@@ -7631,7 +7641,9 @@ function tkTidy(){/* 12/22 ホームの整理：Wolly限定クーポンはお店
 function tkInit(){try{tkTidy()}catch(e){}try{tkFont()}catch(e){}const rail=document.getElementById("tkRail");if(!rail)return;
   const park=document.getElementById("tkPark");
   const tks=(TK&&TK.list||[]).map(f=>tkCover("tk-"+f.id,f.title,f.sub||"",f.bg||"linear-gradient(150deg,#E8E4FF,#DDF3FF)",f.ic||"✨",4));const base=TK_SEC.map(a=>tkCover(...a));
-  const covers=[base[0],tks[0]||"",...base.slice(1),...tks.slice(1)].join("");/* Mama's PickUp → 水筒 → 締め切り・イベント・お店 → ほかの特集 */
+  const TK_ORD=["feedMama","tk-babycar","feedDeadline","feedEvents","feedShops","tk-buzzer","tk-suito","tk-bento"];/* 12/23 まなさんの順番 */
+  const all=[...TK_SEC.map((a,i)=>[a[0],base[i]]),...(TK&&TK.list||[]).map((f,i)=>["tk-"+f.id,tks[i]])];
+  const covers=all.sort((a,b)=>{const x=TK_ORD.indexOf(a[0]),y=TK_ORD.indexOf(b[0]);return (x<0?99:x)-(y<0?99:y)}).map(a=>a[1]).join("");
   const k=kqKey(covers);if(rail.dataset.k!==k){const sl=rail.scrollLeft;rail.innerHTML=covers;rail.dataset.k=k;rail.scrollLeft=sl;tkDots()}
   if(!tkMo&&park){tkMo=new MutationObserver(()=>{clearTimeout(tkMo.t);tkMo.t=setTimeout(tkInit,250)});tkMo.observe(park,{childList:true,subtree:true,attributes:true,attributeFilter:["src","hidden"]})}}
 function tkDots(){const rail=document.getElementById("tkRail"),d=document.getElementById("tkDots");if(!rail||!d)return;const n=rail.children.length;
@@ -8069,7 +8081,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12222224" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12230032" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8093,7 +8105,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12222224`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12230032`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9377,8 +9389,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12222224").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12222224").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12230032").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12230032").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
