@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:56:50+09:00",
+ "updatedAt": "2026-12-23T19:15:15+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -13,6 +13,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726686/image1.jpg",
    "date": "2026-12-23",
    "added": "2026-12-23T00:42:19+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3726507,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726507.html",
+   "title": "【期間限定】天平キムチ催事販売 白菜キムチは3年連続モンドセレクション金賞！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2027/1/2(土)～1/12(火)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726507/image1.png",
+   "date": "",
+   "added": "2026-12-23T19:15:15+09:00",
    "rank": 0
   },
   {
@@ -39,6 +52,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726450/image1.jpg",
    "date": "",
    "added": "2026-12-23T11:54:16+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3726414,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414.html",
+   "title": "【期間限定】毎日の美容と健康をサポートするFUJIMIプロテインの販売会・試飲会＆定期便ご案内会を開催！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2026/12/26(土)～12/27(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726414/image1.jpg",
+   "date": "",
+   "added": "2026-12-23T19:15:15+09:00",
    "rank": 0
   },
   {
