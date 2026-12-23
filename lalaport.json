@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:13:34+09:00",
+ "updatedAt": "2026-12-23T11:54:16+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -13,6 +13,44 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726686/image1.jpg",
    "date": "2026-12-23",
    "added": "2026-12-23T00:42:19+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3726461,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726461.html",
+   "title": "【ORIHICA】ビジネスシーンで着回し易いアイテムを最大70%OFF！特別価格でご用意！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2027/1/6(水)～1/19(火)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726461/image1.jpg",
+   "date": "",
+   "added": "2026-12-23T11:54:16+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3726450,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726450.html",
+   "title": "【期間限定】現代のライフスタイルに寄り添う自然の温もり「木の器」 ヨロズスクエア POP UP SHOP",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2026/12/26(土)～2027/1/7(木) ※1/1（元日）はお休み",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726450/image1.jpg",
+   "date": "",
+   "added": "2026-12-23T11:54:16+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3726356,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726356.html",
+   "title": "歳末セール",
+   "shop": "ORIHICA",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726356/image1.jpg",
+   "date": "2026-12-22",
+   "added": "2026-12-23T11:54:16+09:00",
    "rank": 0
   },
   {
@@ -1031,6 +1069,18 @@
   },
   {
    "kind": "shop",
+   "id": 3727038,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3727038.html",
+   "title": "【KATOJI Winter Exclusive Fair 2027】",
+   "shop": "KATOJI",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3727038/image1.jpg",
+   "date": "2026-12-23",
+   "added": "2026-12-23T11:54:16+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
    "id": 3720063,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720063.html",
    "title": "クリスマススペシャルプライス開催中！アウターまで今だけお得に♪",
@@ -1222,6 +1272,19 @@
    "date": "2026-12-21",
    "added": "2026-12-22T06:35:27+09:00",
    "rank": 1
+  },
+  {
+   "kind": "event",
+   "id": 3726431,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726431.html",
+   "title": "【島村楽器】ピアノインストラクター＆ドラムアドバイザーが贈る、年の瀬のスペシャルコンサート♪",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2026/12/27(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726431/image1.jpg",
+   "date": "",
+   "added": "2026-12-23T11:54:16+09:00",
+   "rank": 2
   },
   {
    "kind": "shop",
