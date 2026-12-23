@@ -1478,7 +1478,51 @@ body.spn-open{overflow:hidden}
 .mgo-t{margin:9px 0 0;font-size:12px;line-height:1.6;color:#6A5FA8;text-align:center}
 @media(max-width:359px){.mgo-s b{font-size:10.5px}.mgo-s i{font-size:19px}}
 /*/mpgr-css*/
-/*wguide-css*/
+/*howto-css*/
+.ht{margin:14px -4px 4px;padding:12px 10px 10px;border-radius:20px;background:linear-gradient(160deg,#FFF3FA,#F3F0FF 55%,#EEF8FF)}
+.ht-mon{display:block;object-fit:contain;mix-blend-mode:multiply;flex:0 0 auto}
+.ht-top{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.ht-top .ht-mon{width:64px;height:64px;animation:htFloat 3.2s ease-in-out infinite}
+@keyframes htFloat{50%{transform:translateY(-4px) rotate(-2deg)}}
+.ht-h{display:grid;gap:5px}.ht-h b{font-size:15.5px;color:#2C2866}
+.ht-bub{position:relative;justify-self:start;padding:5px 11px;border-radius:14px;background:#fff;font-size:12px;color:#5A5AEF;box-shadow:0 4px 12px -8px #7B3BFF}
+.ht-bub::before{content:"";position:absolute;left:-6px;top:50%;margin-top:-5px;border:5px solid transparent;border-right:7px solid #fff;border-left:0}
+.ht-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:10px}
+.ht-cat{display:grid;justify-items:center;gap:3px;padding:8px 4px 7px;border-radius:16px;border:1.5px solid color-mix(in srgb,var(--hc) 30%,#fff);background:#fff;font:inherit;color:#3a3352;cursor:pointer;transition:transform .2s}
+.ht-ce{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font-size:21px;background:color-mix(in srgb,var(--hc) 16%,#fff)}
+.ht-cat b{font-size:12px;font-weight:500;white-space:nowrap}
+.ht-cat.on{border-color:var(--hc);background:color-mix(in srgb,var(--hc) 10%,#fff);box-shadow:0 8px 16px -10px var(--hc);transform:translateY(-2px)}
+.ht-cat.on .ht-ce{background:linear-gradient(135deg,var(--hc),color-mix(in srgb,var(--hc) 55%,#fff));animation:htPop .5s ease}
+.ht-cat.on b{color:var(--hc)}
+@keyframes htPop{40%{transform:scale(1.18)}}
+.ht-box{border-radius:18px;padding:8px;background:#fff;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--hc) 30%,#fff)}
+.ht-say{display:flex;align-items:center;gap:4px;padding:2px 4px 8px}
+.ht-say .ht-mon{width:72px;height:72px;animation:htFloat 3.6s ease-in-out infinite}
+.ht-say p{position:relative;flex:1;margin:0;padding:8px 12px;border-radius:16px;background:color-mix(in srgb,var(--hc) 11%,#fff);display:grid;gap:2px}
+.ht-say p::before{content:"";position:absolute;left:-7px;top:50%;margin-top:-6px;border:6px solid transparent;border-right:8px solid color-mix(in srgb,var(--hc) 11%,#fff);border-left:0}
+.ht-say p b{font-size:13.5px;color:var(--hc)}.ht-say p span{font-size:12.5px;color:#3a3352;line-height:1.5}
+.ht-list{display:grid;gap:7px}
+.ht-it{border-radius:16px;background:color-mix(in srgb,var(--hc) 6%,#fff);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--hc) 20%,#fff);overflow:hidden}
+.ht-it summary{list-style:none;display:flex;align-items:center;gap:9px;padding:9px 11px;cursor:pointer}.ht-it summary::-webkit-details-marker{display:none}
+.ht-ic{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;font-size:19px;background:#fff;box-shadow:0 4px 10px -6px var(--hc),inset 0 0 0 1.5px color-mix(in srgb,var(--hc) 25%,#fff)}
+.ht-it summary b{flex:1;font-size:13.5px;font-weight:500;color:#2C2866}
+.ht-it summary small{flex:0 0 auto;font-size:9.5px;color:var(--hc);padding:1px 7px;border-radius:999px;background:#fff}
+.ht-it summary i{font-style:normal;color:var(--hc);font-size:17px;transition:transform .25s}.ht-it[open] summary i{transform:rotate(90deg)}
+.ht-st{list-style:none;margin:0;padding:2px 10px 4px;display:grid;gap:6px;position:relative}
+.ht-st::before{content:"";position:absolute;left:22px;top:12px;bottom:16px;width:2px;border-radius:2px;background:repeating-linear-gradient(color-mix(in srgb,var(--hc) 40%,#fff) 0 4px,transparent 4px 8px)}
+.ht-st li{position:relative;display:grid;grid-template-columns:26px 32px 1fr;align-items:center;gap:6px;padding:7px 9px 7px 0;border-radius:13px;background:#fff;opacity:0;transform:translateY(6px)}
+.ht-it[open] .ht-st li{animation:htIn .4s ease forwards;animation-delay:calc(var(--k)*.12s)}
+@keyframes htIn{to{opacity:1;transform:none}}
+.ht-st em{position:relative;z-index:1;display:grid;place-items:center;width:24px;height:24px;margin-left:1px;border-radius:50%;font-style:normal;font-size:12px;color:#fff;background:var(--hc);box-shadow:0 0 0 3px #fff}
+.ht-se{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;font-size:18px;background:color-mix(in srgb,var(--hc) 10%,#fff)}
+.ht-it[open] .ht-st li:first-child .ht-se{animation:htTap 1.8s ease-in-out .6s infinite}
+@keyframes htTap{0%,60%,100%{transform:none}70%{transform:translateY(3px) scale(.9)}80%{transform:none}}
+.ht-sx{font-size:12.5px;line-height:1.55;color:#3a3352}
+.ht-go{display:block;margin:6px 10px 11px auto;padding:8px 18px;border:0;border-radius:999px;font:inherit;font-size:13px;color:#fff;cursor:pointer;background:linear-gradient(100deg,var(--hc),color-mix(in srgb,var(--hc) 55%,#7B3BFF));box-shadow:0 6px 14px -8px var(--hc)}
+.ht-flash{animation:htFlash 1s ease 2}@keyframes htFlash{50%{box-shadow:0 0 0 4px #FF5FA266,0 0 22px #B977FF88}}
+@media (prefers-reduced-motion:reduce){.ht-it[open] .ht-st li{animation:none;opacity:1;transform:none}.ht-mon,.ht-it[open] .ht-st li:first-child .ht-se,.ht-cat.on .ht-ce{animation:none!important}}
+@media (max-width:359px){.ht-sx{font-size:12px}.ht-st li{grid-template-columns:24px 28px 1fr}.ht-se{width:28px;height:28px;font-size:16px}.ht-say .ht-mon{width:60px;height:60px}.ht-cat b{font-size:11px}}
+/*/howto-css*//*wguide-css*/
 .wg{margin:4px 0 12px;border-radius:20px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#7B3BFF,#0094FF,#00C8E8) border-box;border:1.5px solid transparent;box-shadow:0 12px 26px -22px #7B3BFF;overflow:hidden}
 .wg-h{display:flex;align-items:center;gap:10px;width:100%;padding:8px 12px;border:0;background:none;font:inherit;text-align:left;cursor:pointer;color:#2C2866}
 .wg-ic svg{width:30px;height:30px}.wg-ht{flex:1;display:grid}.wg-ht b{font-size:13px}.wg-ht small{font-size:10.5px;color:#7A7396;font-weight:700}
@@ -4017,7 +4061,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*vcheck*/(function(){var V="12231153";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12231334";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6432,7 +6476,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12231153");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12231334");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -8129,7 +8173,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12231153" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12231334" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8153,7 +8197,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12231153`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12231334`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -8577,7 +8621,29 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-wa]");if(b
   el.className="wg"+(open?" open":"");el.hidden=!open;const b=el.querySelector(".wg-b");if(b&&!b.querySelector(".wg-close"))b.insertAdjacentHTML("beforeend",'<button type="button" class="wg-close" data-wgt>とじる ▴</button>');
   document.querySelectorAll(".hl-wg").forEach(x=>x.setAttribute("aria-expanded",open?"true":"false"))};
  document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest(".hl-wg"))setTimeout(()=>{const el=$("#wGuide");if(el&&!el.hidden){try{wTap("Wolly街ナビってなに？：ひらいた")}catch(x){}}},0)});}
-/*/hlchip-js*//*thfocus-js*/
+/*/hlchip-js*//*howto-js*/
+/* ── Wolly街ナビの使い方（カテゴリーごと） ── */
+const HT=[["🌱", "はじめに", "#FF5FA2", [["📝", "マイページに登録する", [["👇", "下のバーの「マイページ」を押す"], ["🏠", "区と町名を入れる（家から近い順がわかるよ）"], ["🎂", "お子さんの生まれた年月を入れる"], ["✅", "「保存する」を押したら、できあがり"]], "#mypage"], ["🔠", "文字を大きくする", [["👇", "「マイページ」を押す"], ["🔍", "「文字の大きさ」で、大きめ・とても大きくをえらぶ"]], "#mypage"]], ["pencil", "まずはマイページから！すぐおわるよ"]], ["☀️", "毎日みる", "#1FB2E8", [["🌤️", "天気・ゴミ・電車を見る", [["👆", "ホームのいちばん上の小さな帯を押す"], ["🕐", "1時間ごとの天気と気温を、横にスライドして見る"], ["🗑️", "ゴミの日・電車・お知らせも、ここでわかるよ"]], "scroll:#kesaCard"], ["🗑️", "ゴミの日を入れる", [["🏠", "マイページに町名を入れると、自動で入るよ"], ["👆", "ちがうときは、ゴミの行を押して曜日をえらぶ"]], "#gomi"], ["📅", "スケジュールに予定を書く", [["👆", "上の「📅 スケジュール」を押す"], ["📆", "カレンダーの日にちを押す"], ["✏️", "「この日に予定を書く」で、なにを・だれの・何時を入れる"], ["🔔", "決めた日の前から、お知らせに出るよ"]], "#sched"], ["🔔", "Wollyからのお知らせを見る", [["🎂", "お子さんの年齢に合わせて、自動で届くよ"], ["👆", "お知らせを押すと、くわしく見られる"], ["✓", "読んだら「わかった」を押すと、次のお知らせが前に出るよ"]], "scroll:#kesaCard"]], ["cal", "朝いちばんに見ると、べんりだよ"]], ["🔍", "さがす", "#5A5AEF", [["🗂️", "カテゴリー一覧からさがす", [["👆", "ホームの「カテゴリーから探す」を押す"], ["🎨", "上の色のボタンで、時期（妊娠〜高校）をえらぶ"], ["⭕", "丸を押すと、何がわかるかの説明が出る"], ["➡️", "「ひらく」で、そのページへ"]], "#cats-all"], ["⌨️", "ことばでさがす", [["👇", "下のバーの「さがす」を押す"], ["✏️", "「熱」「預けたい」「〇〇保育園」など、ことばを入れる"], ["👆", "出てきた候補を押すと、そこへ行けるよ"]], "#search"], ["🎤", "声で電話をさがす", [["👆", "上のマイクのボタンを押す"], ["🎙️", "キーボードの🎤を押して、行き先を話す（名前の一部だけでもOK）"], ["📞", "いちばん合う電話が大きく出るので、「発信する」を押す"]], "voice"], ["🗺️", "近くの病院・公園をさがす", [["👇", "下のバーのまん中「家の近くで探す」を押す"], ["🏥", "小児科・歯医者・公園など、ジャンルをえらぶ"], ["📍", "近い順に地図とリストが出る（「いまいる場所」も使えるよ）"], ["👆", "施設を押すと、時間・電話・道順がわかるよ"]], "#near"]], ["globe", "さがし方は4つあるよ"]], ["🚑", "こまったとき", "#E5508C", [["🌡️", "子どもが急に熱を出したら", [["👆", "上のピンクの「子どもの急病」を押す"], ["📞", "電話の相談（#8000 など）に、そのままかけられる"], ["🏥", "夜・休日にあいている急患診療所もわかるよ"]], "sos"], ["🛡️", "いま流行っている病気を見る", [["👇", "下のバーの「あんしん」を押す"], ["🦠", "「いま流行っている病気」を押す"], ["📊", "住んでいる地域で多い病気と、先週とのくらべがわかるよ"]], "#anshin"]], ["phone", "あわてなくて大丈夫。ここを見てね"]], ["🎈", "あそぶ・まなぶ", "#B977FF", [["🎹", "習い事をさがす", [["👆", "カテゴリー一覧の「習い事」から、習い事をえらぶ"], ["🗾", "区をえらぶと、その区の教室が出るよ"], ["👆", "教室を押すと、家からの時間・ホームページがわかる"]], "#th-lesson"], ["🌳", "週末のおでかけ先をさがす", [["👆", "上の「🌳 週末どこ行く」を押す"], ["🚗", "お子さんの年齢に合う場所が、車で近い順に出るよ"]], "view:weekend"], ["🛍️", "モールのイベント・セールを見る", [["👆", "ホームの「モール全特集」を押す"], ["♡", "よく行くモールは♡でフォローすると、ホームに出るよ"]], "view:mall"], ["✨", "特集・PickUp を見る", [["👆", "ホームの特集の名前（水筒・お弁当箱など）を押す"], ["👉", "表紙を横にスライドして、ほかの特集へ"], ["🛒", "商品を押すと、なんで売れた？・どこで・いくらがわかるよ"]], "scroll:#tkChips"]], ["blocks", "週末のおでかけや、習い事さがしに！"]], ["📏", "成長の記録", "#3D8BFF", [["📏", "すくすくメモ（身長・体重）", [["👇", "「マイページ」を押す"], ["✏️", "お子さんの身長・体重を入れて「記録する」"], ["📈", "いまのめやすが自動で出て、はかり直しの時期にお知らせが届くよ"]], "#mypage"]], ["up", "はかったら、記録してね"]]];
+const HT_HEAD=["tap", "やりたいことを えらんでね！"];
+function htMon(k,w){return (typeof HK_CHARS!=="undefined"&&HK_CHARS[k])?`<img class="ht-mon" src="${HK_CHARS[k]}" alt="" loading="lazy" width="${w}" height="${w}">`:""}
+function htHtml(){const c=window._htCat||0,C=HT[c],m=C[4]||["",""];
+  return `<div class="ht"><div class="ht-top">${htMon(HT_HEAD[0],64)}<div class="ht-h"><b>📖 使い方ガイド</b><span class="ht-bub">${HT_HEAD[1]}</span></div></div>
+  <div class="ht-cats">${HT.map(([e,n,col],i)=>`<button type="button" class="ht-cat${i===c?" on":""}" data-htc="${i}" style="--hc:${col}"><span class="ht-ce">${e}</span><b>${n}</b></button>`).join("")}</div>
+  <div class="ht-box" style="--hc:${C[2]}"><div class="ht-say">${htMon(m[0],72)}<p><b>${C[0]} ${C[1]}</b><span>${m[1]}</span></p></div>
+  <div class="ht-list">${C[3].map(([e,t,st,go],j)=>`<details class="ht-it"${window._htOpen===c+"-"+j?" open":""} data-hti="${c}-${j}"><summary><span class="ht-ic">${e}</span><b>${esc(t)}</b><small>${st.length}ステップ</small><i>›</i></summary>
+   <ol class="ht-st">${st.map(([se,sx],k)=>`<li style="--k:${k}"><em>${k+1}</em><span class="ht-se">${se}</span><span class="ht-sx">${esc(sx)}</span></li>`).join("")}</ol>
+   <button type="button" class="ht-go" data-htgo="${esc(go)}">✨ やってみる ›</button></details>`).join("")}</div></div></div>`}
+{const _rg2=renderGuide;renderGuide=function(){_rg2();const b=document.querySelector("#wGuide .wg-b");if(!b)return;const old=b.querySelector(".ht");const h=htHtml();
+  if(old)old.outerHTML=h;else{const cl=b.querySelector(".wg-close");cl?cl.insertAdjacentHTML("beforebegin",h):b.insertAdjacentHTML("beforeend",h)}}}
+document.addEventListener("click",e=>{const c=e.target.closest("[data-htc]");if(c){window._htCat=+c.dataset.htc;window._htOpen=null;const b=document.querySelector("#wGuide .ht");if(b)b.outerHTML=htHtml();try{wTap("使い方ガイド：カテゴリー "+HT[window._htCat][1])}catch(x){}return}
+  const g=e.target.closest("[data-htgo]");if(!g)return;e.preventDefault();const to=g.dataset.htgo;try{wTap("使い方ガイド：やってみる "+(g.closest(".ht-it").querySelector("b").textContent))}catch(x){}
+  if(to.startsWith("scroll:")){const t=document.querySelector(to.slice(7));if(t){const y=t.getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:"smooth"});t.classList.add("ht-flash");setTimeout(()=>t.classList.remove("ht-flash"),2200)}return}
+  if(to==="voice"){try{window.openVoiceTel()}catch(x){}return}
+  if(to==="sos"){const s=document.querySelector(".sosbtn");if(s)s.click();return}
+  if(to.startsWith("view:")){openViewer(to.slice(5),g.closest(".ht-it").querySelector("b").textContent);return}
+  location.hash=to.slice(1)});
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("ht-it")&&d.open){window._htOpen=d.dataset.hti;document.querySelectorAll("#wGuide .ht-it[open]").forEach(x=>{if(x!==d)x.open=false})}},true);
+/*/howto-js*//*thfocus-js*/
 /* テーマページの横スライドで、そのカードまでするっと動かして光らせる（#go-kyukan など） */
 function thFocusCard(href,tries){tries=tries||0;
   const sh=document.getElementById("sheet"),c=sh&&sh.classList.contains("on")&&document.querySelector('#sheetBody a.tc[href="'+href+'"]');
@@ -9437,8 +9503,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12231153").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12231153").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12231334").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12231334").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
