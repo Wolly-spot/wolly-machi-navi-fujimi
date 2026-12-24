@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:20:00+09:00",
+ "updatedAt": "2026-12-25T08:30:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -237,18 +237,6 @@
    "added": "2026-12-18T08:20:00+09:00"
   },
   {
-   "id": "s-cafe-materia",
-   "kind": "open",
-   "title": "西みずほ台に「cafe MATERIA」12/8プレオープン",
-   "desc": "みずほ台駅から歩いて5分くらい。12月は決まった日に開くよ。",
-   "date": "2026-12-08",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/05/cafemateria/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/B5E2DB6E-AC2B-4DCD-94EE-3E43CC5D0278.jpeg",
-   "ai": false,
-   "added": "2026-12-05T08:20:00+09:00"
-  },
-  {
    "id": "s-avail-vivamall-oi",
    "kind": "open",
    "title": "ビバモール埼玉大井に「アベイル」12/16",
@@ -369,18 +357,6 @@
    "added": "2026-12-21T19:30:00+09:00"
   },
   {
-   "id": "s-mugitoro-kuranosuke-kyugyo",
-   "kind": "info",
-   "title": "川越街道の「むぎとろ」「蔵之介」はまだお休み",
-   "desc": "どちらも再開の時期は未定だよ。蔵之介は大井店が開いているよ。",
-   "date": "2026-12-21",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/21/mugitorokuranosuke/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4121.jpeg",
-   "ai": false,
-   "added": "2026-12-22T19:20:00+09:00"
-  },
-  {
    "id": "s-lalaport-kinoutsuwa-popup",
    "kind": "event",
    "title": "ららぽーと富士見に「木の器」のPOP UP（12/26〜）",
@@ -415,6 +391,30 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4544.jpeg",
    "ai": false,
    "added": "2026-12-24T19:20:00+09:00"
+  },
+  {
+   "id": "s-furukawa-mizuhodai-open",
+   "kind": "open",
+   "title": "みずほ台に「創作和食ふるかわ」1/9オープン予定",
+   "desc": "みずほ台に和食のお店ができるよ。新しいお店をチェックしてね。",
+   "date": "2027-01-09",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/25/mizuhodai-5/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4365.jpeg",
+   "ai": false,
+   "added": "2026-12-25T08:30:00+09:00"
+  },
+  {
+   "id": "s-lalaport-tenpyo-kimchi",
+   "kind": "event",
+   "title": "ららぽーと富士見に天平キムチ（1/2〜12）",
+   "desc": "1Fカルディ前でキムチの期間限定販売だよ。お正月のごはんにどうぞ。",
+   "date": "2027-01-02",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726507.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726507/image1.png",
+   "ai": false,
+   "added": "2026-12-25T08:30:00+09:00"
   }
  ],
  "news": [
@@ -562,19 +562,6 @@
    "added": "2026-12-21T08:30:00+09:00"
   },
   {
-   "id": "n-miyoshi-cfci-2026",
-   "kind": "kosodate",
-   "title": "三芳町がユニセフの子どもにやさしいまちに",
-   "desc": "県内ではじめて、ユニセフ日本型CFCIの実践自治体に承認されたよ。",
-   "date": "2026-12-14",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/info/2026-miyoshi-CFCI.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-cfci-2026.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
    "id": "n-fujimino-jinken-kouen-0206",
    "kind": "mama",
    "title": "木山裕策さんの講演会（2/6）無料",
@@ -599,6 +586,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-24T09:50:00+09:00"
+  },
+  {
+   "id": "n-miyoshi-squeeze-chui",
+   "kind": "safety",
+   "title": "スクイーズのおもちゃの事故に注意",
+   "desc": "レンジで温めない・口に入れない。小さい子の手の届かない所に置いてね。",
+   "date": "2026-12-24",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/life/soudan/squeeze.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-squeeze-chui.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-25T08:30:00+09:00"
   }
  ]
 }
