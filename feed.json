@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T19:15:00+09:00",
+ "updatedAt": "2026-12-24T09:50:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -298,18 +298,6 @@
    "added": "2026-12-10T08:50:00+09:00"
   },
   {
-   "id": "s-lalaport-lindt-popup",
-   "kind": "event",
-   "title": "ららぽーと富士見にリンツのPOP UP（〜12/25）",
-   "desc": "1F無印良品の前だよ。好きな味を選べる量り売りもあるよ。",
-   "date": "2026-12-25",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872/image1.jpg",
-   "ai": false,
-   "added": "2026-12-10T19:20:00+09:00"
-  },
-  {
    "id": "s-lalaport-thanks-sale",
    "kind": "coupon",
    "title": "ららぽーと富士見でサンクスセール（〜1/11）",
@@ -428,6 +416,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726450/image1.jpg",
    "ai": false,
    "added": "2026-12-23T19:15:00+09:00"
+  },
+  {
+   "id": "s-lalaport-fujimi-protein",
+   "kind": "event",
+   "title": "ららぽーと富士見でFUJIMIプロテインの試飲会（12/26・27）",
+   "desc": "地元の名前のプロテインを試せるよ。お買いものついでにのぞいてみてね。",
+   "date": "2026-12-26",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414/image1.jpg",
+   "ai": false,
+   "added": "2026-12-24T09:50:00+09:00"
   }
  ],
  "news": [
@@ -523,19 +523,6 @@
    "added": "2026-12-16T19:20:00+09:00"
   },
   {
-   "id": "n-fujimi-junkanbus-akutenkou",
-   "kind": "safety",
-   "title": "悪天候のときの市内循環バス",
-   "desc": "天気が悪い日の循環バスの運行について、出かける前に見てね",
-   "date": "2026-12-18",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/toshi0120231002.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-junkanbus-akutenkou.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-19T08:14:07+09:00"
-  },
-  {
    "id": "n-miyoshi-gomi-nenmatsu",
    "kind": "mama",
    "title": "三芳町 年末年始のごみの日",
@@ -595,8 +582,8 @@
    "date": "2026-12-14",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/info/2026-miyoshi-CFCI.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-cfci-2026.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-21T19:30:00+09:00"
   },
@@ -612,6 +599,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-22T19:20:00+09:00"
+  },
+  {
+   "id": "n-fujimi-gomi-nenmatsu",
+   "kind": "mama",
+   "title": "富士見市 年末年始のごみの日",
+   "desc": "12/31〜1/3は収集なしだよ。年内さいごの日は地域でちがうので見てね。",
+   "date": "2026-12-31",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/24/post-66565/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/akjs96sIMG_5577_TP_V.jpg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-24T09:50:00+09:00"
   }
  ]
 }
