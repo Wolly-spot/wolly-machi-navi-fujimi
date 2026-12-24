@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:50:00+09:00",
+ "updatedAt": "2026-12-24T19:20:00+09:00",
  "events": [
   {
    "id": "e-miyoshi-nyugaku-r9",
@@ -13,19 +13,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
    "ai": true,
    "added": "2026-11-29T02:00:00+09:00"
-  },
-  {
-   "id": "e-aeon-xmas-concert-1224",
-   "kind": "mall",
-   "title": "イオンタウンでクリスマスコンサート（12/24）",
-   "desc": "イブの日にクリスマスの音楽を楽しめるよ。お買い物ついでにのぞいてみてね。",
-   "date": "2026-12-24",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=021960",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-aeon-xmas-concert-1224.jpg",
-   "ai": true,
-   "added": "2026-12-12T08:20:00+09:00"
   },
   {
    "id": "e-lalaport-illumination-2026",
@@ -370,18 +357,6 @@
    "added": "2026-12-19T08:14:07+09:00"
   },
   {
-   "id": "s-jomonkaishin-2026",
-   "kind": "info",
-   "title": "富士見のお米の地酒「縄文海進」発売",
-   "desc": "市内の酒店やJA直売所で限定3,300本だよ。大人の手みやげにどうぞ。",
-   "date": "2026-12-16",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/16/jyoumonkaishin/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4297.jpeg",
-   "ai": false,
-   "added": "2026-12-20T08:20:00+09:00"
-  },
-  {
    "id": "s-pecora-kitchencar-lalaport",
    "kind": "event",
    "title": "鶴瀬のPECORAがキッチンカーで出店（12/24〜31）",
@@ -428,6 +403,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414/image1.jpg",
    "ai": false,
    "added": "2026-12-24T09:50:00+09:00"
+  },
+  {
+   "id": "s-lalaport-shochinosuke-close",
+   "kind": "info",
+   "title": "ららぽーと富士見の「承知の助」1/11閉店",
+   "desc": "ららぽーと富士見のお店が1/11で閉店するよ。行くなら早めにね。",
+   "date": "2027-01-11",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/24/syouchinosuke/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4544.jpeg",
+   "ai": false,
+   "added": "2026-12-24T19:20:00+09:00"
   }
  ],
  "news": [
