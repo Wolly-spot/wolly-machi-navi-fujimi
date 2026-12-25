@@ -1,18 +1,43 @@
 {
- "updatedAt": "2026-12-25T08:16:04+09:00",
+ "updatedAt": "2026-12-25T23:26:46+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
   {
    "kind": "shop",
-   "id": 3729853,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3729853.html",
-   "title": "ハンズクラブアプリ会員様限定5％OFF",
-   "shop": "ハンズ",
+   "id": 3731469,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3731469.html",
+   "title": "年末限定！2足目50%OFFキャンペーン",
+   "shop": "クラークス",
    "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3729853/image1.jpg",
-   "date": "2026-12-24",
-   "added": "2026-12-25T06:36:35+09:00",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3731469/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3731218,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3731218.html",
+   "title": "毎年大人気の AZUL BY MOUSSY の福袋が今年も登場！！",
+   "shop": "AZUL BY MOUSSY",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3731218/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3729570,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570.html",
+   "title": "＜40分以内に席を譲ってくれた方に＞キャッシュレス決済限定 お買物・お食事券 500円分プレゼント！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2027/1/1(元日)～1/3(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3729570/image1.jpg",
+   "date": "",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 0
   },
   {
@@ -29,6 +54,18 @@
   },
   {
    "kind": "shop",
+   "id": 3728973,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728973.html",
+   "title": "ハンズクラブアプリ会員様限定5％OFF",
+   "shop": "ハンズ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728973/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3728960,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728960.html",
    "title": "今年一年の感謝を込めて「年末祭」を開催中です",
@@ -37,6 +74,54 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728960/image1.jpg",
    "date": "2026-12-24",
    "added": "2026-12-24T19:19:55+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3728834,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728834.html",
+   "title": "100周年 シェフ meets アート トリュフ アソートメント 6粒入",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728834/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3728831,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728831.html",
+   "title": "ゴディバ ニューイヤー コレクション アソートメント 9粒入",
+   "shop": "ゴディバ",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728831/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3728826,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728826.html",
+   "title": "ウィンター ベイクド アソートメント 18個入",
+   "shop": "ゴディバ",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728826/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3727721,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3727721.html",
+   "title": "贅沢105分ロングコースキャンペーン♪",
+   "shop": "トータルセラピー",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3727721/image1.jpg",
+   "date": "2026-12-23",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 0
   },
   {
@@ -117,18 +202,6 @@
   },
   {
    "kind": "shop",
-   "id": 3726356,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726356.html",
-   "title": "歳末セール",
-   "shop": "ORIHICA",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726356/image1.jpg",
-   "date": "2026-12-22",
-   "added": "2026-12-23T11:54:16+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3726176,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726176.html",
    "title": "冬の静電気、花粉対策にも！ キズや汚れに強い「JINS無敵コーティング」が10%OFF！",
@@ -137,6 +210,30 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726176/image1.jpg",
    "date": "2026-12-22",
    "added": "2026-12-22T09:33:19+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3725062,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725062.html",
+   "title": "1F北海道うまいもの館にて「白い恋人」を販売！",
+   "shop": "北海道うまいもの館",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725062/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3725052,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725052.html",
+   "title": "カウントダウンセール！",
+   "shop": "北海道うまいもの館",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725052/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 0
   },
   {
@@ -197,18 +294,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720961/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T06:37:02+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3720840,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720840.html",
-   "title": "12/26（土）発売！SAKURA Collection",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720840/image1.jpg",
-   "date": "2026-12-17",
-   "added": "2026-12-17T19:13:44+09:00",
    "rank": 0
   },
   {
@@ -382,19 +467,6 @@
    "rank": 0
   },
   {
-   "kind": "event",
-   "id": 3714836,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714836.html",
-   "title": "【期間限定】クリスマスを甘く彩る、B.Bee honeyのはちみつスイーツ",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/10(木)～12/25(金)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3714836/image1.png",
-   "date": "",
-   "added": "2026-12-10T19:15:22+09:00",
-   "rank": 0
-  },
-  {
    "kind": "shop",
    "id": 3714694,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714694.html",
@@ -432,55 +504,6 @@
   },
   {
    "kind": "shop",
-   "id": 3714221,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714221.html",
-   "title": "【今年のクリスマスは、HIPSHOPで“好き”を贈ろう。】",
-   "shop": "HIPSHOP",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714221/image1.jpg",
-   "date": "2026-12-09",
-   "added": "2026-12-10T19:15:22+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
-   "id": 3714142,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714142.html",
-   "title": "人気スイーツ＆特別販売が集結！「2026クリスマスマルシェ」開催！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/10(木)～12/30(水)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3714142/image1.jpg",
-   "date": "",
-   "added": "2026-12-10T19:15:22+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3713591,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713591.html",
-   "title": "ReD Holiday Canmpaign 2026",
-   "shop": "ReD",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713591/image1.jpg",
-   "date": "2026-12-10",
-   "added": "2026-12-10T10:27:56+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3713579,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713579.html",
-   "title": "一年分の、おつかれさまを。​ ReDから、心あたたまるギフトをご提案。",
-   "shop": "ReD",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713579/image1.jpg",
-   "date": "2026-12-10",
-   "added": "2026-12-10T10:27:56+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3712530,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712530.html",
    "title": "年末年始の憩いに、人気のお茶のセットを。",
@@ -505,6 +528,18 @@
   },
   {
    "kind": "shop",
+   "id": 3711477,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711477.html",
+   "title": "【期間限定】ガレット・デ・ロワ",
+   "shop": "ドンク",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3711477/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3711261,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711261.html",
    "title": "Apple Watchのホリデーキャンペーン開催！",
@@ -517,6 +552,18 @@
   },
   {
    "kind": "shop",
+   "id": 3711240,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711240.html",
+   "title": "【期間限定】新春人気パンフェア",
+   "shop": "ドンク",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3711240/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3709554,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709554.html",
    "title": "話題の「ブレインスリープ ピロー」お取り扱いスタート",
@@ -525,6 +572,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709554/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-04T12:18:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3709406,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
+   "title": "※～12/27まで【クリスマス特別企画】40周年を迎える大人気キャラクター「ぼのぼの」のショウケースが期間限定で登場！",
+   "shop": "",
+   "cat": "終了間近",
+   "period": "2026/12/18(金)～12/27(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3709406/image1.png",
+   "date": "",
+   "added": "2026-12-10T08:37:23+09:00",
    "rank": 0
   },
   {
@@ -738,18 +798,6 @@
   },
   {
    "kind": "shop",
-   "id": 3696697,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696697.html",
-   "title": "メダルクーポンのご紹介！",
-   "shop": "Afternoon Tea HOME & LIVING",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696697/image1.jpg",
-   "date": "2026-12-16",
-   "added": "2026-12-16T19:16:49+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3696112,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696112.html",
    "title": "閉店セール開催中✨",
@@ -758,18 +806,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696112/image1.jpg",
    "date": "2026-12-01",
    "added": "2026-12-01T09:49:21+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3695957,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3695957.html",
-   "title": "【期間限定】クリスマスフェア第2弾開催！",
-   "shop": "ドンク",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3695957/image1.jpg",
-   "date": "2026-11-30",
-   "added": "2026-12-01T03:08:52+09:00",
    "rank": 0
   },
   {
@@ -805,18 +841,6 @@
    "shop": "nana’s green tea",
    "cat": "限定",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3692746/image1.jpg",
-   "date": "2026-11-17",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3692742,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3692742.html",
-   "title": "♡ nana′s sweets ♡",
-   "shop": "nana’s green tea",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3692742/image1.jpg",
    "date": "2026-11-17",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
@@ -932,18 +956,6 @@
    "rank": 0
   },
   {
-   "kind": "shop",
-   "id": 3669155,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3669155.html",
-   "title": "【期間限定】クリスマスフェア",
-   "shop": "ドンク",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3669155/image1.jpg",
-   "date": "2026-10-31",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
    "kind": "event",
    "id": 3663140,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3663140.html",
@@ -965,18 +977,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3658633/image1.png",
    "date": "2026-10-10",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3655525,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3655525.html",
-   "title": "【新発売】全自動コーヒーマシン『コーヒークラッシュ』 発売記念キャンペーン開催中",
-   "shop": "ティファールストア",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3655525/image1.jpg",
-   "date": "2026-10-08",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
@@ -1119,18 +1119,6 @@
   },
   {
    "kind": "shop",
-   "id": 3720063,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720063.html",
-   "title": "クリスマススペシャルプライス開催中！アウターまで今だけお得に♪",
-   "shop": "PINK-latte",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720063/image1.jpg",
-   "date": "2026-12-16",
-   "added": "2026-12-16T19:16:49+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
    "id": 3712050,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712050.html",
    "title": "【nuna WINTER EXCLUSIVE FAIR 2027】",
@@ -1154,30 +1142,6 @@
    "rank": 1
   },
   {
-   "kind": "shop",
-   "id": 3700401,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3700401.html",
-   "title": "【2026/11/27(金)-12/25(金)】出産準備おまとめフェア",
-   "shop": "アカチャンホンポ",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3700401/image1.jpg",
-   "date": "2026-11-27",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3700354,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3700354.html",
-   "title": "【2026/11/27(金)-12/25(金)】出産準備フェア",
-   "shop": "アカチャンホンポ",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3700354/image1.jpg",
-   "date": "2026-11-27",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
    "kind": "info",
    "id": 3697982,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/info/3697982.html",
@@ -1186,30 +1150,6 @@
    "cat": "施設のお知らせ",
    "img": "",
    "date": "2026-11-25",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3695640,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3695640.html",
-   "title": "【2026/11/20(金)-12/25(金)】ハッピークリスマスコレクション",
-   "shop": "アカチャンホンポ",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3695640/image1.jpg",
-   "date": "2026-11-20",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
-   "id": 3688156,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3688156.html",
-   "title": "【今年のクリスマスギフトはピンクラテで決まり♡ お店で最高にカワイイを見つけよう！】",
-   "shop": "PINK-latte",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3688156/image1.jpg",
-   "date": "2026-11-20",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
   },
@@ -1312,6 +1252,19 @@
    "rank": 1
   },
   {
+   "kind": "event",
+   "id": 3729545,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545.html",
+   "title": "新春「2日間合計 1,000本引き抽選会」開催！",
+   "shop": "",
+   "cat": "その他イベント",
+   "period": "2027/1/2(土)～1/3(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3729545/image1.jpg",
+   "date": "",
+   "added": "2026-12-25T23:26:46+09:00",
+   "rank": 2
+  },
+  {
    "kind": "open",
    "id": 3729422,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/openrenewal/3729422.html",
@@ -1406,6 +1359,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725270/image1.jpg",
    "date": "2026-12-21",
    "added": "2026-12-21T11:34:05+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3725190,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725190.html",
+   "title": "♡Bridal Fair♡",
+   "shop": "bijou SOPHIA",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725190/image1.jpg",
+   "date": "2026-12-20",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 2
   },
   {
@@ -1638,19 +1603,6 @@
    "rank": 2
   },
   {
-   "kind": "event",
-   "id": 3714872,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872.html",
-   "title": "【クリスマス特別出店】「リンツ POP UP SHOP 」ららぽーと富士見クリスマスシーズンに初登場♪",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/10(木)～12/25(金)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3714872/image1.jpg",
-   "date": "",
-   "added": "2026-12-10T19:15:22+09:00",
-   "rank": 2
-  },
-  {
    "kind": "shop",
    "id": 3712509,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712509.html",
@@ -1660,6 +1612,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712509/image1.jpg",
    "date": "2026-12-07",
    "added": "2026-12-07T20:46:51+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3712257,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712257.html",
+   "title": "ブーツのメンテナンス承ります！",
+   "shop": "Ｒｉａｔ！",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3712257/image1.jpg",
+   "date": "2026-12-25",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 2
   },
   {
@@ -1711,19 +1675,6 @@
    "rank": 2
   },
   {
-   "kind": "event",
-   "id": 3711067,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3711067.html",
-   "title": "あなたを、そして誰かを笑顔にするGift、GranGift",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/11(金)～12/25(金)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3711067/image1.jpg",
-   "date": "",
-   "added": "2026-12-05T18:22:18+09:00",
-   "rank": 2
-  },
-  {
    "kind": "shop",
    "id": 3710717,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3710717.html",
@@ -1733,19 +1684,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3710717/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-04T19:14:03+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "event",
-   "id": 3709406,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
-   "title": "【クリスマス特別企画】「ぼのぼの」40周年！ ani☆Я・キャラトエと楽しむ冬のポップアップ",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/18(金)～12/27(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3709406/image1.png",
-   "date": "",
-   "added": "2026-12-10T08:37:23+09:00",
    "rank": 2
   },
   {
@@ -1891,6 +1829,19 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3704243/image1.jpg",
    "date": "2026-11-29",
    "added": "2026-12-01T09:49:21+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
+   "id": 3703939,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3703939.html",
+   "title": "【甘党男子】ミニライブ・特典会",
+   "shop": "",
+   "cat": "お知らせ",
+   "period": "2026/12/26(土)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3703939/image1.jpg",
+   "date": "",
+   "added": "2026-12-25T23:26:46+09:00",
    "rank": 2
   },
   {
@@ -2107,18 +2058,6 @@
    "cat": "おすすめ",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3665906/image1.jpg",
    "date": "2026-10-20",
-   "added": "2026-11-30T09:53:10+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3660939,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3660939.html",
-   "title": "ご好評につき延長決定！！〈期間限定！ブライダルリングご購入で“グラス”をプレゼント〉",
-   "shop": "ベリテ",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3660939/image1.jpg",
-   "date": "2026-10-14",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 2
   },

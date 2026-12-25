@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-25T08:30:00+09:00",
+ "updatedAt": "2026-12-25T22:55:00+09:00",
  "events": [
-  {
-   "id": "e-miyoshi-nyugaku-r9",
-   "kind": "deadline",
-   "title": "入学準備のお金の申しこみ 〆12/25",
-   "desc": "三芳町の令和9年度の新1年生。町の学校教育課へ。",
-   "date": "2026-12-25",
-   "area": "三芳町",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/mokuteki/gakko/shugaku-enjo.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-nyugaku-r9.jpg",
-   "ai": true,
-   "added": "2026-11-29T02:00:00+09:00"
-  },
   {
    "id": "e-lalaport-illumination-2026",
    "kind": "mall",
@@ -63,19 +50,6 @@
    "src": "イオンタウンふじみ野",
    "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_2.html",
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img2.jpg",
-   "ai": false,
-   "added": "2026-12-19T08:14:07+09:00"
-  },
-  {
-   "id": "e-aeon-xmas-coupon-1225",
-   "kind": "point",
-   "title": "クリスマスごちそうクーポン（〜12/25）",
-   "desc": "イオンタウンでクリスマスのごちそうがおトクになるクーポンだよ",
-   "date": "2026-12-19",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261218_2.html",
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261218/img2.jpg",
    "ai": false,
    "added": "2026-12-19T08:14:07+09:00"
   },
@@ -145,19 +119,6 @@
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
-   "id": "e-pippi-ookiku-1225",
-   "kind": "facility",
-   "title": "赤ちゃんの身長・体重はかろう（12/25）",
-   "desc": "子育て支援センターぴっぴの測定会だよ。予約なしで行けるよ。",
-   "date": "2026-12-25",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/shisetsu_asobiba/kosodateshien/kosodate-pippi_event/ookiku_nattakana.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-pippi-ookiku-1225.jpg",
-   "ai": true,
-   "added": "2026-12-21T08:30:00+09:00"
-  },
-  {
    "id": "e-nanbata-otoshidama-1226",
    "kind": "free",
    "title": "難波田城でお年玉袋づくり（12/26）",
@@ -184,19 +145,6 @@
    "added": "2026-12-21T08:30:00+09:00"
   },
   {
-   "id": "e-lalaport-doraemon-xmas-1225",
-   "kind": "kids",
-   "title": "ららぽーとでドラえもんのスタンプラリー（〜12/25）",
-   "desc": "館内3か所をまわるスタンプラリーとフォトスポットがあるよ。親子でどうぞ。",
-   "date": "2026-12-25",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3664751/image1.jpg",
-   "ai": false,
-   "added": "2026-12-21T19:30:00+09:00"
-  },
-  {
    "id": "e-tonarie-minikadomatsu-1226",
    "kind": "mall",
    "title": "トナリエでミニ門松づくり（12/26）",
@@ -221,6 +169,32 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726431/image1.jpg",
    "ai": false,
    "added": "2026-12-23T19:15:00+09:00"
+  },
+  {
+   "id": "e-asis-kawagoe-tezukuri",
+   "kind": "kids",
+   "title": "川越で親子の手作り体験（冬休み）",
+   "desc": "バルーンやブレスレットを作れるよ。予約してね（有料・12/30・31休み）",
+   "date": "2026-12-26",
+   "area": "川越市",
+   "src": "いこーよ",
+   "url": "https://iko-yo.net/facilities/187459/news/130133",
+   "img": "https://d2goguvysdoarq.cloudfront.net/system/facility_photos/photos/309207/normal.jpg?1782113716",
+   "ai": false,
+   "added": "2026-12-25T22:55:00+09:00"
+  },
+  {
+   "id": "e-lalaport-equallove-0108",
+   "kind": "point",
+   "title": "ららぽーと富士見で＝LOVEコラボ（1/8〜20）",
+   "desc": "2,000円のお買い物ごとにノベルティがもらえるよ",
+   "date": "2027-01-08",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702170.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702170/image1.jpg",
+   "ai": false,
+   "added": "2026-12-25T22:55:00+09:00"
   }
  ],
  "shops": [
@@ -445,19 +419,6 @@
    "added": "2026-11-29T08:30:00+09:00"
   },
   {
-   "id": "n-kodomo-seiboryoku-boshi",
-   "kind": "kosodate",
-   "important": false,
-   "title": "こども性暴力防止法 12/25スタート",
-   "desc": "保育園や塾などで子どもを守るしくみ。習い事えらびの目安にもなるよ。",
-   "date": "2026-12-25",
-   "src": "ふじみ野市",
-   "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kosodateshienka/kosodateshiengakari/17889.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kodomo-seiboryoku-boshi.jpg",
-   "ai": true,
-   "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
    "id": "n-miyoshi-madoguchi",
    "kind": "mama",
    "title": "三芳町役場の窓口時間が短くなるよ",
@@ -599,6 +560,19 @@
    "ai": true,
    "important": true,
    "added": "2026-12-25T08:30:00+09:00"
+  },
+  {
+   "id": "n-fujiminoeki-homedoor",
+   "kind": "mama",
+   "title": "ふじみ野駅にホームドアがつくよ",
+   "desc": "1・2番線は1/29、3・4番線は2/23から使いはじめる予定だよ",
+   "date": "2027-01-29",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/09/fujiminoekidoor/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4108.jpeg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-25T22:55:00+09:00"
   }
  ]
 }
