@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:55:00+09:00",
+ "updatedAt": "2026-12-26T08:40:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -195,6 +195,45 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702170/image1.jpg",
    "ai": false,
    "added": "2026-12-25T22:55:00+09:00"
+  },
+  {
+   "id": "e-fujimi-lib-ohanashi-0106",
+   "kind": "facility",
+   "title": "中央図書館の赤ちゃんおはなし会（1/6）",
+   "desc": "乳幼児向けの絵本や手遊びだよ。申込みなしで行けるよ。",
+   "date": "2027-01-06",
+   "area": "富士見市",
+   "src": "富士見市立図書館",
+   "url": "https://www.lib.fujimi.saitama.jp/ohanashi/?id=1656",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-lib-ohanashi-0106.jpg",
+   "ai": true,
+   "added": "2026-12-26T08:40:00+09:00"
+  },
+  {
+   "id": "e-fujimi-lib-kodomoeiga-0109",
+   "kind": "facility",
+   "title": "中央図書館のこども映画会（1/9）",
+   "desc": "「銭天堂」を上映するよ。申込みなしで直接行ってね。",
+   "date": "2027-01-09",
+   "area": "富士見市",
+   "src": "富士見市立図書館",
+   "url": "https://www.lib.fujimi.saitama.jp/movie/?id=1650",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-26T08:40:00+09:00"
+  },
+  {
+   "id": "e-miyoshi-ochibahaki-0116",
+   "kind": "free",
+   "title": "三芳で落ち葉掃き体験（1/16）〆1/12",
+   "desc": "伝統の農法を体験できるよ。無料・焼き芋もあるよ（数量限定）。",
+   "date": "2027-01-12",
+   "area": "三芳町",
+   "src": "三芳町",
+   "url": "https://www.town.saitama-miyoshi.lg.jp/work/nougyou/ochibahaki-270116.html",
+   "img": "",
+   "ai": false,
+   "added": "2026-12-26T08:40:00+09:00"
   }
  ],
  "shops": [
@@ -393,19 +432,6 @@
  ],
  "news": [
   {
-   "id": "n-fujimi-influenza-2026",
-   "kind": "safety",
-   "title": "インフルエンザ流行警報が出たよ",
-   "desc": "中学生以下に多いよ。手洗い・換気をして、具合が悪いときは休んでね。",
-   "date": "2026-12-10",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/kenko_fukushi_iryo/02kenkou/kansensho/2018-1108-1431-40.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-influenza-2026.jpg",
-   "ai": true,
-   "important": true,
-   "added": "2026-12-11T10:00:00+09:00"
-  },
-  {
    "id": "n-fujimino-gomi-nenmatsu",
    "kind": "mama",
    "important": false,
@@ -417,19 +443,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-gomi-nenmatsu.jpg",
    "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-miyoshi-madoguchi",
-   "kind": "mama",
-   "title": "三芳町役場の窓口時間が短くなるよ",
-   "desc": "2/1から9時〜16時半に。手続きは早めにね。",
-   "date": "2027-02-01",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/town/yakuba/261130_kaityoujikantansyuku.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-madoguchi.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-03T08:30:00+09:00"
   },
   {
    "id": "n-fujimino-nenmatsu-kyujitsu",
@@ -486,14 +499,14 @@
   {
    "id": "n-kouhatsu-jishin-chui-1219",
    "kind": "safety",
-   "title": "このあと1週間は大きな地震に注意",
-   "desc": "後発地震注意情報が出たよ。家具の固定や備えをいま見直してね。",
-   "date": "2026-12-19",
+   "title": "地震への特別な注意の期間が終わったよ",
+   "desc": "12/25で終わったよ。家の備えはこれからも続けてね。",
+   "date": "2026-12-25",
    "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/08bousai/kikikanri01202512.html",
+   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/08bousai/kikikanri0120251.html",
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kouhatsu-jishin-chui-1219.jpg",
    "ai": true,
-   "important": true,
+   "important": false,
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
@@ -573,6 +586,32 @@
    "ai": false,
    "important": false,
    "added": "2026-12-25T22:55:00+09:00"
+  },
+  {
+   "id": "n-mynaportal-leak-1225",
+   "kind": "safety",
+   "title": "マイナポータルの申請で情報がもれたかも",
+   "desc": "不正アクセスがあったよ。いま一部の電子申請が使えないので気をつけてね。",
+   "date": "2026-12-25",
+   "src": "ふじみ野市",
+   "url": "https://www.city.fujimino.saitama.jp/kinkyu/18028.html",
+   "img": "",
+   "ai": false,
+   "important": true,
+   "added": "2026-12-26T08:40:00+09:00"
+  },
+  {
+   "id": "n-nenmatsu-train-bus-2026",
+   "kind": "mama",
+   "title": "年末年始の電車・バスの運行",
+   "desc": "東上線は土休日ダイヤ、市内循環バスは12/29〜1/3お休みだよ。",
+   "date": "2026-12-29",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/26/trainbus/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4594.jpeg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-26T08:40:00+09:00"
   }
  ]
 }
