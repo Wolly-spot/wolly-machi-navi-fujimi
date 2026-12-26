@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T19:20:00+09:00",
+ "updatedAt": "2026-12-27T07:40:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -199,6 +199,18 @@
  ],
  "shops": [
   {
+   "id": "s-nenmatsu-eigyou-2026",
+   "kind": "info",
+   "title": "ららぽーと・イオンタウンなど年末年始の営業時間",
+   "desc": "大みそかは早じまいのお店が多いよ。トナリエは元日お休み。買い物前にチェックしてね。",
+   "date": "2026-12-31",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/27/shopping/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4541-e1798187977569.jpeg",
+   "ai": false,
+   "added": "2026-12-27T07:40:00+09:00"
+  },
+  {
    "id": "s-machouse-aeon-close",
    "kind": "info",
    "title": "イオンタウンふじみ野のマックハウス 1/17閉店",
@@ -319,18 +331,6 @@
    "added": "2026-12-23T19:15:00+09:00"
   },
   {
-   "id": "s-lalaport-fujimi-protein",
-   "kind": "event",
-   "title": "ららぽーと富士見でFUJIMIプロテインの試飲会（12/26・27）",
-   "desc": "地元の名前のプロテインを試せるよ。お買いものついでにのぞいてみてね。",
-   "date": "2026-12-26",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726414/image1.jpg",
-   "ai": false,
-   "added": "2026-12-24T09:50:00+09:00"
-  },
-  {
    "id": "s-lalaport-shochinosuke-close",
    "kind": "info",
    "title": "ららぽーと富士見の「承知の助」1/11閉店",
@@ -392,6 +392,19 @@
   }
  ],
  "news": [
+  {
+   "id": "n-nenmatsu-koukyoushisetsu-2026",
+   "kind": "mama",
+   "title": "富士見・ふじみ野の公共施設 年末年始のお休み",
+   "desc": "市役所は12/29〜1/3お休み。図書館は1/4まで休むよ。出かける前に見てね。",
+   "date": "2026-12-29",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/26/koukyoushisetsu/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/03/IMG_5129.jpeg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-27T07:40:00+09:00"
+  },
   {
    "id": "n-fujimino-gomi-nenmatsu",
    "kind": "mama",
@@ -471,19 +484,6 @@
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
-   "id": "n-fujimi-lib-nenmatsu",
-   "kind": "mama",
-   "title": "富士見市立図書館は12/28〜1/4お休み",
-   "desc": "年末年始はお休みだよ。本は早めに借りておいてね。",
-   "date": "2026-12-28",
-   "src": "富士見市立図書館",
-   "url": "https://www.lib.fujimi.saitama.jp/news2/?id=296",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-lib-nenmatsu.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-21T08:30:00+09:00"
-  },
-  {
    "id": "n-fujimino-jinken-kouen-0206",
    "kind": "mama",
    "title": "木山裕策さんの講演会（2/6）無料",
@@ -543,7 +543,7 @@
    "date": "2026-12-25",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/kinkyu/18028.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "important": true,
    "added": "2026-12-26T08:40:00+09:00"
