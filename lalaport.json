@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:36:29+09:00",
+ "updatedAt": "2026-12-26T10:34:30+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -202,6 +202,18 @@
   },
   {
    "kind": "shop",
+   "id": 3726359,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726359.html",
+   "title": "【1/31まで！】 ORIHICAクリアランスセール開催中！",
+   "shop": "ORIHICA",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726359/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T10:34:30+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3726176,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726176.html",
    "title": "冬の静電気、花粉対策にも！ キズや汚れに強い「JINS無敵コーティング」が10%OFF！",
@@ -246,6 +258,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724877/image1.jpg",
    "date": "2026-12-20",
    "added": "2026-12-20T23:20:23+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3724767,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3724767.html",
+   "title": "【ららぽーと限定】店内商品30％OFF",
+   "shop": "ZWILLING/STAUB",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724767/image1.png",
+   "date": "2026-12-26",
+   "added": "2026-12-26T10:34:30+09:00",
    "rank": 0
   },
   {
@@ -627,6 +651,18 @@
   },
   {
    "kind": "shop",
+   "id": 3707787,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707787.html",
+   "title": "2本目から20%OFF！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707787/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T10:34:30+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3707540,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707540.html",
    "title": "【1FメガネのOWNDAYS】2本以上の同時購入でフレームが“半額”! 今年最後の「みんなメガネ割」開催",
@@ -808,6 +844,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3691386/image1.jpg",
    "date": "",
    "added": "2026-12-05T18:22:18+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3690731,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3690731.html",
+   "title": "「Zoff｜LISA LARSON 福袋2027」数量限定で発売！",
+   "shop": "Zoff",
+   "cat": "福袋",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3690731/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T10:34:30+09:00",
    "rank": 0
   },
   {
@@ -1598,6 +1646,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3708190/image1.jpg",
    "date": "2026-12-02",
    "added": "2026-12-02T20:51:45+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3707979,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707979.html",
+   "title": "メンテナンス不要！Zoffのくもり止めレンズ",
+   "shop": "Zoff",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707979/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T10:34:30+09:00",
    "rank": 2
   },
   {

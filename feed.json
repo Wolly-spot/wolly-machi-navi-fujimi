@@ -231,8 +231,8 @@
    "area": "三芳町",
    "src": "三芳町",
    "url": "https://www.town.saitama-miyoshi.lg.jp/work/nougyou/ochibahaki-270116.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-ochibahaki-0116.jpg",
+   "ai": true,
    "added": "2026-12-26T08:40:00+09:00"
   }
  ],
