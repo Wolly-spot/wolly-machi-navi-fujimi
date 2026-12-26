@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-26T19:17:21+09:00",
+ "updatedAt": "2026-12-26T22:52:44+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3732129,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3732129.html",
+   "title": "2027福袋 店頭販売について",
+   "shop": "JINS",
+   "cat": "福袋",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732129/image1.png",
+   "date": "2026-12-26",
+   "added": "2026-12-26T22:52:44+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3731469,
@@ -1754,19 +1766,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3704243/image1.jpg",
    "date": "2026-11-29",
    "added": "2026-12-01T09:49:21+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "event",
-   "id": 3703939,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3703939.html",
-   "title": "【甘党男子】ミニライブ・特典会",
-   "shop": "",
-   "cat": "お知らせ",
-   "period": "2026/12/26(土)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3703939/image1.jpg",
-   "date": "",
-   "added": "2026-12-25T23:26:46+09:00",
    "rank": 2
   },
   {
