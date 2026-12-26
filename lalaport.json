@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:18:48+09:00",
+ "updatedAt": "2026-12-26T09:36:29+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -310,6 +310,18 @@
   },
   {
    "kind": "shop",
+   "id": 3720799,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720799.html",
+   "title": "12/26（土）発売！SAKURA Collection",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720799/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3720736,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3720736.html",
    "title": "WINTER SALE",
@@ -603,6 +615,18 @@
   },
   {
    "kind": "shop",
+   "id": 3707838,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707838.html",
+   "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707838/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3707540,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707540.html",
    "title": "【1FメガネのOWNDAYS】2本以上の同時購入でフレームが“半額”! 今年最後の「みんなメガネ割」開催",
@@ -726,6 +750,18 @@
   },
   {
    "kind": "shop",
+   "id": 3696706,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696706.html",
+   "title": "メダルクーポンのご紹介！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3696706/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3696112,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3696112.html",
    "title": "閉店セール開催中✨",
@@ -772,6 +808,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3691386/image1.jpg",
    "date": "",
    "added": "2026-12-05T18:22:18+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3690682,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3690682.html",
+   "title": "プレミアムハードレンズが期間限定で20%OFF！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3690682/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
    "rank": 0
   },
   {
@@ -995,6 +1043,42 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3727038/image1.jpg",
    "date": "2026-12-23",
    "added": "2026-12-23T11:54:16+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3727016,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3727016.html",
+   "title": "【2027/1/1(金・祝)-1/11(月・祝)】2027年 初売り",
+   "shop": "アカチャンホンポ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3727016/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3726936,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726936.html",
+   "title": "【2026/12/26(土)-2027/1/3(日)】出産準備おまとめフェア",
+   "shop": "アカチャンホンポ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726936/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3726895,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3726895.html",
+   "title": "【2026/12/26（土）-2027/1/3（日）】2027年 福袋",
+   "shop": "アカチャンホンポ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3726895/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-26T09:36:29+09:00",
    "rank": 1
   },
   {

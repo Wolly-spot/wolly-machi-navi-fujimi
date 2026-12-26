@@ -218,8 +218,8 @@
    "area": "富士見市",
    "src": "富士見市立図書館",
    "url": "https://www.lib.fujimi.saitama.jp/movie/?id=1650",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-lib-kodomoeiga-0109.jpg",
+   "ai": true,
    "added": "2026-12-26T08:40:00+09:00"
   },
   {
