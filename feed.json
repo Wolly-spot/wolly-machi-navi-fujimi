@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:40:00+09:00",
+ "updatedAt": "2026-12-26T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -28,19 +28,6 @@
    "added": "2026-12-13T19:15:00+09:00"
   },
   {
-   "id": "e-lalaport-cocacola-1226",
-   "kind": "mall",
-   "title": "名前入りコーラのラベル作り（12/26）",
-   "desc": "ららぽーと富士見で先着200本、予約なしだよ。抽選会もあるよ。",
-   "date": "2026-12-26",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844/image1.jpg",
-   "ai": false,
-   "added": "2026-12-18T19:13:39+09:00"
-  },
-  {
    "id": "e-aeon-mochitsuki-0101",
    "kind": "kids",
    "title": "お子さま餅つき大会（1/1）",
@@ -52,19 +39,6 @@
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img2.jpg",
    "ai": false,
    "added": "2026-12-19T08:14:07+09:00"
-  },
-  {
-   "id": "e-binuma-music-hanabi-1226",
-   "kind": "free",
-   "title": "びん沼でミュージック花火（12/26）無料",
-   "desc": "ステージやキッチンカーもあるよ。冬の花火を見に行ってみてね。",
-   "date": "2026-12-26",
-   "area": "富士見市",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/16/musichanabi2026/",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-music-hanabi.jpg",
-   "ai": true,
-   "added": "2026-12-19T19:12:33+09:00"
   },
   {
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img1.jpg",
@@ -119,19 +93,6 @@
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
-   "id": "e-nanbata-otoshidama-1226",
-   "kind": "free",
-   "title": "難波田城でお年玉袋づくり（12/26）",
-   "desc": "20分くらいの手づくり体験だよ。予約なし・原則無料。",
-   "date": "2026-12-26",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokotto-taiken.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-otoshidama-1226.jpg",
-   "ai": true,
-   "added": "2026-12-21T08:30:00+09:00"
-  },
-  {
    "id": "e-nanbata-shogatsukazari-1227",
    "kind": "kids",
    "title": "難波田城でミニ正月飾りづくり（12/27）",
@@ -143,19 +104,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-shogatsukazari-1227.jpg",
    "ai": true,
    "added": "2026-12-21T08:30:00+09:00"
-  },
-  {
-   "id": "e-tonarie-minikadomatsu-1226",
-   "kind": "mall",
-   "title": "トナリエでミニ門松づくり（12/26）",
-   "desc": "11時から先着100名、300円だよ。お正月の飾りを親子で作ってみてね。",
-   "date": "2026-12-26",
-   "area": "ふじみ野市",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/23/minikadomatsu/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4530.jpeg",
-   "ai": false,
-   "added": "2026-12-23T08:20:00+09:00"
   },
   {
    "id": "e-lalaport-shimamura-concert-1227",
@@ -234,33 +182,22 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-miyoshi-ochibahaki-0116.jpg",
    "ai": true,
    "added": "2026-12-26T08:40:00+09:00"
+  },
+  {
+   "id": "e-lalaport-shinshun-chusen-0102",
+   "kind": "mall",
+   "title": "ららぽーと富士見の新春抽選会（1/2・3）",
+   "desc": "ハズレなしの1,000本引きだよ。1回5,000円、小学生から参加できるよ。",
+   "date": "2027-01-02",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545/image1.jpg",
+   "ai": false,
+   "added": "2026-12-26T19:20:00+09:00"
   }
  ],
  "shops": [
-  {
-   "id": "s-lightup-tonarie-seiko",
-   "kind": "event",
-   "title": "トナリエふじみ野などの冬のライトアップ",
-   "desc": "通路の電球やトナカイがきれいだよ。教習所は外から見てね",
-   "date": "2026-12-18",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/18/light-up/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4221-1-e1797520463184.jpeg",
-   "ai": false,
-   "added": "2026-12-18T08:20:00+09:00"
-  },
-  {
-   "id": "s-avail-vivamall-oi",
-   "kind": "open",
-   "title": "ビバモール埼玉大井に「アベイル」12/16",
-   "desc": "服や雑貨のアベイルが12/16にオープンするよ。",
-   "date": "2026-12-16",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/07/avail-2/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/DSC_8669.jpg",
-   "ai": false,
-   "added": "2026-12-07T19:00:00+09:00"
-  },
   {
    "id": "s-machouse-aeon-close",
    "kind": "info",
@@ -428,6 +365,30 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726507/image1.png",
    "ai": false,
    "added": "2026-12-25T08:30:00+09:00"
+  },
+  {
+   "id": "s-araiseimen-toshikoshi-yasumi",
+   "kind": "info",
+   "title": "鶴瀬東の新井製麺所、今年の年越しそばはお休み",
+   "desc": "2026年は年越しそばの販売をお休みするんだって。予定してた人は気をつけてね。",
+   "date": "2026-12",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/26/araiseimenjyo-2/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4145.jpeg",
+   "ai": false,
+   "added": "2026-12-26T19:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-orihica-sale-0106",
+   "kind": "coupon",
+   "title": "ららぽーと富士見のORIHICAで最大70%OFF（1/6〜19）",
+   "desc": "スーツやシャツが特別価格になるよ。新年の準備にどうぞ。",
+   "date": "2027-01-06",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726461.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726461/image1.jpg",
+   "ai": false,
+   "added": "2026-12-26T19:20:00+09:00"
   }
  ],
  "news": [
@@ -495,19 +456,6 @@
    "ai": true,
    "important": false,
    "added": "2026-12-19T08:14:07+09:00"
-  },
-  {
-   "id": "n-kouhatsu-jishin-chui-1219",
-   "kind": "safety",
-   "title": "地震への特別な注意の期間が終わったよ",
-   "desc": "12/25で終わったよ。家の備えはこれからも続けてね。",
-   "date": "2026-12-25",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/08bousai/kikikanri0120251.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kouhatsu-jishin-chui-1219.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-20T23:25:00+09:00"
   },
   {
    "id": "n-miyoshi-mynumber-mail",
@@ -612,6 +560,19 @@
    "ai": false,
    "important": false,
    "added": "2026-12-26T08:40:00+09:00"
+  },
+  {
+   "id": "n-kodomo-seiboryoku-boushi-1225",
+   "kind": "kosodate",
+   "title": "こども性暴力防止法が始まったよ（12/25）",
+   "desc": "学校や保育所などで、子どもを守るしくみが始まったよ。",
+   "date": "2026-12-25",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/2017-1208-1547-97/k-seibouryokubousi.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-kodomo-seiboryoku-boushi-1225.jpg",
+   "ai": true,
+   "important": false,
+   "added": "2026-12-26T19:20:00+09:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:34:30+09:00",
+ "updatedAt": "2026-12-26T19:17:21+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1226,6 +1226,18 @@
    "rank": 1
   },
   {
+   "kind": "shop",
+   "id": 3730125,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3730125.html",
+   "title": "【ご入学・ご入社おめでとうございます！】 ORIHICAフレッシャーズ応援フェア開催中！",
+   "shop": "ORIHICA",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3730125/image1.png",
+   "date": "2026-12-25",
+   "added": "2026-12-26T19:17:21+09:00",
+   "rank": 2
+  },
+  {
    "kind": "event",
    "id": 3729545,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545.html",
@@ -1477,19 +1489,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3719683/image1.jpg",
    "date": "2026-12-18",
    "added": "2026-12-18T19:14:16+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "event",
-   "id": 3718844,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html",
-   "title": "コカ・コーラ ボトラーズジャパン Presents 歳末スペシャル大抽選会・コカ・コーラオリジナルラベルをつくろう！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/26(土)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3718844/image1.jpg",
-   "date": "",
-   "added": "2026-12-16T19:16:49+09:00",
    "rank": 2
   },
   {
