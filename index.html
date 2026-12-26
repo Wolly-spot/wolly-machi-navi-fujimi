@@ -4062,7 +4062,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
 </nav>
 
 <script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
-<script>/*vcheck*/(function(){var V="12262251";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12262257";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6477,7 +6477,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12262251");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12262257");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -8186,7 +8186,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12262251" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12262257" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8210,7 +8210,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12262251`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12262257`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9517,8 +9517,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12262251").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12262251").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12262257").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12262257").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
@@ -9847,6 +9847,33 @@ i.wx .wxr{width:2.1em;height:2.1em;vertical-align:-.5em}
 .wt[data-wxp].wt-rain .wt-fx::after{background:repeating-linear-gradient(100deg,transparent 0 17px,rgba(220,230,250,.16) 17px 18px,transparent 18px 31px)!important;background-size:100% 64px!important}
 .wt[data-wxp].wt-snow .wt-fx::before,.wt[data-wxp].wt-snow .wt-fx::after{display:none!important}
 .wxp-cr{position:absolute;right:10px;bottom:3px;z-index:3;font-size:8px;line-height:1.2;color:rgba(255,255,255,.78);text-shadow:0 1px 2px rgba(0,0,0,.55);text-decoration:none;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:auto}
+/*/wx-real-css*/</style><style>/*wx-real-css*/
+.wxr{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.26em;overflow:visible;pointer-events:none}
+.kq-wi{filter:none!important}
+.kq-wi .wxr{width:1.22em;height:1.22em;vertical-align:-.18em;filter:drop-shadow(0 6px 10px rgba(40,55,95,.22))}
+.kq-hi .wxr{width:1.55em;height:1.55em;vertical-align:-.3em}
+.km-i .wxr{width:1.4em;height:1.4em}
+i.wx .wxr{width:2.1em;height:2.1em;vertical-align:-.5em}
+.dh-wi .wxr,.bw-i .wxr{width:1.4em;height:1.4em}
+/* 背景の雲も、ふちがくっきりした丸ではなく、やわらかい本物の雲に */
+.wt-cloud .wt-fx i,.wt-rain .wt-fx i,.wt-snow .wt-fx i{
+ background:radial-gradient(ellipse 26% 48% at 30% 58%,rgba(255,255,255,.95) 0,rgba(255,255,255,.75) 35%,rgba(255,255,255,0) 72%),
+ radial-gradient(ellipse 32% 62% at 52% 44%,rgba(255,255,255,1) 0,rgba(250,252,255,.8) 38%,rgba(255,255,255,0) 74%),
+ radial-gradient(ellipse 24% 46% at 74% 60%,rgba(255,255,255,.9) 0,rgba(255,255,255,.65) 35%,rgba(255,255,255,0) 72%),
+ radial-gradient(ellipse 52% 30% at 50% 80%,rgba(170,182,204,.55) 0,rgba(170,182,204,0) 70%)!important;
+ filter:blur(7px)!important;opacity:.78}
+.wt-rain .wt-fx i{filter:blur(8px) brightness(.8)!important}
+.wb-night .wt-fx i{filter:blur(8px) brightness(.55)!important}
+.wt-cloud .wt-fx::before,.wt-rain .wt-fx::before,.wt-snow .wt-fx::before{filter:blur(9px)}
+.wt-cloud .wt-fx::before{background:radial-gradient(ellipse 28% 50% at 30% 60%,rgba(255,255,255,.9) 0,rgba(255,255,255,.55) 40%,rgba(255,255,255,0) 75%),radial-gradient(ellipse 34% 60% at 55% 42%,rgba(255,255,255,.95) 0,rgba(255,255,255,.6) 40%,rgba(255,255,255,0) 76%),radial-gradient(ellipse 26% 46% at 78% 62%,rgba(255,255,255,.85) 0,rgba(255,255,255,.5) 40%,rgba(255,255,255,0) 74%)!important;opacity:.55!important}
+.wb-night.wt-cloud .wt-fx::before{opacity:.28!important}
+
+/* 12/26 2回目：天気の背景を本物の空の写真に（ウィキメディア・コモンズ、自由に使える写真。写真の下に撮った人と条件） */
+.wt[data-wxp]::before{background:var(--wxp) center/cover no-repeat!important;opacity:1!important}
+.wt[data-wxp] .wt-fx i,.wt[data-wxp] .wt-fx svg,.wt[data-wxp]:not(.wt-rain):not(.wt-snow) .wt-fx::before,.wt[data-wxp]:not(.wt-rain):not(.wt-snow) .wt-fx::after{display:none!important}
+.wt[data-wxp].wt-rain .wt-fx::after{background:repeating-linear-gradient(100deg,transparent 0 17px,rgba(220,230,250,.16) 17px 18px,transparent 18px 31px)!important;background-size:100% 64px!important}
+.wt[data-wxp].wt-snow .wt-fx::before,.wt[data-wxp].wt-snow .wt-fx::after{display:none!important}
+.wxp-cr{position:absolute;right:10px;bottom:3px;z-index:3;font-size:8px;line-height:1.2;color:rgba(255,255,255,.78);text-shadow:0 1px 2px rgba(0,0,0,.55);text-decoration:none;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:auto}
 /*/wx-real-css*//*btnu-css*/
 /* とじる（×）：32px の小さい丸 */
 #sheetClose,#vClose,.rm-x,.spn-x,.hsp-x,.ky-x,.afp-x,.sch-x{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;padding:0!important;border:0!important;border-radius:50%!important;
@@ -9878,7 +9905,7 @@ function fix(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),L=[],n
   L.forEach(function(t){var h=t.nodeValue.replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]}).replace(RE,function(m,e){return pic(MAP[e],"天気")});var sp=document.createElement("span");sp.innerHTML=h;var f=document.createDocumentFragment();while(sp.firstChild)f.appendChild(sp.firstChild);t.parentNode.replaceChild(f,t)})}
 function run(){q=0;sprite();try{photos()}catch(e){}var E=document.querySelectorAll(SEL);for(var i=0;i<E.length;i++){RE.lastIndex=0;if(RE.test(E[i].textContent))fix(E[i])}}
 
-var PH={"sun_am": {"by": "Wolly", "lic": "", "page": ""}, "sun_pm": {"by": "Wolly", "lic": "", "page": ""}, "cloud": {"by": "Wolly", "lic": "", "page": ""}, "rain": {"by": "Wolly", "lic": "", "page": ""}, "snow": {"by": "Wolly", "lic": "", "page": ""}, "dusk": {"by": "Wolly", "lic": "", "page": ""}, "night": {"by": "Wolly", "lic": "", "page": ""}, "cnight": {"by": "Wolly", "lic": "", "page": ""}},PB=(/localhost|127\.0\.0\.1/.test(location.hostname)||/\/wolly-machi-navi\//.test(location.pathname))?"pages/wx-img/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/wx-img/";
+var PH={"sun_am": {"by": "Wolly", "lic": "", "page": ""}, "sun_pm": {"by": "Wolly", "lic": "", "page": ""}, "cloud": {"by": "Wolly", "lic": "", "page": ""}, "rain": {"by": "Wolly", "lic": "", "page": ""}, "snow": {"by": "Wolly", "lic": "", "page": ""}, "dusk": {"by": "Wolly", "lic": "", "page": ""}, "night": {"by": "Wolly", "lic": "", "page": ""}, "cnight": {"by": "Wolly", "lic": "", "page": ""}},PB=(/localhost|127\.0\.0\.1/.test(location.hostname)||/\/wolly-machi-navi\//.test(location.pathname))?"pages/wx-img/":"https://wolly-spot.github.io/"+"wolly-machi-navi/pages/wx-img/";
 function pkey(c){var n=c.contains("wb-night")||c.contains("wb-mn");if(c.contains("wt-rain"))return "rain";if(c.contains("wt-snow"))return "snow";if(c.contains("wt-moon"))return "night";if(c.contains("wt-cloud"))return n?"cnight":"cloud";if(c.contains("wt-sun"))return (c.contains("kq-dusk")||c.contains("kq-dawn"))?"dusk":c.contains("wb-am")?"sun_am":"sun_pm";return null}
 function photos(){var E=document.querySelectorAll(".wt:not(.kesa-mini)");for(var i=0;i<E.length;i++){var el=E[i],k=pkey(el.classList);if(!k||!PH[k])continue;
   var dk=(k==="night"||k==="cnight")?".18":".04";
