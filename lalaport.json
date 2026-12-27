@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-27T08:14:08+09:00",
+ "updatedAt": "2026-12-27T19:19:00+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3732195,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3732195.html",
+   "title": "最大50%OFF開催中！！",
+   "shop": "Gap/GapKids",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732195/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-27T19:19:00+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3732129,
@@ -258,6 +270,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725052/image1.jpg",
    "date": "2026-12-25",
    "added": "2026-12-25T23:26:46+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3724893,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3724893.html",
+   "title": "お正月キャンペーン開催！",
+   "shop": "C smart",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3724893/image1.jpg",
+   "date": "2026-12-27",
+   "added": "2026-12-27T19:19:00+09:00",
    "rank": 0
   },
   {
@@ -596,19 +620,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709554/image1.jpg",
    "date": "2026-12-04",
    "added": "2026-12-04T12:18:48+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
-   "id": 3709406,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
-   "title": "※～12/27まで【クリスマス特別企画】40周年を迎える大人気キャラクター「ぼのぼの」のショウケースが期間限定で登場！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/18(金)～12/27(日)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3709406/image1.png",
-   "date": "",
-   "added": "2026-12-10T08:37:23+09:00",
    "rank": 0
   },
   {

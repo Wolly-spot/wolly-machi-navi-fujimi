@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:40:00+09:00",
+ "updatedAt": "2026-12-27T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -93,32 +93,6 @@
    "added": "2026-12-20T23:25:00+09:00"
   },
   {
-   "id": "e-nanbata-shogatsukazari-1227",
-   "kind": "kids",
-   "title": "難波田城でミニ正月飾りづくり（12/27）",
-   "desc": "先着20組の体験だよ。小さい子は大人といっしょに来てね。",
-   "date": "2026-12-27",
-   "area": "富士見市",
-   "src": "富士見市",
-   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokotto-taiken.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbata-shogatsukazari-1227.jpg",
-   "ai": true,
-   "added": "2026-12-21T08:30:00+09:00"
-  },
-  {
-   "id": "e-lalaport-shimamura-concert-1227",
-   "kind": "free",
-   "title": "ららぽーとで年の瀬ミニコンサート（12/27）無料",
-   "desc": "ピアノとドラムの演奏だよ。1F屋内広場で4回、気軽に聴いてね。",
-   "date": "2026-12-27",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726431.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726431/image1.jpg",
-   "ai": false,
-   "added": "2026-12-23T19:15:00+09:00"
-  },
-  {
    "id": "e-asis-kawagoe-tezukuri",
    "kind": "kids",
    "title": "川越で親子の手作り体験（冬休み）",
@@ -195,6 +169,19 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545/image1.jpg",
    "ai": false,
    "added": "2026-12-26T19:20:00+09:00"
+  },
+  {
+   "id": "e-fujimi-hoiku-2gatsu-0105",
+   "kind": "deadline",
+   "title": "富士見市の保育施設 2月入所の申込み 〆1/5",
+   "desc": "年度の途中は、入りたい月の前月5日までに申込みだよ。早めに準備してね。",
+   "date": "2027-01-05",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/65faq/2010-0517-1726-150/2010-0510-1521-150.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-hoiku-2gatsu-0105.jpg",
+   "ai": true,
+   "added": "2026-12-27T19:20:00+09:00"
   }
  ],
  "shops": [
