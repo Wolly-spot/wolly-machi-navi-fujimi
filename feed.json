@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:20:00+09:00",
+ "updatedAt": "2026-12-28T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -182,6 +182,45 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-fujimi-hoiku-2gatsu-0105.jpg",
    "ai": true,
    "added": "2026-12-27T19:20:00+09:00"
+  },
+  {
+   "id": "e-jizouin-omisoka-kane-1231",
+   "kind": "kids",
+   "title": "地蔵院で昼間の「大晦日の鐘」（12/31）",
+   "desc": "13時半〜14時半に鐘をつけるよ。昼間だから小さい子とも行きやすそう。",
+   "date": "2026-12-31",
+   "area": "ふじみ野市",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/28/jizouin/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4584.jpeg",
+   "ai": false,
+   "added": "2026-12-28T19:20:00+09:00"
+  },
+  {
+   "id": "e-lalaport-seki-yuzuru-0101",
+   "kind": "point",
+   "title": "フードコートの席をゆずると500円券（1/1〜3）",
+   "desc": "食べたら40分以内に席をゆずってね。1,200円以上のレシートで各日先着250名だよ。",
+   "date": "2027-01-01",
+   "area": "富士見市",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570/image1.jpg",
+   "ai": false,
+   "added": "2026-12-28T19:20:00+09:00"
+  },
+  {
+   "id": "e-nanbatajo-oshogatsu-2027",
+   "kind": "facility",
+   "title": "難波田城公園のお正月（1/4〜）",
+   "desc": "昔のおもちゃやお正月飾りを楽しめるよ。1/9はミニたこ作り（原則無料）。",
+   "date": "2027-01-04",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/exhibitions/syougatu.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbatajo-oshogatsu-2027.jpg",
+   "ai": true,
+   "added": "2026-12-28T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -380,6 +419,19 @@
  ],
  "news": [
   {
+   "id": "n-fujimi-suidou-touketsu",
+   "kind": "safety",
+   "title": "寒い日は水道管の凍結に気をつけて",
+   "desc": "外の管や蛇口は保温材や毛布で包んでね。凍ったらぬるま湯でゆっくりだよ。",
+   "date": "2026-12-25",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/_suidou/jyousui/suidou-touketsu.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-28T19:20:00+09:00"
+  },
+  {
    "id": "n-nenmatsu-koukyoushisetsu-2026",
    "kind": "mama",
    "title": "富士見・ふじみ野の公共施設 年末年始のお休み",
@@ -458,19 +510,6 @@
    "added": "2026-12-19T08:14:07+09:00"
   },
   {
-   "id": "n-miyoshi-mynumber-mail",
-   "kind": "safety",
-   "title": "マイナカード予約のメールアドレスが流出",
-   "desc": "7〜10月に予約した人は、あやしいメールに気をつけてね。手続きはいらないよ。",
-   "date": "2026-12-18",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/life/mynumber/huseiakusesu.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-mynumber-mail.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-20T23:25:00+09:00"
-  },
-  {
    "id": "n-fujimino-jinken-kouen-0206",
    "kind": "mama",
    "title": "木山裕策さんの講演会（2/6）無料",
@@ -530,7 +569,7 @@
    "date": "2026-12-25",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/kinkyu/18028.html",
-   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
+   "img": "",
    "ai": false,
    "important": true,
    "added": "2026-12-26T08:40:00+09:00"
