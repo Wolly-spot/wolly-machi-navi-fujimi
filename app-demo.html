@@ -7180,7 +7180,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden){try{wxLoa
 /*/wxt-js*/
 /*nr-js*/
 /* 機種変更のとき：LINEの中で開いたら、前に保存した登録をもどす */
-setTimeout(async function(){try{
+const nrRun=async function(){if(window._nrBusy)return;try{
   if(S.profile&&S.profile.name)return;
   const t=ymd(new Date());if(LS.get("wolly.nrday")===t&&/\bLine\//i.test(navigator.userAgent))return;
   const idToken=await lineToken();if(!idToken)return;LS.set("wolly.nrday",t);
@@ -7195,7 +7195,7 @@ setTimeout(async function(){try{
   window._nrBusy=false;
   renderAll();if(typeof geocodeHome==="function")geocodeHome();
   const el=document.createElement("div");el.className="nr-toast";el.textContent=(/\bLine\//i.test(navigator.userAgent)?"前のスマホの登録をもどしたよ":"公式LINEで登録した内容を入れたよ");document.body.appendChild(el);setTimeout(()=>el.classList.add("on"),30);setTimeout(()=>{el.classList.remove("on");setTimeout(()=>el.remove(),400)},4200);
-}catch(e){window._nrBusy=false;console.warn("nr",e&&e.message)}},1500);
+}catch(e){window._nrBusy=false;console.warn("nr",e&&e.message)}};[1500].concat(/\bLine\//i.test(navigator.userAgent)?[]:[5000,12000]).forEach(ms=>setTimeout(nrRun,ms));
 /*/nr-js*/
 /*rv-js*/
 /* 11/23 登録の改善（reg_value.py） */
