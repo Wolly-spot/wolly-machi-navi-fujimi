@@ -10171,6 +10171,7 @@ setInterval(function(){if(AB&&AB.classList.contains("on")&&AT&&((AT!==window&&(!
 .wk-link{display:block;width:100%;border:0;border-radius:18px;padding:15px;font-family:inherit;font-size:16px;color:#fff;background:#06C755;cursor:pointer;margin-top:4px}
 .mps-note{text-align:center;font-size:12px;color:#6B6F8C;line-height:1.7;margin:10px 0 0}
 .mps-hide{display:none!important}
+.mps-hint{margin:12px auto 0;width:fit-content;padding:8px 16px;border-radius:999px;background:#F4F1FF;color:#4B4BB8;font-size:13px;font-weight:700;line-height:1.5;text-align:center}
 .mpw .wk-card{background:#fff;border-radius:22px;padding:18px 16px;margin:0 0 12px;box-shadow:0 4px 18px rgba(90,90,180,.09)}
 .mpw-st{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 14px;padding:0}
 .mpw-st li{background:#F6F5FF;border-radius:14px;padding:10px 4px;font-size:12px;line-height:1.4;color:#33365A}
@@ -10180,6 +10181,29 @@ setInterval(function(){if(AB&&AB.classList.contains("on")&&AT&&((AT!==window&&(!
 .mpw-safe b{font-size:13.5px;color:#33365A}.mpw-safe p{margin:6px 0 0;font-size:12px;line-height:1.75;color:#55597A}
 .wk-sub{display:block;width:100%;margin-top:10px;border:0;background:none;color:#5A5AEF;font-family:inherit;font-size:13px;cursor:pointer}
 .mpw .wk-big{display:block;width:100%;border:0;border-radius:18px;padding:15px;font-family:inherit;font-size:17px;color:#fff;background:linear-gradient(100deg,#FF5FA2,#B977FF 55%,#5A8CFF);text-decoration:none;text-align:center;box-sizing:border-box}
+
+/* 12/28 公式LINEの友だちでない人の「表面」だけ */
+html.ad-gate,html.ad-gate body{overscroll-behavior:none}
+html.ad-gate .rm-ov,html.ad-gate #scrim,html.ad-gate .scrim{display:none!important}
+#adGate{position:fixed;inset:0;z-index:9500;pointer-events:none}
+.gt-veil{position:absolute;left:0;right:0;bottom:0;height:72%;pointer-events:auto;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
+  background:linear-gradient(180deg,rgba(248,246,255,0) 0%,rgba(248,246,255,.78) 22%,rgba(248,246,255,.94) 48%);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
+.gt-card{position:absolute;left:14px;right:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));pointer-events:auto;max-width:420px;margin:0 auto;
+  background:#fff;border-radius:26px;padding:20px 18px 16px;text-align:center;color:#33365A;box-shadow:0 18px 50px rgba(70,60,160,.22),inset 0 0 0 1.5px #ECE8FA}
+.gt-ic{position:relative;width:64px;height:64px;margin:-52px auto 6px}.gt-ic img{width:64px;height:64px;border-radius:18px;box-shadow:0 8px 20px rgba(90,90,180,.25);background:#fff}
+.gt-ic i{position:absolute;right:-8px;bottom:-6px;font-style:normal;font-size:24px}
+.gt-t{display:block;font-size:18px;line-height:1.5;margin:4px 0 6px}
+.gt-p{margin:0 0 12px;font-size:13px;line-height:1.7;color:#55597A}
+.gt-pk{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.gt-pk li{background:#F6F4FF;border-radius:14px;padding:8px 2px 7px;font-size:10.5px;line-height:1.45;color:#4A4E70}.gt-pk span{display:block;font-size:20px;margin-bottom:2px}
+.gt-btn{display:block;width:100%;box-sizing:border-box;border:0;border-radius:16px;padding:15px 10px;background:#06C755;color:#fff;font-family:inherit;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:0 6px 16px rgba(6,199,85,.28)}
+.gt-sub{display:block;width:100%;margin-top:10px;border:0;background:none;color:#5A5AEF;font-family:inherit;font-size:13px;text-decoration:none;cursor:pointer}
+.gt-nt{margin:10px 0 0;font-size:11px;line-height:1.6;color:#8A8EA8}
+.gt-dots{display:flex;gap:6px;justify-content:center;margin:6px 0 4px}.gt-dots i{width:8px;height:8px;border-radius:50%;background:#B977FF;animation:gtd 1s infinite ease-in-out}.gt-dots i:nth-child(2){animation-delay:.15s}.gt-dots i:nth-child(3){animation-delay:.3s}
+@keyframes gtd{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.gt-nudge{animation:gtn .45s}@keyframes gtn{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@media (prefers-reduced-motion:reduce){.gt-nudge,.gt-dots i{animation:none}}
 @media (max-width:359px){.mps-c ul{font-size:10.5px}.mps-c b{font-size:15px}}
 </style>
 <script>/*appwork*/(function(){
@@ -10299,11 +10323,12 @@ function mpSelHtml(){
    +'<div class="mps-two">'
    +'<button type="button" class="mps-c" data-mps="home"><span class="mps-ic">🏠</span><b>わが家</b><em class="mps-tag">みんなにおすすめ</em>'
    +'<ul><li>📍 病院・園を<br>家から近い順に</li><li>🔔 お子さんの年齢に<br>合うお知らせ</li><li>🗑️ ゴミの日・天気</li></ul>'
-   +'<small>入れるもの<br>ニックネーム・区<br>お子さんの生まれた年月</small><i class="mps-ck">✓ えらんでいるよ</i></button>'
+   +'<small>入れるもの<br>ニックネーム・区<br>お子さんの生まれた年月</small><i class="mps-ck">▼ 下に開いたよ</i></button>'
    +'<button type="button" class="mps-c" data-mps="work"><span class="mps-ic">💼</span><b>お仕事</b><em class="mps-tag w">お仕事したい人だけ</em>'
    +'<ul><li>✋ スキマバイトに<br>エントリー</li><li>⏰ 出勤・退勤を<br>ボタンで</li><li>💴 お給料は<br>翌月5日</li></ul>'
-   +'<small>入れるもの<br>本名・生年月日・住所<br>電話番号・メール</small><i class="mps-ck">✓ えらんでいるよ</i></button>'
+   +'<small>入れるもの<br>本名・生年月日・住所<br>電話番号・メール</small><i class="mps-ck">▼ 下に開いたよ</i></button>'
    +'</div>'
+   +'<p class="mps-hint" id="mpsHint">👆 押すと、登録するところが<br>下に開くよ</p>'
    +'<p class="mps-note">どちらか1つでも、両方でもOK。<br>お仕事をしたい人は、💼お仕事の登録をしてね。</p>'
    +'</div><div class="mpl" id="mpLink" hidden></div><div class="mpw" id="mpWork" hidden></div>';
 }
@@ -10313,7 +10338,7 @@ async function mpWorkDraw(){
   if(!WU){b.innerHTML='<section class="wk-card wk-load"><i></i><i></i><i></i><p>読みこみ中…</p></section>';
     try{WU=await call("getUser")}catch(e){WU={err:e.code==="noline"?"noline":(e.message||"うまくいかなかったよ")}}}
   var steps='<ol class="mpw-st"><li><span>1</span>お仕事の登録<small>はじめに1回</small></li><li><span>2</span>お仕事に<br>エントリー<small>ボタンだけ</small></li><li><span>3</span>結果が<br>LINEに届く<small>採用・不採用</small></li></ol>';
-  var safe='<div class="mpw-safe"><b>🔒 安心してね</b><p>登録した内容は、Wollyの運営だけが見るよ。<br>お仕事先には、採用が決まったときだけ、名前・電話番号などが伝わるよ。<br>生年月日・メールアドレスは、お仕事先には伝えないよ。</p></div>';
+  var safe='<div class="mpw-safe"><b>🔒 安心してね</b><p>登録した内容は、<br>Wollyの運営だけが見るよ。<br>お仕事先には、採用が決まったときだけ、<br>名前・電話番号などが伝わるよ。<br>生年月日・メールアドレスは、<br>お仕事先には伝えないよ。</p></div>';
   if(WU.err==="noline"){b.innerHTML=INLINE?'<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>お仕事の登録は、LINEで開くとできるよ</b>'+steps+'<a class="wk-big" href="'+NAVI+'/app-demo.html?to=work">LINEで開く</a></section>'+safe
     :'<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>公式LINEで登録した人は、<br>LINEとつなぐだけでOK</b><p>同じLINEのアカウントなら、登録した内容がそのまま出るよ。まだの人も、つないでから登録できるよ。</p>'+steps+'<button type="button" class="wk-link" data-wklink="mpwork">LINEでログインしてつなぐ</button></section>'+safe;return}
   if(WU.err){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">🌧️</div><b>読みこめなかったよ</b><p>'+esc(WU.err)+'</p><button type="button" class="wk-big" data-mpre>もう一度読みこむ</button></section>';return}
@@ -10326,21 +10351,27 @@ async function mpLinkDraw(){var b=document.getElementById('mpLink');if(!b||MOCK)
   if(t){b.className="mpl on";b.innerHTML='<i>💚</i><span><b>LINEとつながっているよ</b><small>公式LINEで登録した内容と、同じものが出るよ</small></span><button type="button" data-wkunlink style="background:#EEF0FA;color:#55597A">切る</button>'}
   else{b.className="mpl";b.innerHTML='<i>💚</i><span><b>公式LINEで登録した人は</b><small>LINEとつなぐと、<br>登録した内容がここにも出るよ</small></span><button type="button" data-wklink="mypage">LINEでつなぐ</button>'}
   b.hidden=false}
-function mpSel(k){
-  var v=document.querySelector('#v-mypage section.block');if(!v)return;
-  v.querySelectorAll('[data-mps]').forEach(function(x){x.classList.toggle('on',x.dataset.mps===k)});
-  MPH.forEach(function(s){v.querySelectorAll(s).forEach(function(x){x.classList.toggle('mps-hide',k==="work")})});
-  var w=document.getElementById('mpWork');w.hidden=k!=="work";if(k==="work")mpWorkDraw();
+/* 12/28 はじめは どちらも閉じておき、えらんだほうだけ下に開く（まなさん「すでに開いてるとよくわからなかった」）。もう一度押すと閉じる */
+var MPK=null;
+function mpSel(k,go){
+  var v=document.querySelector('#v-mypage section.block');if(!v)return;MPK=k||null;
+  v.querySelectorAll('[data-mps]').forEach(function(x){x.classList.toggle('on',x.dataset.mps===MPK);x.setAttribute('aria-expanded',x.dataset.mps===MPK?'true':'false')});
+  MPH.forEach(function(s){v.querySelectorAll(s).forEach(function(x){x.classList.toggle('mps-hide',MPK!=="home")})});
+  var w=document.getElementById('mpWork');w.hidden=MPK!=="work";if(MPK==="work")mpWorkDraw();
+  var n=document.getElementById('mpsHint');if(n)n.hidden=!!MPK;
+  if(go&&MPK){var t=MPK==="work"?w:MPH.map(function(s){return v.querySelector(s+':not(.mps-hide)')}).filter(function(x){return x&&x.offsetHeight})[0];
+    if(t)setTimeout(function(){var y=t.getBoundingClientRect().top+window.scrollY-84;window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})},60)}
 }
 function mpInit(){
   var v=document.querySelector('#v-mypage section.block'),h=v&&v.querySelector('.head');if(!h||document.getElementById('mpSel'))return;
   h.insertAdjacentHTML('afterend',mpSelHtml());
   v.addEventListener('click',function(e){
-    var c=e.target.closest('[data-mps]');if(c){e.preventDefault();mpSel(c.dataset.mps);return}
+    var c=e.target.closest('[data-mps]');if(c){e.preventDefault();var k=c.dataset.mps;tap("マイページ："+(k==="work"?"お仕事":"わが家")+(MPK===k?"を閉じた":"をえらんだ"));mpSel(MPK===k?null:k,MPK!==k);return}
     if(e.target.closest('[data-mpre]')){WU=null;mpWorkDraw();return}
     if(e.target.closest('[data-mpgo]')){var t=document.getElementById('wkTab');if(t)t.click()}
   });
-  mpSel("home");mpLinkDraw();
+  mpSel(null);mpLinkDraw();
+  window.addEventListener('hashchange',function(){if(location.hash==="#mypage")setTimeout(function(){mpSel(MPK)},0)});
 }
 function toMpWork(){close();location.hash="#mypage";setTimeout(function(){mpInit();mpSel("work");var s=document.getElementById('mpSel');if(s)s.scrollIntoView({block:"start"})},250)}
 function pop(h){var p=document.getElementById('wkPop');p.innerHTML='<div class="wk-sh">'+h+'</div>';p.hidden=false}
@@ -10384,6 +10415,58 @@ document.addEventListener('DOMContentLoaded',function(){
     catch(err){b.disabled=false;b.textContent='この内容でエントリー';er.textContent=err.message;er.hidden=false}
   });
 });
+
+/* ---- 12/28 公式LINEの友だちでない人は「表面」だけ（まなさん）。ブラウザ・ホーム画面のアイコンで開いたときだけ。LINEの中ではしない ----
+   友だちかどうか：LINEでログイン → サーバー（naviFriend）がそのエリアの公式LINEのプロフィールAPIで確かめる。友だちなら7日おぼえる。 */
+var GQ=new URLSearchParams(location.search).get('gate');
+var FK=FJ?"wollyF.friendok":"wolly.friendok",GATE=false,GST="",GLIM=0;
+var OANAME=FJ?"Wolly Fujimi Area":"Wolly";
+function friendOk(){var t=+lsG(FK)||0;return t&&Date.now()-t<7*864e5}
+function gHtml(st){
+  var head='<div class="gt-ic"><img src="app-icon-180.png" alt=""><i>💚</i></div>';
+  var perks='<ul class="gt-pk"><li><span>🏥</span>病院・園を<br>家から近い順に</li><li><span>🔔</span>お子さんの<br>年齢のお知らせ</li><li><span>💼</span>近くの<br>スキマバイト</li></ul>';
+  var note='<p class="gt-nt">🔒 ログインは、友だちかどうかを<br>確かめるためだけに使うよ</p>';
+  if(st==="check")return head+'<b class="gt-t">確かめているよ…</b><p class="gt-p">公式LINEの友だちかどうかを<br>見ているよ。少しまってね。</p><div class="gt-dots"><i></i><i></i><i></i></div>';
+  if(st==="notyet")return head+'<b class="gt-t">あと1つだけ！<br>公式LINEと友だちになってね</b><p class="gt-p">「'+OANAME+'」と友だちになると、<br>ぜんぶ見られるよ（無料）。</p>'
+    +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEで友だちになる</a><button type="button" class="gt-sub" data-gre>友だちになったよ（もう一度確かめる）</button>';
+  return head+'<b class="gt-t">公式LINEと友だちになると、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになってね。<br>使うのは無料だよ。</p>'+perks
+    +'<button type="button" class="gt-btn" data-wklink="gate">LINEで友だちになって見る</button><a class="gt-sub" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEのアプリで友だちになる ›</a>'+note;
+}
+function gDraw(st){GST=st;var c=document.getElementById('adGateCard');if(c)c.innerHTML=gHtml(st)}
+function gOn(st){
+  if(!document.getElementById('adGate')){document.body.appendChild(el('<div id="adGate" role="dialog" aria-modal="true" aria-label="公式LINEの友だちになってね"><div class="gt-veil"></div><div class="gt-card" id="adGateCard"></div></div>'))}
+  GATE=true;document.documentElement.classList.add('ad-gate');gDraw(st);gLim();
+}
+function gOff(){GATE=false;document.documentElement.classList.remove('ad-gate');var g=document.getElementById('adGate');if(g)g.remove()}
+function gLim(){GLIM=Math.round(window.innerHeight*0.22)}
+function gNudge(){var c=document.getElementById('adGateCard');if(!c)return;c.classList.remove('gt-nudge');void c.offsetWidth;c.classList.add('gt-nudge')}
+async function gCheck(){
+  if(GQ==="1"||GQ==="notyet"||GQ==="check")return;
+  var t=null;try{t=await token()}catch(e){}
+  if(!t){gDraw("start");return}
+  gDraw("check");
+  try{var r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviFriend",idToken:t,payload:{area:AREA}})}).then(function(x){return x.json()});
+    var f=r&&r.ok&&r.data?r.data.friend:null;
+    if(f===true){lsS(FK,String(Date.now()));tap("友だちを確かめた（見られるように）");gOff();return}
+    if(f===false){tap("友だちでなかった");gDraw("notyet");return}
+    tap("友だちか確かめられなかった（見せる）");gOff();   /* LINEの返事がないときは、とじこめない */
+  }catch(e){gOff()}
+}
+function gateInit(){
+  if(GQ==="0"){gOff();return}
+  if(GQ==="1"||GQ==="notyet"||GQ==="check"){gOn(GQ==="1"?"start":GQ);return}
+  if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
+  if(friendOk())return;
+  gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
+}
+window.addEventListener('scroll',function(){if(GATE&&window.scrollY>GLIM)window.scrollTo(0,GLIM)},{passive:true});
+window.addEventListener('resize',function(){if(GATE)gLim()});
+window.addEventListener('hashchange',function(){if(GATE)window.scrollTo(0,0)});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&GATE&&GST==="notyet"&&lsG(LK))gCheck()});
+document.addEventListener('click',function(e){if(!GATE)return;var g=e.target.closest&&e.target.closest('#adGateCard');
+  if(g){if(e.target.closest('[data-gre]')){e.preventDefault();gCheck()}if(e.target.closest('[data-gadd]'))tap("友だち追加を押した");return}
+  e.preventDefault();e.stopPropagation();gNudge()},true);
+document.addEventListener('DOMContentLoaded',gateInit);
 })();</script>
 </body>
 </html>
