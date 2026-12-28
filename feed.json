@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:12:00+09:00",
+ "updatedAt": "2026-12-29T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -419,6 +419,19 @@
  ],
  "news": [
   {
+   "id": "n-nenmatsu-touban-shounika-2026",
+   "kind": "kosodate",
+   "title": "年末年始の当番医と休みなしの小児科",
+   "desc": "急な熱やけがのときのために、開いている病院を見ておいてね。",
+   "date": "2026-12-29",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/29/nennmatsunenshitoubani/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/01/IMG_3952-e1798288245834.jpeg",
+   "ai": false,
+   "important": false,
+   "added": "2026-12-29T08:20:00+09:00"
+  },
+  {
    "id": "n-fujimi-suidou-touketsu",
    "kind": "safety",
    "title": "寒い日は水道管の凍結に気をつけて",
@@ -534,19 +547,6 @@
    "ai": false,
    "important": false,
    "added": "2026-12-24T09:50:00+09:00"
-  },
-  {
-   "id": "n-miyoshi-squeeze-chui",
-   "kind": "safety",
-   "title": "スクイーズのおもちゃの事故に注意",
-   "desc": "レンジで温めない・口に入れない。小さい子の手の届かない所に置いてね。",
-   "date": "2026-12-24",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/life/soudan/squeeze.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-squeeze-chui.jpg",
-   "ai": true,
-   "important": true,
-   "added": "2026-12-25T08:30:00+09:00"
   },
   {
    "id": "n-fujiminoeki-homedoor",
