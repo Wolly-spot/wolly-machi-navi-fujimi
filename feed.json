@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:20:00+09:00",
+ "updatedAt": "2026-12-28T19:12:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -426,8 +426,8 @@
    "date": "2026-12-25",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/_suidou/jyousui/suidou-touketsu.html",
-   "img": "",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-suidou-touketsu.jpg",
+   "ai": true,
    "important": false,
    "added": "2026-12-28T19:20:00+09:00"
   },
@@ -569,7 +569,7 @@
    "date": "2026-12-25",
    "src": "ふじみ野市",
    "url": "https://www.city.fujimino.saitama.jp/kinkyu/18028.html",
-   "img": "",
+   "img": "https://www.city.fujimino.saitama.jp/theme/base/img_common/ogp_noimage.png",
    "ai": false,
    "important": true,
    "added": "2026-12-26T08:40:00+09:00"

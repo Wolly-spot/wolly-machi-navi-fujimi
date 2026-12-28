@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-28T08:16:34+09:00",
+ "updatedAt": "2026-12-28T19:14:18+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3732780,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3732780.html",
+   "title": "【12/28(月)～1/3(日)】紅白リンゴアメセットを販売！最大200円OFFが当たる、ハズレなしの開運おみくじも開催",
+   "shop": "林檎堂",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732780/image1.jpg",
+   "date": "2026-12-28",
+   "added": "2026-12-28T19:14:18+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3732195,
