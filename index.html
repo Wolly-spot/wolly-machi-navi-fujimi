@@ -4062,7 +4062,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
 </nav>
 
 <script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");/*app-fwd*/if(st&&/^\/?app(-demo)?\.html/.test(st)){try{sessionStorage.setItem("wolly.fwd",st.replace(/^\//,""))}catch(e){}var n=0,go=function(){var f=sessionStorage.getItem("wolly.fwd");if(!f)return;sessionStorage.removeItem("wolly.fwd");location.replace(f)},own=function(){window.liffReady=new Promise(function(res){var sc=document.createElement("script");sc.src="https://static.line-scdn.net/liff/edge/2/sdk.js";sc.onload=function(){try{liff.init({liffId:/fujimi/.test(location.pathname)?"2007823365-uKMWUp75":"2007823365-uKMWUp75"}).then(function(){res(true)},function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});return window.liffReady},w=function(){if(window.liffReady&&window.liffReady.then){window.liffReady.then(go,go);return}if(++n>15){own().then(go,go);return}setTimeout(w,100)};setTimeout(w,100)}/*/app-fwd*/if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
-<script>/*vcheck*/(function(){var V="12290042";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12290059";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6477,7 +6477,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12290042");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12290059");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7122,9 +7122,9 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden){try{wxLoa
 const NR_KEYS=["wolly.kidsg","wolly.kids","wolly.duedate","wolly.knsofton","wolly.kopt","wolly.knsub","wolly.knotoku","wolly.gomi","wolly.gomiearly","wolly.kurashi","wolly.sched","wolly.growth","wolly.favevents","wolly.mallfav"];
 function nrPrefs(){const o={};NR_KEYS.forEach(k=>{try{const v=localStorage.getItem(k);if(v!=null)o[k]=v}catch(e){}});return o}
 const nrRun=async function(){if(window._nrBusy||window._nrDone)return;try{
-  const idToken=await lineToken();if(!idToken)return;
+  const idToken=await lineToken();if(!idToken){if(typeof nmSet==="function")nmSet({k:"noline"});return}
   const r=await fetch(WOLLY_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviRestore",idToken})}).then(x=>x.json());
-  if(!(r&&r.ok))return;window._nrDone=true;
+  if(!(r&&r.ok)){if(typeof nmSet==="function")nmSet({k:"err",e:(r&&(r.error||r.code))||"読みこめなかった"});return}window._nrDone=true;
   const d=r.data&&r.data.found&&r.data.data;
   const _pf0=d&&d.prefs&&typeof d.prefs==="object"&&Object.keys(d.prefs).length;
   if(!d||!d.name||!d.ward||(!_pf0&&S.profile&&S.profile.name&&S.profile.ward)){if(S.profile&&S.profile.name&&typeof naviMemberSend==="function")naviMemberSend();return}  /* サーバーにまだない、または前のしくみの登録（全部の項目がない）＝このスマホの登録を送る */
@@ -7138,7 +7138,7 @@ const nrRun=async function(){if(window._nrBusy||window._nrDone)return;try{
     if(d.due&&getDue()!==d.due){try{localStorage.setItem("wolly.duedate",d.due)}catch(e){}ch=true}
     if(Array.isArray(d.opts)&&d.opts.length){const on=knSoftOn();let a=false;d.opts.forEach(o=>{if(!on[o]){on[o]=Date.now();a=true}});if(a){LS.set("wolly.knsofton",on);ch=true}}
   }
-  window._nrBusy=false;
+  window._nrBusy=false;if(typeof nmSet==="function")nmSet({k:"got"});
   if(!ch)return;
   renderAll();if(typeof geocodeHome==="function")geocodeHome();
   const el=document.createElement("div");el.className="nr-toast";el.textContent="LINEで登録した内容を入れたよ";document.body.appendChild(el);setTimeout(()=>el.classList.add("on"),30);setTimeout(()=>{el.classList.remove("on");setTimeout(()=>el.remove(),400)},4200);
@@ -7200,8 +7200,16 @@ async function naviMemberSend(){const p=S.profile;if(!p||!p.name||!p.ward)return
   /* 「くわしい支援の情報もほしい」（ひとり親・発達など）は「だれにも見えない」と書いているので送らない */let opts=[];try{const on=knSoftOn(),sens=new Set([].concat(...Object.values(KOPT_C)));opts=Object.keys(on).filter(k=>on[k]&&KN_SOFT_T.includes(k)&&!sens.has(k))}catch(e){}
   const payload={app:naviApp(),from:NAVI_FROM,mid:naviMid(),name:p.name,icon:p.icon|0,ward:p.ward,town:S.town||"",kids:getKidsG().map(k=>({b:k.b,g:k.g||"",n:k.n||""})),due:(typeof getDue==="function"&&getDue())||"",opts,prefs:(typeof nrPrefs==="function"?nrPrefs():{})};
   let idToken=null;try{idToken=await lineToken()}catch(e){}
-  /*lr*/if(!idToken)return false;
-  try{await fetch(WOLLY_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviMember",idToken,payload})})}catch(e){}return true}
+  /*lr*/if(!idToken){nmSet({k:"noline"});return false}
+  try{const r=await fetch(WOLLY_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviMember",idToken,payload})}).then(x=>x.json());nmSet(r&&r.ok?{k:"ok"}:{k:"err",e:(r&&(r.error||r.code))||""})}catch(e){nmSet({k:"err",e:"通信できなかった"})}return true}
+/* 12/29 マイページのいちばん下に「LINEに保存できたか」を出す（共有されないときにわかるように） */
+function nmSet(o){try{localStorage.setItem("wolly.nmstat",JSON.stringify(Object.assign({t:Date.now()},o)))}catch(e){}nmShow()}
+function nmShow(){const v=document.getElementById("v-mypage");if(!v)return;let el=document.getElementById("nmStat");
+  if(!el){el=document.createElement("p");el.id="nmStat";el.style.cssText="margin:14px 16px 4px;font-size:12px;line-height:1.6;color:#8A86A8;text-align:center";v.appendChild(el)}
+  let s=null;try{s=JSON.parse(localStorage.getItem("wolly.nmstat")||"null")}catch(e){}
+  const d=s&&new Date(s.t),tm=d?(d.getMonth()+1)+"/"+d.getDate()+" "+d.getHours()+":"+String(d.getMinutes()).padStart(2,"0"):"";
+  el.textContent=!s?"☁ LINEへの保存：まだ":s.k==="ok"?"☁ LINEに保存したよ（"+tm+"）":s.k==="got"?"☁ LINEの登録を読みこんだよ（"+tm+"）":s.k==="noline"?"☁ LINEにログインしていないので、保存できていないよ（"+tm+"）":"☁ 保存できなかったよ："+(s.e||"")+"（"+tm+"）"}
+setTimeout(nmShow,800);addEventListener("hashchange",()=>setTimeout(nmShow,300));
 /* 登録したあとに、お子さん・出産予定日・えらぶお知らせを変えたら、3秒まとめて送る */
 let nmT=0;function naviMemberLater(){if(!S.profile||window._nrBusy)return;clearTimeout(nmT);nmT=setTimeout(naviMemberSend,3000)}
 (function(){const set=localStorage.setItem.bind(localStorage);const keys=/^wolly\.(kidsg|kids|duedate|knsofton|kopt|knsub|knotoku|gomi|gomiearly|kurashi|sched|growth|favevents|mallfav|profile)$/;
@@ -8197,7 +8205,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12290042" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12290059" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8221,7 +8229,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12290042`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12290059`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9528,8 +9536,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12290042").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12290042").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12290059").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12290059").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
