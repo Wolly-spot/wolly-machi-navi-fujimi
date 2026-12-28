@@ -10419,7 +10419,6 @@ function close(){document.getElementById('wk').classList.remove('on');document.g
 document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('[data-wklink]');if(l){e.preventDefault();e.stopPropagation();link(l.getAttribute('data-wklink'));return}
   if(e.target.closest&&e.target.closest('[data-wkunlink]')){e.preventDefault();if(confirm("このスマホとLINEのつながりを切る？（登録した内容は消えないよ）"))unlink()}},true);
 document.addEventListener('DOMContentLoaded',function(){
-  document.body.appendChild(el('<div class="ad-badge">Wollyアプリ（見本）</div>'));
   document.body.appendChild(el('<div id="wk" aria-label="お仕事"></div>'));
   document.body.appendChild(el('<div class="wk-pop" id="wkPop" hidden></div>'));
   var ac=document.getElementById('acTop');
@@ -10482,7 +10481,7 @@ function gNudge(){var c=document.getElementById('adGateCard');if(!c)return;c.cla
 async function gCheck(quiet){
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked")return;
   var t=null;try{t=await token()}catch(e){}
-  if(!t){if(!quiet)gDraw("start");return}
+  if(!t){if(!quiet)gDraw("start");else gOn("start");return}  /* 12/28 LINEにつながっていない（ログインが切れた）ときも、つないでもらう＝登録が出る */
   if(!quiet)gDraw("check");
   try{var r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviFriend",idToken:t,payload:{area:AREA}})}).then(function(x){return x.json()});
     var f=r&&r.ok&&r.data?r.data.friend:null;
@@ -10495,7 +10494,7 @@ function gateInit(){
   if(GQ==="0"){gOff();return}
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked"){gOn(GQ==="1"?"start":GQ);return}
   if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
-  if(friendOk()){if(lsG(LK))setTimeout(function(){gCheck(true)},2500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
+  if(friendOk()){setTimeout(function(){gCheck(true)},2500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
   gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
 }
 window.addEventListener('scroll',function(){if(GATE&&window.scrollY>GLIM)window.scrollTo(0,GLIM)},{passive:true});
