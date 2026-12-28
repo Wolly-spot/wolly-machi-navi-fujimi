@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T01:07:17+09:00",
+ "updatedAt": "2026-12-29T06:35:20+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -1089,18 +1089,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/pickup/2215266/image2.jpg",
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/baby_tableware",
-   "title": "初めてのベビー食器はどう選ぶ？ギフトにも最適な人気アイテム",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/a9e79cf8-326f-49f8-a2d7-967a51efd6a9.jpg?width=984&height=628",
-   "date": "2026-12-21",
-   "added": "2026-12-22T06:35:27+09:00",
    "rank": 1
   },
   {
@@ -2462,6 +2450,18 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/b429d8b0-060d-4fa2-b45d-30e18ee84b86.jpg?width=984&height=628",
    "date": "2026-12-22",
    "added": "2026-12-25T06:36:35+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2026122801",
+   "title": "年末バーゲンで賢く♪15,000円以内で作る冬の鉄板コーデ",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/b7bfee7a-7219-4f4a-846e-044a4803acc4.jpg?width=984&height=628",
+   "date": "2026-12-27",
+   "added": "2026-12-29T06:35:20+09:00",
    "rank": 2
   },
   {
