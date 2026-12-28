@@ -10484,7 +10484,7 @@ function friendOk(){var t=+lsG(FK)||0;return t&&Date.now()-t<7*864e5}
 function gHtml(st){
   var head='<div class="gt-ic"><img src="app-icon-180.png" alt=""><i>💚</i></div>';
   var perks='<ul class="gt-pk"><li><span>🏥</span>病院・園を<br>家から近い順に</li><li><span>🔔</span>お子さんの<br>年齢のお知らせ</li><li><span>💼</span>近くの<br>スキマバイト</li></ul>';
-  var note='<p class="gt-nt">🔒 ログインは、友だちかどうかを<br>確かめるためだけに使うよ</p>';
+  var note='<p class="gt-nt">🧭 Notionなど、ほかのアプリの中で開いたときは<br><b>Safariで開いてから</b>ログインしてね<br>（アプリの中だと、ログインがもどってこないよ）</p>';
   if(st==="check")return head+'<b class="gt-t">確かめているよ…</b><p class="gt-p">公式LINEの友だちかどうかを<br>見ているよ。少しまってね。</p><div class="gt-dots"><i></i><i></i><i></i></div>';
   if(st==="blocked")return head+'<b class="gt-t">公式LINEのブロックを<br>解除してね</b><p class="gt-p">「'+OANAME+'」のブロックを解除すると、<br>また ぜんぶ見られるよ。</p>'
     +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEでブロックを解除する</a><button type="button" class="gt-sub" data-gre>解除したよ（もう一度確かめる）</button>';
