@@ -10185,6 +10185,7 @@ setInterval(function(){if(AB&&AB.classList.contains("on")&&AT&&((AT!==window&&(!
 /* 12/28 公式LINEの友だちでない人の「表面」だけ */
 html.ad-gate,html.ad-gate body{overscroll-behavior:none}
 html.ad-gate .rm-ov,html.ad-gate #scrim,html.ad-gate .scrim{display:none!important}
+html.ad-gate body>div:has(>lui-alert),html.ad-gate lui-alert{position:relative;z-index:9700}
 #adGate{position:fixed;inset:0;z-index:9500;pointer-events:none}
 .gt-veil{position:absolute;left:0;right:0;bottom:0;height:72%;pointer-events:auto;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
   background:linear-gradient(180deg,rgba(248,246,255,0) 0%,rgba(248,246,255,.78) 22%,rgba(248,246,255,.94) 48%);
@@ -10463,7 +10464,8 @@ window.addEventListener('scroll',function(){if(GATE&&window.scrollY>GLIM)window.
 window.addEventListener('resize',function(){if(GATE)gLim()});
 window.addEventListener('hashchange',function(){if(GATE)window.scrollTo(0,0)});
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&GATE&&GST==="notyet"&&lsG(LK))gCheck()});
-document.addEventListener('click',function(e){if(!GATE)return;var g=e.target.closest&&e.target.closest('#adGateCard');
+document.addEventListener('click',function(e){if(!GATE)return;if(e.target.closest&&e.target.closest('lui-alert'))return;  /* LIFFの「ログインしました［続行］」は押せるように */
+  var g=e.target.closest&&e.target.closest('#adGateCard');
   if(g){if(e.target.closest('[data-gre]')){e.preventDefault();gCheck()}if(e.target.closest('[data-gadd]'))tap("友だち追加を押した");return}
   e.preventDefault();e.stopPropagation();gNudge()},true);
 document.addEventListener('DOMContentLoaded',gateInit);
