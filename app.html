@@ -9,7 +9,7 @@ P.getItem=function(x){return g.call(this,m(x))};P.setItem=function(x,v){return s
 <title>Wolly街ナビ</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}[hidden]{display:none!important}</style>
-<link rel="apple-touch-icon" href="app-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="app-icon-192.png"><link rel="manifest" href="app-demo.webmanifest"><meta name="apple-mobile-web-app-title" content="Fujimi Area"><meta name="application-name" content="Fujimi Area">
+<link rel="apple-touch-icon" href="app-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="app-icon-192.png"><link rel="manifest" href="app.webmanifest"><meta name="apple-mobile-web-app-title" content="Fujimi Area"><meta name="application-name" content="Fujimi Area">
 <style>/*appdemo*/
 .ad-badge{position:fixed;z-index:9600;left:50%;top:calc(6px + env(safe-area-inset-top,0px));transform:translateX(-50%);padding:3px 10px;border-radius:999px;background:rgba(51,54,90,.78);color:#fff;font-size:10.5px;letter-spacing:.04em;pointer-events:none}
 .ad-an{display:flex;align-items:center;gap:12px;margin:10px 0 4px;padding:12px 14px;border-radius:18px;background:#fff;color:#33365A;text-decoration:none;box-shadow:0 3px 14px rgba(90,90,180,.10),inset 0 0 0 1.5px #E3E6FB}
@@ -4122,7 +4122,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
   <a href="#mypage" data-tab="mypage"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>マイページ</a>
 </nav>
 
-<script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");/*app-fwd*/if(st&&/^\/?app-demo\.html/.test(st)){try{sessionStorage.setItem("wolly.fwd",st.replace(/^\//,""))}catch(e){}var n=0,go=function(){var f=sessionStorage.getItem("wolly.fwd");if(!f)return;sessionStorage.removeItem("wolly.fwd");location.replace(f)},own=function(){window.liffReady=new Promise(function(res){var sc=document.createElement("script");sc.src="https://static.line-scdn.net/liff/edge/2/sdk.js";sc.onload=function(){try{liff.init({liffId:/fujimi/.test(location.pathname)?"2007823365-uKMWUp75":"2007823365-Ckc0dnQW"}).then(function(){res(true)},function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});return window.liffReady},w=function(){if(window.liffReady&&window.liffReady.then){window.liffReady.then(go,go);return}if(++n>15){own().then(go,go);return}setTimeout(w,100)};setTimeout(w,100)}/*/app-fwd*/if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
+<script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");/*app-fwd*/if(st&&/^\/?app(-demo)?\.html/.test(st)){try{sessionStorage.setItem("wolly.fwd",st.replace(/^\//,""))}catch(e){}var n=0,go=function(){var f=sessionStorage.getItem("wolly.fwd");if(!f)return;sessionStorage.removeItem("wolly.fwd");location.replace(f)},own=function(){window.liffReady=new Promise(function(res){var sc=document.createElement("script");sc.src="https://static.line-scdn.net/liff/edge/2/sdk.js";sc.onload=function(){try{liff.init({liffId:/fujimi/.test(location.pathname)?"2007823365-uKMWUp75":"2007823365-Ckc0dnQW"}).then(function(){res(true)},function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});return window.liffReady},w=function(){if(window.liffReady&&window.liffReady.then){window.liffReady.then(go,go);return}if(++n>15){own().then(go,go);return}setTimeout(w,100)};setTimeout(w,100)}/*/app-fwd*/if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
 <script>/*vcheck*/(function(){var V="12280816";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
@@ -6612,7 +6612,7 @@ const WOLLY_API="https://script.google.com/macros/s/AKfycbwv5gVNmYIem_rxce3Zo50c
 })();
 
 async function lineToken(){
-  if(window.wkTok&&!/\bLine\//i.test(navigator.userAgent))return await window.wkTok();
+  if(window.wkTok&&!(/\bLine\//i.test(navigator.userAgent)&&/LIFF/i.test(navigator.userAgent)))return await window.wkTok();
   try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn())return liff.getIDToken()||null}catch(e){}
   return null;
 }
@@ -7182,7 +7182,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden){try{wxLoa
 /* 機種変更のとき：LINEの中で開いたら、前に保存した登録をもどす */
 const nrRun=async function(){if(window._nrBusy)return;try{
   if(S.profile&&S.profile.name)return;
-  const t=ymd(new Date());if(LS.get("wolly.nrday")===t&&/\bLine\//i.test(navigator.userAgent))return;
+  const t=ymd(new Date());if(LS.get("wolly.nrday")===t&&(/\bLine\//i.test(navigator.userAgent)&&/LIFF/i.test(navigator.userAgent)))return;
   const idToken=await lineToken();if(!idToken)return;LS.set("wolly.nrday",t);
   const r=await fetch(WOLLY_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviRestore",idToken})}).then(x=>x.json());
   const d=r&&r.ok&&r.data&&r.data.found&&r.data.data;if(!d||!d.name||!d.ward||S.profile)return;
@@ -7194,8 +7194,8 @@ const nrRun=async function(){if(window._nrBusy)return;try{
   if(Array.isArray(d.opts)&&d.opts.length){const on=knSoftOn();d.opts.forEach(o=>{if(!on[o])on[o]=Date.now()});LS.set("wolly.knsofton",on)}
   window._nrBusy=false;
   renderAll();if(typeof geocodeHome==="function")geocodeHome();
-  const el=document.createElement("div");el.className="nr-toast";el.textContent=(/\bLine\//i.test(navigator.userAgent)?"前のスマホの登録をもどしたよ":"公式LINEで登録した内容を入れたよ");document.body.appendChild(el);setTimeout(()=>el.classList.add("on"),30);setTimeout(()=>{el.classList.remove("on");setTimeout(()=>el.remove(),400)},4200);
-}catch(e){window._nrBusy=false;console.warn("nr",e&&e.message)}};[1500].concat(/\bLine\//i.test(navigator.userAgent)?[]:[5000,12000]).forEach(ms=>setTimeout(nrRun,ms));
+  const el=document.createElement("div");el.className="nr-toast";el.textContent=((/\bLine\//i.test(navigator.userAgent)&&/LIFF/i.test(navigator.userAgent))?"前のスマホの登録をもどしたよ":"公式LINEで登録した内容を入れたよ");document.body.appendChild(el);setTimeout(()=>el.classList.add("on"),30);setTimeout(()=>{el.classList.remove("on");setTimeout(()=>el.remove(),400)},4200);
+}catch(e){window._nrBusy=false;console.warn("nr",e&&e.message)}};[1500].concat((/\bLine\//i.test(navigator.userAgent)&&/LIFF/i.test(navigator.userAgent))?[]:[5000,12000]).forEach(ms=>setTimeout(nrRun,ms));
 /*/nr-js*/
 /*rv-js*/
 /* 11/23 登録の改善（reg_value.py） */
@@ -10163,7 +10163,7 @@ setInterval(function(){if(AB&&AB.classList.contains("on")&&AT&&((AT!==window&&(!
 .mps-tag{font-style:normal;font-size:10.5px;padding:2px 8px;border-radius:999px;background:#FFE3F0;color:#C2185B}.mps-tag.w{background:#E7E7FF;color:#3F3FC4}
 .mps-c ul{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:5px;font-size:11.5px;line-height:1.45;color:#55597A;text-align:left}
 .mps-c small{font-size:10.5px;color:#8A8EA8;line-height:1.5;border-top:1px dashed #E6E2F7;padding-top:6px;width:100%}
-.mps-ck{position:absolute;left:0;right:0;bottom:8px;font-style:normal;font-size:11px;color:#C2185B;opacity:0;transition:opacity .2s}.mps-c[data-mps=work] .mps-ck{color:#3F3FC4}.mps-c.on .mps-ck{opacity:1}
+.mps-ck{position:absolute;left:0;right:0;bottom:8px;font-style:normal;font-size:11px;color:#C2185B;opacity:0;transition:opacity .2s}.mps-c[data-mps=work] .mps-ck{color:#3F3FC4}.mps-c.on .mps-ck{opacity:1;animation:mpsDn 1.4s ease-in-out infinite}.mps-ck{font-size:14px!important}@keyframes mpsDn{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}@media (prefers-reduced-motion:reduce){.mps-c.on .mps-ck{animation:none}}
 .mpl{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:11px 13px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1.5px #E3E6FB;font-size:12.5px;color:#33365A;line-height:1.6}
 .mpl i{font-style:normal;font-size:22px}.mpl b{display:block;font-size:13.5px}.mpl small{display:block;color:#6B6F8C;font-size:11.5px}
 .mpl button{margin-left:auto;flex:none;border:0;border-radius:999px;padding:8px 12px;background:#06C755;color:#fff;font-family:inherit;font-size:12px;cursor:pointer}
@@ -10205,6 +10205,26 @@ html.ad-gate body>div:has(>lui-alert),html.ad-gate lui-alert{position:relative;z
 @keyframes gtd{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
 .gt-nudge{animation:gtn .45s}@keyframes gtn{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 @media (prefers-reduced-motion:reduce){.gt-nudge,.gt-dots i{animation:none}}
+
+/* 12/28 メンバー登録のながれ（ふわっと） */
+.mr-ov{position:fixed;inset:0;z-index:9100;display:grid;place-items:center;padding:18px;background:rgba(40,40,80,0);transition:background .35s ease}
+.mr-ov.on{background:rgba(40,40,80,.38)}
+.mr-card{width:min(100%,400px);background:#fff;border-radius:26px;padding:22px 18px 14px;text-align:center;color:#33365A;box-shadow:0 20px 60px rgba(60,50,150,.28);
+  opacity:0;transform:translateY(18px) scale(.96);transition:opacity .45s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.mr-ov.on .mr-card{opacity:1;transform:none}
+.mr-ic{font-size:34px;line-height:1}.mr-t{display:block;font-size:18px;margin:6px 0 4px}
+.mr-p{margin:0 0 12px;font-size:13px;line-height:1.7;color:#55597A}
+.mr-st{list-style:none;margin:0;padding:0;display:grid;gap:30px;text-align:left}
+.mr-st li{position:relative}.mr-st li+li::before{content:"";position:absolute;left:50%;top:-26px;width:0;height:0;margin-left:-15px;border-left:15px solid transparent;border-right:15px solid transparent;border-top:20px solid #8B5CF6;filter:drop-shadow(0 2px 3px rgba(139,92,246,.35))}
+.mr-ov.on .mr-st li+li::before{animation:mrAr 1.3s ease-in-out .7s infinite}@keyframes mrAr{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@media (prefers-reduced-motion:reduce){.mr-ov.on .mr-st li+li::before{animation:none}}
+.mr-st li{display:flex;align-items:center;gap:10px;background:#F6F4FF;border-radius:16px;padding:10px 12px;opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .4s ease}
+.mr-ov.on .mr-st li{opacity:1;transform:none}.mr-ov.on .mr-st li:nth-child(1){transition-delay:.15s}.mr-ov.on .mr-st li:nth-child(2){transition-delay:.3s}.mr-ov.on .mr-st li:nth-child(3){transition-delay:.45s}
+.mr-n{flex:none;width:24px;height:24px;border-radius:50%;background:#5A5AEF;color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+.mr-e{flex:none;font-size:22px}.mr-st b{display:block;font-size:14.5px}.mr-st small{display:block;font-size:11.5px;color:#6B6F8C;line-height:1.5;margin-top:1px}
+.mr-ok{margin:12px 0 12px;font-size:12.5px;line-height:1.6;color:#4B4BB8}
+.mr-go{display:block;border-radius:16px;padding:15px;color:#fff;font-size:16px;font-weight:700;text-decoration:none;background:linear-gradient(100deg,#FF5FA2,#B977FF 55%,#5A8CFF)}
+.mr-x{display:block;width:100%;margin-top:6px;border:0;background:none;color:#6B6F8C;font-family:inherit;font-size:13px;padding:8px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.mr-card,.mr-st li,.mr-ov{transition:none}}
 @media (max-width:359px){.mps-c ul{font-size:10.5px}.mps-c b{font-size:15px}}
 </style>
 <script>/*appwork*/(function(){
@@ -10217,7 +10237,7 @@ var OA=FJ?"https://line.me/R/ti/p/@592xjtes":"https://line.me/R/ti/p/@908wrcaq";
 var MOCK=/localhost|127\.0\.0\.1/.test(location.host)&&/[?&]wkmock=\d/.test(location.search);
 var D=null,at=0,busy=false;
 /* 12/28 ブラウザ・ホーム画面のアイコンで開いたときも、LINEでログインすれば公式LINEで登録した内容が見られる（同じLINEのアカウント＝同じ登録） */
-var INLINE=/\bLine\//i.test(navigator.userAgent||"");
+var INLINE=(/\bLine\//i.test(navigator.userAgent||"")&&/LIFF/i.test(navigator.userAgent||""));
 var LIFFID=FJ?"2007823365-uKMWUp75":"2007823365-Ckc0dnQW";
 var LK=FJ?"wollyF.linked":"wolly.linked";
 function lsG(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -10296,7 +10316,7 @@ function jobs(){
 }
 function tools(){
   return '<div class="wk-grid">'
-   +'<button type="button" class="wk-g" data-mpw><span>📝</span><b>お仕事の登録<br>見る・変える</b></button>'
+   +'<button type="button" class="wk-g" data-mpw><span>📝</span><b>メンバー登録<br>見る・変える</b></button>'
    +'<a class="wk-g" href="'+mu("page=survey")+'"><span>📊</span><b>ジャンル別<br>アンケート</b></a>'
    +'<a class="wk-g" href="'+mu("page=ask")+'"><span>💬</span><b>質問する</b></a>'
    +'<a class="wk-g" href="'+OA+'"><span>⚡</span><b>遅れる・休む<br>（トークへ）</b></a></div>'
@@ -10304,9 +10324,9 @@ function tools(){
 }
 function render(){
   if(!D)return;
-  if(D.err==="noline"){shell(INLINE?msg('💚','お仕事は、LINEで開くと使えるよ','エントリー・出勤・退勤は、LINEの中でできるよ。','<a class="wk-big" href="'+NAVI+'/app-demo.html?to=work">LINEで開く</a>'):'<section class="wk-card wk-msg"><div class="wk-mi">💚</div>'+'<b>LINEとつなぐと、<br>ここでもお仕事ができるよ</b><p>公式LINEのマイページで登録した内容が、そのまま使えるよ。</p><button type="button" class="wk-link" data-wklink="work">LINEでログインしてつなぐ</button><a class="wk-sub" href="'+NAVI+'/app-demo.html?to=work">LINEのアプリで開く ›</a>'+'</section>');return}
+  if(D.err==="noline"){shell(INLINE?msg('💚','お仕事は、LINEで開くと使えるよ','エントリー・出勤・退勤は、LINEの中でできるよ。','<a class="wk-big" href="'+NAVI+'/app.html?to=work">LINEで開く</a>'):'<section class="wk-card wk-msg"><div class="wk-mi">💚</div>'+'<b>LINEとつなぐと、<br>ここでもお仕事ができるよ</b><p>公式LINEのマイページで登録した内容が、そのまま使えるよ。</p><button type="button" class="wk-link" data-wklink="work">LINEでログインしてつなぐ</button><a class="wk-sub" href="'+NAVI+'/app.html?to=work">LINEのアプリで開く ›</a>'+'</section>');return}
   if(D.err){shell(msg('🌧️','読みこめなかったよ',esc(D.err),'<button class="wk-big" data-wk="re">もう一度読みこむ</button>'));return}
-  if(!D.user||!D.user.registered){shell(msg('📝','まずはお仕事の登録をしてね','1回登録すると、あとはエントリーのボタンを押すだけだよ。','<button type="button" class="wk-big" data-mpw>お仕事の登録をする</button>')+jobs()+tools());return}
+  if(!D.user||!D.user.registered){shell(msg('📝','まずはメンバー登録をしてね','1回登録すると、あとはエントリーのボタンを押すだけだよ。','<button type="button" class="wk-big" data-mpw>メンバー登録はこちら</button>')+jobs()+tools());return}
   shell(todayCard()+sched()+jobs()+tools());
 }
 async function load(force){
@@ -10324,13 +10344,13 @@ function mpSelHtml(){
    +'<div class="mps-two">'
    +'<button type="button" class="mps-c" data-mps="home"><span class="mps-ic">🏠</span><b>わが家</b><em class="mps-tag">みんなにおすすめ</em>'
    +'<ul><li>📍 病院・園を<br>家から近い順に</li><li>🔔 お子さんの年齢に<br>合うお知らせ</li><li>🗑️ ゴミの日・天気</li></ul>'
-   +'<small>入れるもの<br>ニックネーム・区<br>お子さんの生まれた年月</small><i class="mps-ck">▼ 下に開いたよ</i></button>'
+   +'<small>入れるもの<br>ニックネーム・区<br>お子さんの生まれた年月</small><i class="mps-ck" aria-label="下に開いたよ">▼</i></button>'
    +'<button type="button" class="mps-c" data-mps="work"><span class="mps-ic">💼</span><b>お仕事</b><em class="mps-tag w">お仕事したい人だけ</em>'
    +'<ul><li>✋ スキマバイトに<br>エントリー</li><li>⏰ 出勤・退勤を<br>ボタンで</li><li>💴 お給料は<br>翌月5日</li></ul>'
-   +'<small>入れるもの<br>本名・生年月日・住所<br>電話番号・メール</small><i class="mps-ck">▼ 下に開いたよ</i></button>'
+   +'<small>入れるもの<br>本名・生年月日・住所<br>電話番号・メール</small><i class="mps-ck" aria-label="下に開いたよ">▼</i></button>'
    +'</div>'
    +'<p class="mps-hint" id="mpsHint">👆 押すと、登録するところが<br>下に開くよ</p>'
-   +'<p class="mps-note">どちらか1つでも、両方でもOK。<br>お仕事をしたい人は、💼お仕事の登録をしてね。</p>'
+   +'<p class="mps-note">どちらか1つでも、両方でもOK。<br>お仕事をしたい人は、💼メンバー登録をしてね。</p>'
    +'</div><div class="mpl" id="mpLink" hidden></div><div class="mpw" id="mpWork" hidden></div>';
 }
 var WU=null;
@@ -10338,13 +10358,13 @@ async function mpWorkDraw(){
   var b=document.getElementById('mpWork');if(!b)return;
   if(!WU){b.innerHTML='<section class="wk-card wk-load"><i></i><i></i><i></i><p>読みこみ中…</p></section>';
     try{WU=await call("getUser")}catch(e){WU={err:e.code==="noline"?"noline":(e.message||"うまくいかなかったよ")}}}
-  var steps='<ol class="mpw-st"><li><span>1</span>お仕事の登録<small>はじめに1回</small></li><li><span>2</span>お仕事に<br>エントリー<small>ボタンだけ</small></li><li><span>3</span>結果が<br>LINEに届く<small>採用・不採用</small></li></ol>';
+  var steps='<ol class="mpw-st"><li><span>1</span>メンバー登録<small>はじめに1回</small></li><li><span>2</span>お仕事に<br>エントリー<small>ボタンだけ</small></li><li><span>3</span>結果が<br>LINEに届く<small>採用・不採用</small></li></ol>';
   var safe='<div class="mpw-safe"><b>🔒 安心してね</b><p>登録した内容は、<br>Wollyの運営だけが見るよ。<br>お仕事先には、採用が決まったときだけ、<br>名前・電話番号などが伝わるよ。<br>生年月日・メールアドレスは、<br>お仕事先には伝えないよ。</p></div>';
-  if(WU.err==="noline"){b.innerHTML=INLINE?'<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>お仕事の登録は、LINEで開くとできるよ</b>'+steps+'<a class="wk-big" href="'+NAVI+'/app-demo.html?to=work">LINEで開く</a></section>'+safe
+  if(WU.err==="noline"){b.innerHTML=INLINE?'<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>メンバー登録は、LINEで開くとできるよ</b>'+steps+'<a class="wk-big" href="'+NAVI+'/app.html?to=work">LINEで開く</a></section>'+safe
     :'<section class="wk-card wk-msg"><div class="wk-mi">💚</div><b>公式LINEで登録した人は、<br>LINEとつなぐだけでOK</b><p>同じLINEのアカウントなら、登録した内容がそのまま出るよ。まだの人も、つないでから登録できるよ。</p>'+steps+'<button type="button" class="wk-link" data-wklink="mpwork">LINEでログインしてつなぐ</button></section>'+safe;return}
   if(WU.err){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">🌧️</div><b>読みこめなかったよ</b><p>'+esc(WU.err)+'</p><button type="button" class="wk-big" data-mpre>もう一度読みこむ</button></section>';return}
-  if(WU.registered){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">✅</div><b>お仕事の登録ずみだよ</b><p>会員ID：'+esc(WU.memberId)+'<br>'+esc(WU.name)+' さん</p><a class="wk-big" href="'+mu("page=u00")+'">登録した内容を見る・変える</a><button type="button" class="wk-sub" data-mpgo>お仕事タブで、お仕事をさがす ›</button></section>'+safe;return}
-  b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">💼</div><b>お仕事をしたい人は、<br>ここから登録してね</b><p>登録しなくても、街ナビはぜんぶ使えるよ。</p>'+steps+'<a class="wk-big" href="'+mu("page=u00")+'">お仕事の登録をする</a></section>'+safe;
+  if(WU.registered){b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">✅</div><b>メンバー登録ずみだよ</b><p>会員ID：'+esc(WU.memberId)+'<br>'+esc(WU.name)+' さん</p><a class="wk-big" href="'+mu("page=u00")+'">登録した内容を見る・変える</a><button type="button" class="wk-sub" data-mpgo>お仕事タブで、お仕事をさがす ›</button></section>'+safe;return}
+  b.innerHTML='<section class="wk-card wk-msg"><div class="wk-mi">💼</div><b>お仕事をしたい人は、<br>ここから登録してね</b><p>登録しなくても、街ナビはぜんぶ使えるよ。</p>'+steps+'<button type="button" class="wk-big" data-mreg>メンバー登録はこちら</button></section>'+safe;
 }
 async function mpLinkDraw(){var b=document.getElementById('mpLink');if(!b||MOCK)return;
   if(INLINE){b.hidden=true;return}
@@ -10368,6 +10388,7 @@ function mpInit(){
   h.insertAdjacentHTML('afterend',mpSelHtml());
   v.addEventListener('click',function(e){
     var c=e.target.closest('[data-mps]');if(c){e.preventDefault();var k=c.dataset.mps;tap("マイページ："+(k==="work"?"お仕事":"わが家")+(MPK===k?"を閉じた":"をえらんだ"));mpSel(MPK===k?null:k,MPK!==k);return}
+    if(e.target.closest('[data-mreg]')){e.preventDefault();regFlow();return}
     if(e.target.closest('[data-mpre]')){WU=null;mpWorkDraw();return}
     if(e.target.closest('[data-mpgo]')){var t=document.getElementById('wkTab');if(t)t.click()}
   });
@@ -10375,6 +10396,20 @@ function mpInit(){
   window.addEventListener('hashchange',function(){if(location.hash==="#mypage")setTimeout(function(){mpSel(MPK)},0)});
 }
 function toMpWork(){close();location.hash="#mypage";setTimeout(function(){mpInit();mpSel("work");var s=document.getElementById('mpSel');if(s)s.scrollIntoView({block:"start"})},250)}
+/* 12/28 メンバー登録の前に、ながれを ふわっと見せる（友だち登録がまだの人は ログイン→友だち→登録） */
+function regFlow(){var on=FJ?"Wolly Fujimi Area":"Wolly";tap("メンバー登録はこちらを押した");
+  var o=document.getElementById('mrOv');if(o)o.remove();
+  o=el('<div class="mr-ov" id="mrOv" role="dialog" aria-modal="true" aria-label="メンバー登録のながれ"><div class="mr-card">'
+   +'<div class="mr-ic">📝</div>'
+   +'<p class="mr-p">公式LINEの友だち登録がまだの人は、<br>この順番ですすむよ</p>'
+   +'<ol class="mr-st"><li><span class="mr-n">1</span><span class="mr-e">🔑</span><span><b>LINEでログイン</b><small>いつものLINEで「ログイン」を押す</small></span></li>'
+   +'<li><span class="mr-n">2</span><span class="mr-e">💚</span><span><b>公式LINEと友だちになる</b><small>「'+on+'」を友だちに追加</small></span></li>'
+   +'<li><span class="mr-n">3</span><span class="mr-e">✍️</span><span><b>メンバー登録</b><small>名前・電話番号などを入れる（はじめに1回だけ）</small></span></li></ol>'
+   +'<p class="mr-ok">✅ もう友だちの人は、<br>すぐ③のメンバー登録がひらくよ</p>'
+   +'<a class="mr-go" href="'+mu("page=u00")+'" data-mrgo>メンバー登録へすすむ</a><button type="button" class="mr-x" data-mrx>とじる</button></div></div>');
+  document.body.appendChild(o);requestAnimationFrame(function(){requestAnimationFrame(function(){o.classList.add('on')})});
+  o.addEventListener('click',function(e){if(e.target===o||e.target.closest('[data-mrx]')){o.classList.remove('on');setTimeout(function(){o.remove()},350)}if(e.target.closest('[data-mrgo]'))tap("メンバー登録へすすむ")});
+}
 function pop(h){var p=document.getElementById('wkPop');p.innerHTML='<div class="wk-sh">'+h+'</div>';p.hidden=false}
 function closePop(){document.getElementById('wkPop').hidden=true}
 function open(){var w=document.getElementById('wk');w.classList.add('on');w.scrollTop=0;load(false);
