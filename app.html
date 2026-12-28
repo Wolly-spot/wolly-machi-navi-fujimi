@@ -10490,8 +10490,8 @@ function gHtml(st){
     +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEでブロックを解除する</a><button type="button" class="gt-sub" data-gre>解除したよ（もう一度確かめる）</button>';
   if(st==="notyet")return head+'<b class="gt-t">あと1つだけ！<br>公式LINEと友だちになってね</b><p class="gt-p">「'+OANAME+'」と友だちになると、<br>ぜんぶ見られるよ（無料）。</p>'
     +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEで友だちになる</a><button type="button" class="gt-sub" data-gre>友だちになったよ（もう一度確かめる）</button>';
-  return head+'<b class="gt-t">公式LINEと友だちになると、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになってね。<br>使うのは無料だよ。</p>'+perks
-    +'<button type="button" class="gt-btn" data-wklink="gate">LINEで友だちになって見る</button><a class="gt-sub" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEのアプリで友だちになる ›</a>'+note;
+  return head+'<b class="gt-t">公式LINEと友だちになると、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになってね。<br>使うのは無料だよ。</p><p class="gt-p"><b>もう友だちの人は、下のボタンで<br>LINEにログインするだけだよ。</b></p>'+perks
+    +'<button type="button" class="gt-btn" data-wklink="gate">LINEでログインして見る</button><a class="gt-sub" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEのアプリで友だちになる ›</a>'+note;
 }
 function gDraw(st){GST=st;var c=document.getElementById('adGateCard');if(c)c.innerHTML=gHtml(st)}
 function gOn(st){
