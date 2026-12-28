@@ -6612,6 +6612,7 @@ const WOLLY_API="https://script.google.com/macros/s/AKfycbwv5gVNmYIem_rxce3Zo50c
 })();
 
 async function lineToken(){
+  if(window.wkTok&&!/\bLine\//i.test(navigator.userAgent))return await window.wkTok();
   try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn())return liff.getIDToken()||null}catch(e){}
   return null;
 }
@@ -7181,7 +7182,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden){try{wxLoa
 /* 機種変更のとき：LINEの中で開いたら、前に保存した登録をもどす */
 setTimeout(async function(){try{
   if(S.profile&&S.profile.name)return;
-  const t=ymd(new Date());if(LS.get("wolly.nrday")===t)return;
+  const t=ymd(new Date());if(LS.get("wolly.nrday")===t&&/\bLine\//i.test(navigator.userAgent))return;
   const idToken=await lineToken();if(!idToken)return;LS.set("wolly.nrday",t);
   const r=await fetch(WOLLY_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:"naviRestore",idToken})}).then(x=>x.json());
   const d=r&&r.ok&&r.data&&r.data.found&&r.data.data;if(!d||!d.name||!d.ward||S.profile)return;
@@ -10193,6 +10194,7 @@ var D=null,at=0,busy=false;
 /* 12/28 ブラウザ・ホーム画面のアイコンで開いたときも、LINEでログインすれば公式LINEで登録した内容が見られる（同じLINEのアカウント＝同じ登録） */
 var INLINE=/\bLine\//i.test(navigator.userAgent||"");
 var LIFFID=FJ?"2007823365-uKMWUp75":"2007823365-Ckc0dnQW";
+var LK=FJ?"wollyF.linked":"wolly.linked";
 function lsG(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsS(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
 function tap(t){try{wTap("Wollyアプリ："+t)}catch(e){}}
@@ -10201,17 +10203,22 @@ function bLiff(){if(window.liffReady)return window.liffReady;
     sc.onload=function(){try{liff.init({liffId:LIFFID}).then(function(){res(true)}).catch(function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});
   return window.liffReady}
 (function(){var q=new URLSearchParams(location.search);
-  if(!INLINE&&!MOCK&&(lsG("wolly.linked")||(q.has("code")&&q.has("state"))||q.has("liff.state")))bLiff()})();
+  if(!INLINE&&!MOCK&&(lsG(LK)||(q.has("code")&&q.has("state"))||q.has("liff.state")))bLiff()})();
 function link(where){tap("LINEでつなぐを押した");
   bLiff().then(function(ok){if(!ok||!window.liff){alert("LINEにつなげなかったよ。電波のよいところで、もう一度ためしてね");return}
-    try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);lsS("wolly.linked","1");liff.login({redirectUri:u.toString()})}catch(e){}})}
-function unlink(){tap("LINEとのつながりを切った");lsS("wolly.linked",null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
+    try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);lsS(LK,"1");liff.login({redirectUri:u.toString()})}catch(e){}})}
+function unlink(){tap("LINEとのつながりを切った");lsS(LK,null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
 function mu(q){return MEM+"?"+q+(FJ?"&area=fujimi":"")}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function el(h){var d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
 function today(){var n=new Date(),z=function(x){return String(x).padStart(2,"0")};return n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate())}
+/* ブラウザのLINEログインは IDトークンが1時間ほどで切れる。切れていたら、もう一度LINEのログインへ（2分に1回まで） */
+function expired(){try{var d=liff.getDecodedIDToken();return !d||!d.exp||d.exp*1000<Date.now()+60000}catch(e){return true}}
+function relogin(){try{var k="wolly.relog",l=+sessionStorage.getItem(k)||0;if(Date.now()-l<120000)return false;sessionStorage.setItem(k,String(Date.now()));
+  var u=new URL(location.href);["code","state","liffClientId","liffRedirectUri","liffIsEscapedFromApp"].forEach(function(x){u.searchParams.delete(x)});u.hash=location.hash;
+  tap("LINEのログインが切れたので、もう一度ログイン");try{liff.logout()}catch(e){}liff.login({redirectUri:u.toString()});return true}catch(e){return false}}
 async function token(){
-  try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){var t=liff.getIDToken()||null;if(t&&!INLINE&&!lsG("wolly.linked")){lsS("wolly.linked","1");tap("LINEとつながった")}return t}}catch(e){}
+  try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){if(!INLINE&&expired()){if(relogin())await new Promise(function(){});return null}var t=liff.getIDToken()||null;if(t&&!INLINE&&!lsG(LK)){lsS(LK,"1");tap("LINEとつながった")}return t}}catch(e){}
   return null}
 /* 見本のデータ（手元の確かめ用 ?wkmock=1 のときだけ） */
 var MK={user:{registered:true,memberId:"M-0001",name:"テスト 花子"},
@@ -10222,6 +10229,7 @@ var MK={user:{registered:true,memberId:"M-0001",name:"テスト 花子"},
   {id:"A-2",jobId:"W-8",title:"倉庫の軽作業",date:"2026-12-31",dateLabel:"12/31（木）",start:"9:00",end:"12:00",status:"選考中"}],
  shifts:[{id:"A-1",title:"カフェのホールスタッフ",clientName:"株式会社〇〇",place:"さいたま市大宮区",dateLabel:"きょう",start:"11:00",end:"15:00",checkin:"",checkout:"",today:true}]};
 if(/wkmock=2/.test(location.search))MK.user={registered:false};
+window.wkTok=token;
 async function call(action,payload){
   if(MOCK){await new Promise(function(r){setTimeout(r,300)});
     if(action==="getUser")return MK.user;if(action==="jobList")return MK.jobs;if(action==="myApps")return MK.apps;if(action==="myShifts")return MK.shifts;
@@ -10230,7 +10238,7 @@ async function call(action,payload){
   var idToken=await token();if(!idToken){var e=new Error("noline");e.code="noline";throw e}
   var r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"user",action:action,idToken:idToken,payload:payload||{}})});
   var o=await r.json();
-  if(!o.ok&&o.code==="auth"&&!INLINE){lsS("wolly.linked",null);try{liff.logout()}catch(x){}var e3=new Error("noline");e3.code="noline";throw e3}
+  if(!o.ok&&o.code==="auth"&&!INLINE){lsS(LK,null);try{liff.logout()}catch(x){}var e3=new Error("noline");e3.code="noline";throw e3}
   if(!o.ok){var e2=new Error(o.error||"うまくいかなかったよ");e2.code=o.code;throw e2}return o.data}
 var SC={"採用":"#FF5FA2","選考中":"#B977FF","不採用":"#9AA0C0","就業済み":"#9AA0C0","キャンセル":"#9AA0C0","欠勤":"#9AA0C0"};
 function hd(){return '<div class="wk-hd"><div><b>お仕事</b><small>スキマバイトのことは、ぜんぶここでできるよ</small></div></div>'}
