@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T19:15:00+09:00",
+ "updatedAt": "2026-12-30T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -221,6 +221,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-nanbatajo-oshogatsu-2027.jpg",
    "ai": true,
    "added": "2026-12-28T19:20:00+09:00"
+  },
+  {
+   "id": "e-aeon-jumbo-ennichi-0109",
+   "kind": "mall",
+   "title": "イオンタウンでジャンボ縁日（1/9・10）",
+   "desc": "スタンプラリーや大きなヨーヨーつりがあるよ。親子で行ってみてね。",
+   "date": "2027-01-09",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023321",
+   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/d45bd7a0.png",
+   "ai": false,
+   "added": "2026-12-30T08:20:00+09:00"
   }
  ],
  "shops": [
@@ -249,18 +262,6 @@
    "added": "2026-12-08T08:20:00+09:00"
   },
   {
-   "id": "s-lalaport-bonobono-popup",
-   "kind": "event",
-   "title": "ららぽーと富士見に「ぼのぼの」のPOP UP（12/18〜）",
-   "desc": "2Fキッズテラスにポーチや雑貨が並ぶよ。12/27まで。",
-   "date": "2026-12-18",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3709406/image1.png",
-   "ai": false,
-   "added": "2026-12-10T08:50:00+09:00"
-  },
-  {
    "id": "s-lalaport-thanks-sale",
    "kind": "coupon",
    "title": "ららぽーと富士見でサンクスセール（〜1/11）",
@@ -271,18 +272,6 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715912/image1.jpg",
    "ai": false,
    "added": "2026-12-11T19:20:00+09:00"
-  },
-  {
-   "id": "s-lalaport-xmas-marche-2026",
-   "kind": "event",
-   "title": "ららぽーと富士見のクリスマスマルシェ（〜12/30）",
-   "desc": "人気のスイーツなどが集まるよ。クリスマスのおやつ選びにどうぞ。",
-   "date": "2026-12-30",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714142.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714142/image1.jpg",
-   "ai": false,
-   "added": "2026-12-12T08:20:00+09:00"
   },
   {
    "id": "s-lalaport-21shops-close",
@@ -415,6 +404,30 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726461/image1.jpg",
    "ai": false,
    "added": "2026-12-26T19:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-bargain-0101",
+   "kind": "coupon",
+   "title": "ららぽーとバーゲン（1/1〜11）",
+   "desc": "約128店が最大70%OFFだよ。1/2・3は新春の抽選会もあるよ。",
+   "date": "2027-01-01",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/30/lalaportfujimibargain/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/main-2.jpg",
+   "ai": false,
+   "added": "2026-12-30T08:20:00+09:00"
+  },
+  {
+   "id": "s-aeon-hatsuuri-0101",
+   "kind": "coupon",
+   "title": "イオンタウンふじみ野の初売り＆福袋（1/1〜4）",
+   "desc": "お正月の初売りと福袋だよ。くわしくはチラシを見てね。",
+   "date": "2027-01-01",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023653",
+   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/6b0fe3ce.jpg",
+   "ai": false,
+   "added": "2026-12-30T08:20:00+09:00"
   }
  ],
  "news": [
@@ -469,19 +482,6 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-gomi-nenmatsu.jpg",
    "ai": true,
    "added": "2026-11-29T08:30:00+09:00"
-  },
-  {
-   "id": "n-fujimino-nenmatsu-kyujitsu",
-   "kind": "mama",
-   "title": "ふじみ野市 年末年始の休みと急患診療",
-   "desc": "公共施設のお休みや、年末年始に診てもらえる所をまとめてあるよ。",
-   "date": "2026-12-29",
-   "src": "ふじみ野市",
-   "url": "https://www.city.fujimino.saitama.jp/shinojoho/shisetsuannai/16093.html",
-   "important": false,
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimino-nenmatsu-kyujitsu.jpg",
-   "ai": true,
-   "added": "2026-12-09T19:20:00+09:00"
   },
   {
    "id": "n-miyoshi-kodomokeikaku-iken",
@@ -599,6 +599,19 @@
    "ai": true,
    "important": false,
    "added": "2026-12-26T19:20:00+09:00"
+  },
+  {
+   "id": "n-fujimi-kasai-chui-1228",
+   "kind": "safety",
+   "title": "空気が乾く冬は火事に気をつけて",
+   "desc": "ストーブの近くに物を置かない、料理中はそばをはなれないでね。",
+   "date": "2026-12-28",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/anzen_anshin/08bousai/sonae/2010-0507-1627-137.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-kasai-chui-1228.jpg",
+   "ai": true,
+   "important": true,
+   "added": "2026-12-30T08:20:00+09:00"
   }
  ]
 }
