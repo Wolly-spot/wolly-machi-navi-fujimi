@@ -73,6 +73,272 @@ a.wk-big,a.wk-ent,a.wk-g{text-decoration:none;text-align:center;box-sizing:borde
 </head>
 <body>
 <title>Wolly街ナビ</title>
+<!--hsettle-head--><style>/*hsettle-css*/
+html.hs-hold #v-home>.wrap>:not(.hello){opacity:0!important;pointer-events:none}
+html:not(.hs-done) #v-home>.wrap>:not(.hello){animation:hsWait 3.8s step-end}
+@keyframes hsWait{from{opacity:0}}
+html.hs-in #v-home>.wrap>:not(.hello){transition:opacity .5s ease}
+#v-home .hero2{display:none!important}
+.hs-ph{display:block!important;visibility:hidden}
+html.hs-hold #v-home>.wrap{position:relative}
+html.hs-hold #v-home>.wrap::after{content:"";position:absolute;left:14px;right:14px;top:150px;height:min(420px,52vh);border-radius:24px;background:linear-gradient(100deg,#F4F1FF 20%,#FCFBFF 45%,#F4F1FF 70%);background-size:220% 100%;animation:hsSh 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes hsSh{from{background-position:120% 0}to{background-position:-100% 0}}
+.tk-lim.hs-noanim{animation:none}
+.tk-lim{animation:hsGrow .55s cubic-bezier(.2,.7,.2,1) both;overflow:hidden}
+@keyframes hsGrow{from{max-height:0;opacity:0;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0}to{max-height:160px;opacity:1}}
+@media (prefers-reduced-motion:reduce){html.hs-in #v-home>.wrap>*{transition:none}.tk-lim{animation:none}}
+.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
+.gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
+/*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
+/* ==== holo-map ==== */
+.hl-full{width:40px!important;height:74px!important;cursor:pointer;background:none!important;border:0!important;box-shadow:none!important}
+.hl-full>*:not(.hl-x){display:none!important}
+.hl-x{pointer-events:none}
+.hl-full .hl-num{pointer-events:auto}
+.hl-full .hl-x,.hl-add .hl-x{rotate:none;font-style:normal}.hl-full .hl-dot{transform:none!important}
+.hl-beam{position:absolute;left:50%;bottom:8px;width:10px;height:58px;margin-left:-5px;border-radius:8px;z-index:-1;
+  background:linear-gradient(to top,var(--hc,#9b7bff) 0,color-mix(in srgb,var(--hc,#9b7bff) 55%,#7fe9ff) 45%,transparent);opacity:.9;filter:blur(.6px);
+  transform-origin:bottom;animation:hlUp .9s cubic-bezier(.2,.8,.3,1.2) both,hlGlow 2.6s ease-in-out infinite;animation-delay:var(--hd,0s),calc(var(--hd,0s) + 1s)}
+.hl-add .hl-beam{bottom:2px;height:34px;width:8px;margin-left:-4px;opacity:.55}
+.far .hl-add .hl-beam,.far .hl-add .hl-ring{display:none}
+@keyframes hlUp{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes hlGlow{50%{opacity:.5}}
+.hl-ring{position:absolute;left:50%;bottom:-4px;width:38px;height:14px;margin-left:-19px;border-radius:50%;z-index:-1;border:2px solid var(--hc,#9b7bff);
+  box-shadow:0 0 10px var(--hc,#9b7bff);animation:hlRing 2.4s ease-out infinite;animation-delay:var(--hd,0s)}
+.hl-ring.b{animation-delay:calc(var(--hd,0s) + 1.2s)}
+@keyframes hlRing{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.1);opacity:0}}
+.hl-dot{position:absolute;left:50%;bottom:0;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(#fff 0,var(--hc,#9b7bff) 70%);
+  box-shadow:0 0 10px var(--hc,#9b7bff),0 0 22px #7fe9ff}
+.hl-num{position:absolute;left:50%;top:0;translate:-50% 0;min-width:28px;height:30px;padding:0 8px 0 4px;border-radius:999px;display:flex;align-items:center;gap:3px;white-space:nowrap;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--hc,#9b7bff) 70%,#fff),var(--hc,#9b7bff));color:#fff;font:900 13px/1 system-ui,sans-serif;pointer-events:auto;
+  border:2px solid #fff;box-shadow:0 3px 10px rgba(60,40,140,.45),0 0 10px color-mix(in srgb,var(--hc,#9b7bff) 60%,transparent);animation:hlNum .5s both;animation-delay:calc(var(--hd,0s) + .3s)}
+.hl-num:not(:has(.hl-ic)){padding:0 4px;justify-content:center}
+@keyframes hlNum{from{opacity:0;scale:.6}}
+.hl-ic{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;flex:none;font-style:normal}
+.hl-ic svg{width:17px!important;height:17px!important;display:block}
+.hl-badge{position:absolute;right:-12px;top:-10px;width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center;border:2px solid var(--hc,#9b7bff);box-shadow:0 2px 6px rgba(60,40,140,.35);font-style:normal;z-index:2}
+.hl-badge svg{width:15px!important;height:15px!important;display:block}
+.far .hl-badge{display:none}
+.hl-full{pointer-events:none}.hl-full .hl-dot{pointer-events:auto}
+.hl-tic{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;vertical-align:-5px;margin-right:5px;font-style:normal}
+.hl-tic svg{width:17px!important;height:17px!important;display:block}
+.hl-full.hl-on .hl-beam{background:linear-gradient(to top,#ff8fc0,#7fe9ff 55%,transparent);opacity:1}
+/* 地図が画面の外にあるときは動きを止める（電池の節約） */
+.hl-paused .hl-x,.hl-paused .hl-x *,.hl-paused .maplibregl-popup-content,.hl-paused .maplibregl-popup-content::before{animation-play-state:paused!important}
+.hl-full.hl-on .hl-num{background:linear-gradient(135deg,#ff8fc0,#9b7bff)}
+.hl-full.out .hl-x{animation:hlOut .25s forwards}
+@keyframes hlOut{to{opacity:0}}
+/* 指の反応（holoTouch） */
+.hl-moving .hl-x,.hl-moving .hl-x *,.hl-moving .maplibregl-popup-content,.hl-moving .maplibregl-popup-content::before{animation-play-state:paused!important}
+.hl-touch{position:absolute;left:50%;top:14px;translate:-50% 0;z-index:9;padding:7px 14px;border-radius:999px;font:800 12.5px/1.2 inherit;color:#5a3f86;background:rgba(255,255,255,.92);
+  box-shadow:0 6px 16px -8px rgba(90,60,150,.6),0 0 0 1.5px #d9c8ff;pointer-events:none;transition:opacity .4s,translate .4s}
+.hl-touch.out{opacity:0;translate:-50% -8px}
+/* 小窓＝浮かぶホログラムのカード */
+.maplibregl-popup{z-index:400}
+.maplibregl-popup .maplibregl-popup-content{position:relative;overflow:hidden;border-radius:16px!important;color:#eaf8ff!important;
+  background:linear-gradient(160deg,rgba(24,40,96,.86),rgba(64,42,124,.82))!important;border:1.5px solid rgba(127,233,255,.9);
+  box-shadow:0 0 18px rgba(127,233,255,.5),inset 0 0 18px rgba(127,233,255,.22),0 18px 30px -12px rgba(30,20,90,.6)!important;backdrop-filter:blur(4px);
+  animation:hlCardIn .6s cubic-bezier(.2,.8,.3,1) both,hlFloat 4s .6s ease-in-out infinite}
+.maplibregl-popup .maplibregl-popup-content::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,rgba(127,233,255,.12) 0 1px,transparent 1px 4px);pointer-events:none}
+.maplibregl-popup .maplibregl-popup-content::before{content:"";position:absolute;left:0;right:0;height:28px;top:-28px;background:linear-gradient(to bottom,transparent,rgba(127,233,255,.38),transparent);animation:hlScan 2.8s .6s linear infinite;pointer-events:none}
+@keyframes hlScan{to{top:100%}}
+@keyframes hlCardIn{0%{opacity:0;transform:translateY(14px) scaleY(.1);filter:brightness(2.2)}55%{opacity:1;transform:none;filter:brightness(1.5)}100%{filter:none}}
+@keyframes hlFloat{50%{transform:translateY(-5px)}}
+.maplibregl-popup .maplibregl-popup-content b{color:#fff!important;text-shadow:0 0 8px rgba(127,233,255,.6)}
+.maplibregl-popup .maplibregl-popup-content span{color:#cfe9ff!important}
+.maplibregl-popup .maplibregl-popup-close-button{color:#cfefff!important;z-index:2}
+.maplibregl-popup .maplibregl-popup-tip{border-top-color:rgba(127,233,255,.9)!important;border-bottom-color:rgba(127,233,255,.9)!important;filter:drop-shadow(0 0 4px #7fe9ff)}
+/* 11/16：うすい・やさしいホログラム（小児科・内科、あずかりマップ）。<html class="hl-soft"> のときだけ */
+html .maplibregl-popup .maplibregl-popup-content,html .hl-card{color:#3b3560!important;
+  background:linear-gradient(160deg,rgba(255,247,251,.93),rgba(240,236,255,.9) 55%,rgba(232,246,255,.9))!important;border:2px solid #B79BEF!important;
+  box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 16px rgba(255,182,214,.55),inset 0 0 14px rgba(200,225,255,.35),0 14px 26px -12px rgba(120,90,170,.35)!important}
+html .maplibregl-popup .maplibregl-popup-content::after{background:repeating-linear-gradient(to bottom,rgba(200,170,255,.10) 0 1px,transparent 1px 5px)}
+html .maplibregl-popup .maplibregl-popup-content::before{background:linear-gradient(to bottom,transparent,rgba(255,190,220,.45),transparent)}
+html .maplibregl-popup .maplibregl-popup-content b{color:#4a3f86!important;text-shadow:none}
+/* 11/21 明るいカードでは名前・説明もこい色に（白で見えづらかった） */
+html .hl-card b{color:#2C2866!important;text-shadow:none}html .hl-card small{color:#5f5888!important}html .hl-card::after{background:repeating-linear-gradient(to bottom,rgba(200,170,255,.10) 0 1px,transparent 1px 5px)}
+html .maplibregl-popup .maplibregl-popup-content span{color:#6b6390!important}
+html .maplibregl-popup .maplibregl-popup-close-button{color:#9b86d6!important}
+html .maplibregl-popup .maplibregl-popup-tip{border-top-color:#B79BEF!important;border-bottom-color:#B79BEF!important;filter:drop-shadow(0 0 4px rgba(255,182,214,.8))}
+html .hl-beam{background:linear-gradient(to top,var(--hc,#c9b8ff) 0,color-mix(in srgb,var(--hc,#c9b8ff) 45%,#fff) 45%,transparent);opacity:.65}
+html .hl-dot{box-shadow:0 0 8px var(--hc,#c9b8ff),0 0 16px #ffd6ea}
+html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
+.hl-later{display:none!important}
+.hl-more{position:absolute;left:50%;bottom:16px;translate:-50% 0;z-index:8;display:flex;align-items:center;gap:6px;border:2px solid #fff;border-radius:999px;padding:9px 18px 9px 12px;font:800 13.5px/1 inherit;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ff8fc0,#9b7bff);box-shadow:0 8px 18px -6px rgba(90,60,180,.65),0 0 14px rgba(127,233,255,.45);white-space:nowrap}
+.hl-more b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.3);font-size:15px}
+.hl-more[hidden]{display:none}
+/* 地図の下などに出す紹介カード（MapLibre の Popup でないもの） */
+.hl-card{position:relative;overflow:hidden;color:#eaf8ff!important;background:linear-gradient(160deg,rgba(24,40,96,.9),rgba(64,42,124,.86))!important;border:1.5px solid rgba(127,233,255,.9)!important;
+  box-shadow:0 0 18px rgba(127,233,255,.45),inset 0 0 18px rgba(127,233,255,.2)!important}
+.hl-card.hl-in{animation:hlCardIn .6s cubic-bezier(.2,.8,.3,1) both}
+.hl-card::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,rgba(127,233,255,.12) 0 1px,transparent 1px 4px);pointer-events:none}
+.hl-card b{color:#fff!important}.hl-card small{color:#cfe9ff!important}
+/* 地図をひらいたとき */
+.hl-open{animation:hlMapIn 1.3s cubic-bezier(.2,.8,.3,1)}
+@keyframes hlMapIn{0%{opacity:0;clip-path:inset(50% 0 50% 0);filter:brightness(1.5) saturate(.3)}45%{opacity:1;clip-path:inset(0);filter:brightness(1.25) saturate(.6)}100%{opacity:1}}
+.hl-sweep{position:absolute;left:0;right:0;height:60px;top:-60px;z-index:6;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(127,233,255,.55),transparent)}
+@media (prefers-reduced-motion:reduce){.hl-beam,.hl-ring,.hl-num,.hl-open,.hl-sweep,.maplibregl-popup .maplibregl-popup-content,.maplibregl-popup .maplibregl-popup-content::before{animation:none!important}.hl-sweep{display:none}}
+
+/* ==== /holo-map ==== */
+</style><script>
+/* ==== holo-map ==== */
+const SCH_IC=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6" fill="none" stroke="#5A4FCF" stroke-width="2" stroke-linejoin="round"/><rect x="5" y="10" width="14" height="10" rx="1.5" fill="#FFE3EC" stroke="#5A4FCF" stroke-width="2"/><rect x="10" y="14" width="4" height="6" fill="#5A4FCF"/><circle cx="12" cy="8.6" r="1.6" fill="#FF6FA5"/></svg>`;
+function holoPin(el,color,num,i,ic){
+  if(!el||el.dataset.hl)return el;el.dataset.hl="1";
+  if(num!=null&&(i||0)>=(window.HOLO_FIRST||1e9))el.classList.add("hl-later");
+  el.style.setProperty("--hc",color||"#9b7bff");el.style.setProperty("--hd",((i||0)*.08)+"s");
+  if(num!=null){el.classList.add("hl-full");el.insertAdjacentHTML("beforeend",`<i class="hl-x hl-ring"></i><i class="hl-x hl-ring b"></i><i class="hl-x hl-beam"></i><i class="hl-x hl-dot"></i><b class="hl-x hl-num">${ic?`<em class="hl-ic">${ic}</em>`:""}${num}</b>`);
+    el.addEventListener("click",()=>{document.querySelectorAll(".hl-full.hl-on").forEach(x=>x.classList.remove("hl-on"));el.classList.add("hl-on")});}
+  else{el.classList.add("hl-add");if(getComputedStyle(el).position==="static")el.style.position="relative";el.insertAdjacentHTML("afterbegin",`<i class="hl-x hl-ring"></i><i class="hl-x hl-ring b"></i><i class="hl-x hl-beam"></i>`);if(ic)el.insertAdjacentHTML("beforeend",`<em class="hl-x hl-badge">${ic}</em>`)}
+  return el;
+}
+/* 近い順のピンは最初 HOLO_FIRST（10）か所だけ。地図の下の「地図に あと10か所」で増やして、見えるピンが全部入るように引く */
+function holoMore(map,box){
+  if(!box)return;const host=box.parentElement;if(getComputedStyle(host).position==="static")host.style.position="relative";
+  let btn=host.querySelector(".hl-more");
+  const later=()=>[...box.querySelectorAll(".hl-full.hl-later:not(.out)")];
+  if(!btn){btn=document.createElement("button");btn.type="button";btn.className="hl-more";host.appendChild(btn);
+    btn.addEventListener("click",e=>{e.stopPropagation();const L=later().slice(0,10);
+      L.forEach((el,k)=>{el.style.setProperty("--hd",(k*.08)+"s");el.classList.remove("hl-later")});
+      const b=new maplibregl.LngLatBounds();box.querySelectorAll(".hl-full:not(.hl-later):not(.out)").forEach(el=>{const v=(el.dataset.ll||"").split(",").map(Number);if(v[0])b.extend(v)});
+      if(!b.isEmpty())map.fitBounds(b,{padding:{top:80,bottom:70,left:30,right:30},maxZoom:16.5,duration:1300});btn._upd()})}
+  btn._upd=()=>{const n=later().length;btn.hidden=!n;btn.innerHTML=`<b>＋</b>地図に あと${Math.min(10,n)}か所`};
+  btn._upd();
+}
+function holoOpen(box){
+  if(box&&!box.dataset.hlio&&window.IntersectionObserver){box.dataset.hlio="1";new IntersectionObserver(es=>es.forEach(e=>box.classList.toggle("hl-paused",!e.isIntersecting))).observe(box)}
+  if(!box||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const host=box.parentElement||box;if(getComputedStyle(host).position==="static")host.style.position="relative";
+  box.classList.remove("hl-open");void box.offsetWidth;box.classList.add("hl-open");box.addEventListener("animationend",function f(e){if(e.target===box){box.classList.remove("hl-open");box.removeEventListener("animationend",f)}});
+  const s=document.createElement("div");s.className="hl-sweep";s.style.top=(box.offsetTop-60)+"px";host.appendChild(s);
+  s.animate([{top:(box.offsetTop-60)+"px"},{top:(box.offsetTop+box.offsetHeight)+"px"}],{duration:1400,delay:150,easing:"ease-out",fill:"forwards"}).onfinish=()=>s.remove();
+}
+/* 11/18 本物の色の地図（全部の立体地図で共通。mode 3＝近づくと航空写真の地面と屋根、壁は窓） */
+function holoReal(map,RMODE){RMODE=RMODE||3;if(map&&map.getContainer)holoTouch(map);
+  /* 11/18 アップ（z16.4〜17.4）で立体の建物をうすくして、航空写真の本物の建物を見せる（立体の形は地図データの目安で、本物とちがうことがあるため）。?bld=box で前のまま */
+  const HF=!/[?&]bld=box\b/.test(location.search);if(!map||!map.getStyle)return;
+  const set=(id,k,v)=>{if(map.getLayer(id))try{map.setPaintProperty(id,k,v)}catch(e){}};
+  set("background","background-color","#F1EEE8");
+  map.getStyle().layers.forEach(l=>{const id=l.id;
+    if(l.type==="fill"){
+      if(/residential/.test(id))set(id,"fill-color","#ECE7DF");
+      else if(/commercial|retail/.test(id))set(id,"fill-color","#F3E8DC");
+      else if(/industrial|railway/.test(id))set(id,"fill-color","#E6E3E0");
+      else if(/school|university|kindergarten/.test(id))set(id,"fill-color","#F4EBCF");
+      else if(/hospital/.test(id))set(id,"fill-color","#F6E0E0");
+      else if(/wood|forest/.test(id)){set(id,"fill-color","#A9CF97");set(id,"fill-opacity",1)}
+      else if(/park|grass|pitch|track|cemetery|meadow|scrub/.test(id)){set(id,"fill-color","#C8E3B4");set(id,"fill-opacity",1)}
+      else if(/farmland/.test(id)){set(id,"fill-color","#E3E8C4");set(id,"fill-opacity",1)}
+      else if(/water/.test(id))set(id,"fill-color","#9DCAEB");
+    }
+    if(l.type==="line"){
+      if(/waterway/.test(id))set(id,"line-color","#8FC1E6");
+      else if(/park_outline/.test(id))set(id,"line-color","#B5D6A0");
+      else if(/hatching/.test(id))set(id,"line-color","#D8D2C8");
+      else if(/rail/.test(id))set(id,"line-color",/hatch|dash/.test(id)?"#FFFFFF":"#8E8C94");
+      else if(/motorway/.test(id))set(id,"line-color",/casing/.test(id)?"#C9A24A":"#F6CF6E");
+      else if(/trunk|primary/.test(id))set(id,"line-color",/casing/.test(id)?"#D8BE86":"#FBE3A6");
+      else if(/_link/.test(id))set(id,"line-color",/casing/.test(id)?"#D8BE86":"#FBE9BC");
+      else if(/path|pedestrian|footway|cycle/.test(id))set(id,"line-color","#CFC6B8");
+      else if(/casing/.test(id))set(id,"line-color","#D3CDC4");
+      else if(/road|highway|bridge|tunnel/.test(id))set(id,"line-color","#FFFFFF");
+      if(/boundary/.test(id))set(id,"line-color","#B7A9C9");
+    }
+    if(l.type==="symbol"){
+      if(/water/.test(id))set(id,"text-color","#3D7AAE");
+      else if(/highway-name|road/.test(id))set(id,"text-color","#6E6458");
+      else if(/label_(city|town|state|country)/.test(id))set(id,"text-color","#3A3A48");
+      else set(id,"text-color","#4F4D5C");
+    }
+  });
+  /* 建物：外壁の色（白・ベージュ・グレー・れんが）、高いビルはガラスとコンクリート */
+  const hid=["%",["abs",["to-number",["coalesce",["id"],["get","render_height"],0],0]],6];
+  const WALL=["#F4F1EC","#E9E3D9","#DCD8D2","#EDE4D6","#E3DCD3","#D9CFC4"];
+  set("building","fill-color",["match",hid,0,WALL[0],1,WALL[1],2,WALL[2],3,WALL[3],4,WALL[4],WALL[5]]);
+  set("building","fill-outline-color","#C9C1B5");
+  set("w-bline","line-color","#B3AA9D");set("w-hnum","text-color","#8C8478");
+  try{
+    const mk=(name,wall,win,frame,cw,ch,wx,wy,ww,wh,roof)=>{if(map.hasImage(name))map.removeImage(name);const c=document.createElement("canvas");c.width=cw;c.height=ch;const g=c.getContext("2d");
+      g.fillStyle=wall;g.fillRect(0,0,cw,ch);
+      /* 壁のざらつき */for(let i=0;i<cw*ch/6;i++){g.fillStyle=`rgba(0,0,0,${Math.random()*.035})`;g.fillRect(Math.random()*cw|0,Math.random()*ch|0,1,1)}
+      g.fillStyle=frame;g.fillRect(wx-1,wy-1,ww+2,wh+2);
+      const gr=g.createLinearGradient(wx,wy,wx+ww,wy+wh);gr.addColorStop(0,win);gr.addColorStop(1,"#6F8FA8");g.fillStyle=gr;g.fillRect(wx,wy,ww,wh);
+      g.fillStyle="rgba(255,255,255,.45)";g.fillRect(wx,wy,Math.max(1,ww/4),wh);
+      g.fillStyle="rgba(0,0,0,.08)";g.fillRect(0,ch-2,cw,2);
+      map.addImage(name,g.getImageData(0,0,cw,ch),{pixelRatio:2})};
+    mk("w-tall","#D6D8DC","#A9C3D8","#EEF0F2",16,20,3,4,10,11);
+    mk("w-tall2","#C3CAD2","#8FB1CC","#E4E8EC",16,20,2,3,12,13);
+    mk("w-h0","#F2EEE7","#C6D2DA","#F8F6F2",28,28,10,10,7,7);
+    mk("w-h1","#E8E1D6","#C3CFD8","#F4F0EA",28,28,10,10,7,7);
+    mk("w-h2","#DEDAD4","#C0CCD5","#EEEBE7",28,28,10,10,7,7);
+    mk("w-h3","#ECE3D5","#C5D0D8","#F6F0E8",28,28,10,10,7,7);
+    mk("w-h4","#D8C4B2","#BFCAD2","#E9DDD1",28,28,10,10,7,7);
+  }catch(e){}
+  try{map.setLight({anchor:"map",color:"#FFF8EC",intensity:.38,position:[1.4,210,40]})}catch(e){}
+  try{map.setSky&&map.setSky({"sky-color":"#9CC9EE","horizon-color":"#E6EEF4","fog-color":"#EEF1F3","sky-horizon-blend":.5,"horizon-fog-blend":.55,"fog-ground-blend":.3})}catch(e){}
+  /* 近づいたときだけ、航空写真をうすく重ねる（遠くでは読まない＝通信量をふやさない） */
+  try{
+    if(!map.getSource("aph"))map.addSource("aph",{type:"raster",tiles:["https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"],tileSize:256,maxzoom:18});
+    const R3=RMODE===3,R2=R3||RMODE===2,PZ=R3?15:12.5;
+    if(!map.getLayer("aph"))map.addLayer({id:"aph",type:"raster",source:"aph",minzoom:R2?PZ:16,paint:{"raster-opacity":R2?["interpolate",["linear"],["zoom"],PZ,0,PZ+1,.92]:["interpolate",["linear"],["zoom"],16,0,17,.45,18,.6],"raster-saturation":R2?.05:-.15,"raster-contrast":R2?.05:0,"raster-fade-duration":300}},map.getLayer("building")?"building":undefined);
+    /* 学区の色など、ページが足した地図の層は写真の上に出す */
+    try{const L=map.getStyle().layers,ai=L.findIndex(l=>l.id==="aph"),base=(map.getLayer("building")||{}).source;
+      L.forEach((l,k)=>{if(k<ai&&l.source&&l.source!==base&&!["aph","photo"].includes(l.source)&&/fill|line/.test(l.type)&&map.getLayer("building"))try{map.moveLayer(l.id,"building")}catch(e){}})}catch(e){}
+    /* real=2：地面は航空写真の本物の色。道は写真が見えるよう半透明に、建物は屋根らしいグレーと外壁 */
+    if(R2){map.getStyle().layers.forEach(l=>{if(l.type==="line"&&/road|highway|bridge|tunnel|motorway|trunk|primary|secondary|tertiary|minor|service|path/.test(l.id)&&!/rail/.test(l.id)){try{map.setPaintProperty(l.id,"line-opacity",["interpolate",["linear"],["zoom"],PZ,1,PZ+1,/casing/.test(l.id)?0:.42])}catch(e){}}});
+      const hid=["%",["abs",["to-number",["coalesce",["id"],["get","render_height"],0],0]],6];
+      if(!R3){try{map.setPaintProperty("building-3d","fill-extrusion-pattern",undefined)}catch(e){}}
+      if(!R3)try{map.setPaintProperty("building-3d","fill-extrusion-color",["case",[">",["coalesce",["get","render_height"],0],20],["match",hid,0,"#9FA8B2",1,"#B4BAC0",2,"#8E9AA6",3,"#C2C4C4",4,"#A9B3BC","#B8B4AE"],["match",hid,0,"#C9C3BA",1,"#B9B4AD",2,"#D6CFC4",3,"#A79F96",4,"#C4B6A6","#BDBAB5"]]);map.setPaintProperty("building-3d","fill-extrusion-opacity",.93)}catch(e){}
+      /* real=3：壁は窓の模様のまま、屋根だけ無地のふたをのせる（アップでも箱に見えず、上から見ると屋根の色） */
+      if(R3){try{const b3=map.getLayer("building-3d");map.setPaintProperty("building-3d","fill-extrusion-opacity",HF?["interpolate",["linear"],["zoom"],16.4,1,17.4,.1]:1);
+        if(!map.getLayer("w-roof"))map.addLayer({id:"w-roof",type:"fill-extrusion",source:b3.source,"source-layer":b3.sourceLayer||"building",minzoom:PZ,filter:b3.filter||["all"],
+          paint:{"fill-extrusion-base":["max",0,["-",["coalesce",["get","render_height"],0],.4]],"fill-extrusion-height":["+",["coalesce",["get","render_height"],0],.15],
+          "fill-extrusion-color":["case",[">",["coalesce",["get","render_height"],0],20],["match",hid,0,"#C9CED3",1,"#D6D9DC",2,"#BFC6CD",3,"#DADBDA","#CDD1D5"],["match",hid,0,"#C8BFB4",1,"#D4CABD",2,"#B9B4AF",3,"#D9CDBE",4,"#C6C3BF","#DCD3C8"]],
+          "fill-extrusion-opacity":HF?["interpolate",["linear"],["zoom"],16.4,1,17.4,.1]:1,"fill-extrusion-vertical-gradient":false}},(map.getStyle().layers.find(l=>l.type==="symbol")||{}).id)}catch(e){console.log(e)}}
+    }
+  }catch(e){}
+}
+/* 11/18 指の反応：①地図を1回タップすると指1本で動かせる（はじめは2本指＝ページのスクロールをじゃましない）。地図が画面から出たら2本指にもどす
+   ②動かしている間はホログラムの動きを止める ③画面のきめ細かさを2倍までにして軽く */
+function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.getContainer();
+  try{map.setPixelRatio&&map.setPixelRatio(Math.min(window.devicePixelRatio||1,2))}catch(e){}
+  map.on("movestart",()=>box.classList.add("hl-moving"));map.on("moveend",()=>box.classList.remove("hl-moving"));
+  const cg=map.cooperativeGestures;if(!cg||!cg.isEnabled||!cg.isEnabled())return;
+  const msg=box.querySelector(".maplibregl-mobile-message");if(msg)msg.textContent="地図を1回タップすると、指1本で動かせます";
+  let on=false,tm;
+  const free=()=>{if(on)return;on=true;cg.disable();box.classList.add("hl-free");
+    let h=box.querySelector(".hl-touch");if(!h){h=document.createElement("div");h.className="hl-touch";box.appendChild(h)}
+    h.textContent="指1本で動かせます";h.classList.remove("out");clearTimeout(tm);tm=setTimeout(()=>h.classList.add("out"),1600)};
+  const lock=()=>{if(!on)return;on=false;cg.enable();box.classList.remove("hl-free")};
+  map.on("click",free);map.on("touchstart",e=>{if(e.originalEvent&&e.originalEvent.touches&&e.originalEvent.touches.length>1)free()});
+  if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
+}
+/* ==== /holo-map ==== */
+/*hsettle-js*/(function(){var d=document.documentElement;if(location.hash&&location.hash.length>1){d.classList.add("hs-done");return}d.classList.add("hs-hold");var t0=Date.now(),done=0;
+function h(id){var e=document.getElementById(id);return e&&!e.hidden&&e.offsetHeight>0}
+function go(){if(done)return;done=1;d.classList.add("hs-in","hs-done");d.classList.remove("hs-hold");setTimeout(function(){d.classList.remove("hs-in")},700)}
+var bz=0;(function tick(){if(done)return;var ok=h("kesaCard")&&h("chiikiCard");if(ok&&!bz)bz=Date.now();
+  if(ok&&(h("feedBuzz")||Date.now()-bz>900))return setTimeout(go,120);if(Date.now()-t0>3500)return go();setTimeout(tick,60)})();
+window.addEventListener("hashchange",go);document.addEventListener("click",go,true);
+/* あとから入るもの（Buzz PickUp・期間限定の帯）は、前に開いたときの高さで場所をとっておく＝入っても下がずれない */
+function G(k){try{return +localStorage.getItem(k)||0}catch(e){return 0}}function P(k,v){try{localStorage.setItem(k,String(v))}catch(e){}}
+var t1=Date.now();
+(function bz(){var b=document.getElementById("feedBuzz"),r=document.getElementById("bzRow");if(!b||!r){if(Date.now()-t1<5000)setTimeout(bz,60);return}
+  var hh=G("wolly.hs.bz");function real(){return !b.hidden&&r.children.length>0}
+  function off(){b.classList.remove("hs-ph");b.style.minHeight=""}
+  function save(){if(real())setTimeout(function(){if(real()&&b.offsetHeight>100)P("wolly.hs.bz",b.offsetHeight)},1500)}
+  if(hh&&!real()){b.classList.add("hs-ph");b.style.minHeight=hh+"px";setTimeout(off,9000)}
+  new MutationObserver(function(){if(real()){off();save()}}).observe(r,{childList:true});new MutationObserver(function(){if(real()){off();save()}}).observe(b,{attributes:true,attributeFilter:["hidden"]})})();
+(function lim(){var a=document.getElementById("acTop");if(!a){if(Date.now()-t1<5000)setTimeout(lim,60);return}
+  var hh=G("wolly.hs.lim"),ph=null,par=a.parentNode;function has(){return par.querySelector(".tk-lim")}
+  if(hh&&!has()){ph=document.createElement("div");ph.className="hs-limph";ph.style.height=hh+"px";a.after(ph);setTimeout(function(){if(ph){ph.remove();ph=null}},9000)}
+  var seen=0;new MutationObserver(function(){var l=has();if(l&&!seen){seen=1;if(ph){l.classList.add("hs-noanim");ph.remove();ph=null}setTimeout(function(){var x=has();if(x){var cs=getComputedStyle(x);P("wolly.hs.lim",x.offsetHeight+parseFloat(cs.marginTop)+parseFloat(cs.marginBottom))}},1500)}
+    if(!l&&seen&&Date.now()-t1>9000)P("wolly.hs.lim",0)}).observe(par,{childList:true});
+  setTimeout(function(){if(!has())P("wolly.hs.lim",0)},12000)})();
+})();</script><!--/hsettle-head-->
+
+
+
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3680,99 +3946,6 @@ html.mms-lock,html.mms-lock body{overflow:hidden}
 #tkOv :is(#mmRow,#bzRow) .mm-pic .mm-ex{display:none}
 #tkOv{background:#FAF8FF}
 /*/tk-css*/
-.kc-city{border:1.5px solid var(--line,#E4E6F2);border-radius:16px;padding:4px 12px 10px;margin:0 0 10px;background:var(--card,#fff)}.kc-city>summary{cursor:pointer;list-style:none;padding:8px 0;display:flex;align-items:center;gap:8px;font-size:15px}.kc-city>summary::-webkit-details-marker{display:none}.kc-city>summary::after{content:'›';margin-left:auto;transform:rotate(90deg);transition:transform .2s}.kc-city[open]>summary::after{transform:rotate(-90deg)}.kc-city>summary small{font-size:11px;padding:2px 8px;border-radius:999px;background:#5A5AEF;color:#fff}
-.gm-areas{display:flex;flex-direction:column;gap:6px}.gm-areas .gm-pick{text-align:left;font:inherit;font-size:13.5px;border:1.5px solid var(--line,#E4E6F2);background:var(--card,#fff);color:inherit;border-radius:12px;padding:8px 12px;cursor:pointer}.gm-areas .gm-pick.cand{border-color:#5A5AEF}.gm-areas .gm-pick.on{background:#5A5AEF;border-color:#5A5AEF;color:#fff}.gm-nx{list-style:none;margin:4px 0 0;padding:0;font-size:13.5px}.gm-nx li{padding:3px 0;border-bottom:1px dashed var(--line,#E4E6F2)}.gm-nx b{display:inline-block;min-width:6.5em}
-/*fujimi-audit-css*/.ky-card a.call.big b,a.call.big b{font-size:min(24px,5.6vw)!important;white-space:nowrap}#sheetBody{padding-bottom:72px}@media(max-width:359px){.relc-g{grid-template-columns:1fr!important}}
-/* ==== holo-map ==== */
-.hl-full{width:40px!important;height:74px!important;cursor:pointer;background:none!important;border:0!important;box-shadow:none!important}
-.hl-full>*:not(.hl-x){display:none!important}
-.hl-x{pointer-events:none}
-.hl-full .hl-num{pointer-events:auto}
-.hl-full .hl-x,.hl-add .hl-x{rotate:none;font-style:normal}.hl-full .hl-dot{transform:none!important}
-.hl-beam{position:absolute;left:50%;bottom:8px;width:10px;height:58px;margin-left:-5px;border-radius:8px;z-index:-1;
-  background:linear-gradient(to top,var(--hc,#9b7bff) 0,color-mix(in srgb,var(--hc,#9b7bff) 55%,#7fe9ff) 45%,transparent);opacity:.9;filter:blur(.6px);
-  transform-origin:bottom;animation:hlUp .9s cubic-bezier(.2,.8,.3,1.2) both,hlGlow 2.6s ease-in-out infinite;animation-delay:var(--hd,0s),calc(var(--hd,0s) + 1s)}
-.hl-add .hl-beam{bottom:2px;height:34px;width:8px;margin-left:-4px;opacity:.55}
-.far .hl-add .hl-beam,.far .hl-add .hl-ring{display:none}
-@keyframes hlUp{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@keyframes hlGlow{50%{opacity:.5}}
-.hl-ring{position:absolute;left:50%;bottom:-4px;width:38px;height:14px;margin-left:-19px;border-radius:50%;z-index:-1;border:2px solid var(--hc,#9b7bff);
-  box-shadow:0 0 10px var(--hc,#9b7bff);animation:hlRing 2.4s ease-out infinite;animation-delay:var(--hd,0s)}
-.hl-ring.b{animation-delay:calc(var(--hd,0s) + 1.2s)}
-@keyframes hlRing{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.1);opacity:0}}
-.hl-dot{position:absolute;left:50%;bottom:0;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(#fff 0,var(--hc,#9b7bff) 70%);
-  box-shadow:0 0 10px var(--hc,#9b7bff),0 0 22px #7fe9ff}
-.hl-num{position:absolute;left:50%;top:0;translate:-50% 0;min-width:28px;height:30px;padding:0 8px 0 4px;border-radius:999px;display:flex;align-items:center;gap:3px;white-space:nowrap;
-  background:linear-gradient(135deg,color-mix(in srgb,var(--hc,#9b7bff) 70%,#fff),var(--hc,#9b7bff));color:#fff;font:900 13px/1 system-ui,sans-serif;pointer-events:auto;
-  border:2px solid #fff;box-shadow:0 3px 10px rgba(60,40,140,.45),0 0 10px color-mix(in srgb,var(--hc,#9b7bff) 60%,transparent);animation:hlNum .5s both;animation-delay:calc(var(--hd,0s) + .3s)}
-.hl-num:not(:has(.hl-ic)){padding:0 4px;justify-content:center}
-@keyframes hlNum{from{opacity:0;scale:.6}}
-.hl-ic{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;flex:none;font-style:normal}
-.hl-ic svg{width:17px!important;height:17px!important;display:block}
-.hl-badge{position:absolute;right:-12px;top:-10px;width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center;border:2px solid var(--hc,#9b7bff);box-shadow:0 2px 6px rgba(60,40,140,.35);font-style:normal;z-index:2}
-.hl-badge svg{width:15px!important;height:15px!important;display:block}
-.far .hl-badge{display:none}
-.hl-full{pointer-events:none}.hl-full .hl-dot{pointer-events:auto}
-.hl-tic{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;vertical-align:-5px;margin-right:5px;font-style:normal}
-.hl-tic svg{width:17px!important;height:17px!important;display:block}
-.hl-full.hl-on .hl-beam{background:linear-gradient(to top,#ff8fc0,#7fe9ff 55%,transparent);opacity:1}
-/* 地図が画面の外にあるときは動きを止める（電池の節約） */
-.hl-paused .hl-x,.hl-paused .hl-x *,.hl-paused .maplibregl-popup-content,.hl-paused .maplibregl-popup-content::before{animation-play-state:paused!important}
-.hl-full.hl-on .hl-num{background:linear-gradient(135deg,#ff8fc0,#9b7bff)}
-.hl-full.out .hl-x{animation:hlOut .25s forwards}
-@keyframes hlOut{to{opacity:0}}
-/* 指の反応（holoTouch） */
-.hl-moving .hl-x,.hl-moving .hl-x *,.hl-moving .maplibregl-popup-content,.hl-moving .maplibregl-popup-content::before{animation-play-state:paused!important}
-.hl-touch{position:absolute;left:50%;top:14px;translate:-50% 0;z-index:9;padding:7px 14px;border-radius:999px;font:800 12.5px/1.2 inherit;color:#5a3f86;background:rgba(255,255,255,.92);
-  box-shadow:0 6px 16px -8px rgba(90,60,150,.6),0 0 0 1.5px #d9c8ff;pointer-events:none;transition:opacity .4s,translate .4s}
-.hl-touch.out{opacity:0;translate:-50% -8px}
-/* 小窓＝浮かぶホログラムのカード */
-.maplibregl-popup{z-index:400}
-.maplibregl-popup .maplibregl-popup-content{position:relative;overflow:hidden;border-radius:16px!important;color:#eaf8ff!important;
-  background:linear-gradient(160deg,rgba(24,40,96,.86),rgba(64,42,124,.82))!important;border:1.5px solid rgba(127,233,255,.9);
-  box-shadow:0 0 18px rgba(127,233,255,.5),inset 0 0 18px rgba(127,233,255,.22),0 18px 30px -12px rgba(30,20,90,.6)!important;backdrop-filter:blur(4px);
-  animation:hlCardIn .6s cubic-bezier(.2,.8,.3,1) both,hlFloat 4s .6s ease-in-out infinite}
-.maplibregl-popup .maplibregl-popup-content::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,rgba(127,233,255,.12) 0 1px,transparent 1px 4px);pointer-events:none}
-.maplibregl-popup .maplibregl-popup-content::before{content:"";position:absolute;left:0;right:0;height:28px;top:-28px;background:linear-gradient(to bottom,transparent,rgba(127,233,255,.38),transparent);animation:hlScan 2.8s .6s linear infinite;pointer-events:none}
-@keyframes hlScan{to{top:100%}}
-@keyframes hlCardIn{0%{opacity:0;transform:translateY(14px) scaleY(.1);filter:brightness(2.2)}55%{opacity:1;transform:none;filter:brightness(1.5)}100%{filter:none}}
-@keyframes hlFloat{50%{transform:translateY(-5px)}}
-.maplibregl-popup .maplibregl-popup-content b{color:#fff!important;text-shadow:0 0 8px rgba(127,233,255,.6)}
-.maplibregl-popup .maplibregl-popup-content span{color:#cfe9ff!important}
-.maplibregl-popup .maplibregl-popup-close-button{color:#cfefff!important;z-index:2}
-.maplibregl-popup .maplibregl-popup-tip{border-top-color:rgba(127,233,255,.9)!important;border-bottom-color:rgba(127,233,255,.9)!important;filter:drop-shadow(0 0 4px #7fe9ff)}
-/* 11/16：うすい・やさしいホログラム（小児科・内科、あずかりマップ）。<html class="hl-soft"> のときだけ */
-html .maplibregl-popup .maplibregl-popup-content,html .hl-card{color:#3b3560!important;
-  background:linear-gradient(160deg,rgba(255,247,251,.93),rgba(240,236,255,.9) 55%,rgba(232,246,255,.9))!important;border:2px solid #B79BEF!important;
-  box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 16px rgba(255,182,214,.55),inset 0 0 14px rgba(200,225,255,.35),0 14px 26px -12px rgba(120,90,170,.35)!important}
-html .maplibregl-popup .maplibregl-popup-content::after{background:repeating-linear-gradient(to bottom,rgba(200,170,255,.10) 0 1px,transparent 1px 5px)}
-html .maplibregl-popup .maplibregl-popup-content::before{background:linear-gradient(to bottom,transparent,rgba(255,190,220,.45),transparent)}
-html .maplibregl-popup .maplibregl-popup-content b{color:#4a3f86!important;text-shadow:none}
-/* 11/21 明るいカードでは名前・説明もこい色に（白で見えづらかった） */
-html .hl-card b{color:#2C2866!important;text-shadow:none}html .hl-card small{color:#5f5888!important}html .hl-card::after{background:repeating-linear-gradient(to bottom,rgba(200,170,255,.10) 0 1px,transparent 1px 5px)}
-html .maplibregl-popup .maplibregl-popup-content span{color:#6b6390!important}
-html .maplibregl-popup .maplibregl-popup-close-button{color:#9b86d6!important}
-html .maplibregl-popup .maplibregl-popup-tip{border-top-color:#B79BEF!important;border-bottom-color:#B79BEF!important;filter:drop-shadow(0 0 4px rgba(255,182,214,.8))}
-html .hl-beam{background:linear-gradient(to top,var(--hc,#c9b8ff) 0,color-mix(in srgb,var(--hc,#c9b8ff) 45%,#fff) 45%,transparent);opacity:.65}
-html .hl-dot{box-shadow:0 0 8px var(--hc,#c9b8ff),0 0 16px #ffd6ea}
-html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
-.hl-later{display:none!important}
-.hl-more{position:absolute;left:50%;bottom:16px;translate:-50% 0;z-index:8;display:flex;align-items:center;gap:6px;border:2px solid #fff;border-radius:999px;padding:9px 18px 9px 12px;font:800 13.5px/1 inherit;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ff8fc0,#9b7bff);box-shadow:0 8px 18px -6px rgba(90,60,180,.65),0 0 14px rgba(127,233,255,.45);white-space:nowrap}
-.hl-more b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.3);font-size:15px}
-.hl-more[hidden]{display:none}
-/* 地図の下などに出す紹介カード（MapLibre の Popup でないもの） */
-.hl-card{position:relative;overflow:hidden;color:#eaf8ff!important;background:linear-gradient(160deg,rgba(24,40,96,.9),rgba(64,42,124,.86))!important;border:1.5px solid rgba(127,233,255,.9)!important;
-  box-shadow:0 0 18px rgba(127,233,255,.45),inset 0 0 18px rgba(127,233,255,.2)!important}
-.hl-card.hl-in{animation:hlCardIn .6s cubic-bezier(.2,.8,.3,1) both}
-.hl-card::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,rgba(127,233,255,.12) 0 1px,transparent 1px 4px);pointer-events:none}
-.hl-card b{color:#fff!important}.hl-card small{color:#cfe9ff!important}
-/* 地図をひらいたとき */
-.hl-open{animation:hlMapIn 1.3s cubic-bezier(.2,.8,.3,1)}
-@keyframes hlMapIn{0%{opacity:0;clip-path:inset(50% 0 50% 0);filter:brightness(1.5) saturate(.3)}45%{opacity:1;clip-path:inset(0);filter:brightness(1.25) saturate(.6)}100%{opacity:1}}
-.hl-sweep{position:absolute;left:0;right:0;height:60px;top:-60px;z-index:6;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(127,233,255,.55),transparent)}
-@media (prefers-reduced-motion:reduce){.hl-beam,.hl-ring,.hl-num,.hl-open,.hl-sweep,.maplibregl-popup .maplibregl-popup-content,.maplibregl-popup .maplibregl-popup-content::before{animation:none!important}.hl-sweep{display:none}}
-
-/* ==== /holo-map ==== */
 </style>
 
 <!-- ============ SPLASH ============ -->
@@ -3940,141 +4113,7 @@ html .hl-ring{box-shadow:0 0 6px #ffd6ea;opacity:.8}
   <main class="view" id="v-mypage">
     <div class="wrap">
       <section class="block">
-        <div class="head"><div><div class="eyebrow">MY PAGE</div><h2 id="myTitle">マイページ登録</h2></div></div><!--mpsafe--><div class="mps" data-noicon><div class="mps-top"><span class="mps-ph"><i>📱</i><em>🔒</em></span><div><b>安心してね</b><p><span class="nbk">身長・体重などは、</span><span class="nbk">お使いのスマホの中だけに</span><span class="nbk">保存するよ。</span></p></div></div><div class="mps-g"><p class="mps-h"><i>📱</i>スマホの中だけ（どこにも送らない）</p><div class="mps-chips"><span>📏 身長・体重</span><span>🤝 くわしい支援のチェック</span><span>📅 スケジュール</span><span>🗑️ ゴミの日</span></div></div></div><script>
-/* ==== holo-map ==== */
-const SCH_IC=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6" fill="none" stroke="#5A4FCF" stroke-width="2" stroke-linejoin="round"/><rect x="5" y="10" width="14" height="10" rx="1.5" fill="#FFE3EC" stroke="#5A4FCF" stroke-width="2"/><rect x="10" y="14" width="4" height="6" fill="#5A4FCF"/><circle cx="12" cy="8.6" r="1.6" fill="#FF6FA5"/></svg>`;
-function holoPin(el,color,num,i,ic){
-  if(!el||el.dataset.hl)return el;el.dataset.hl="1";
-  if(num!=null&&(i||0)>=(window.HOLO_FIRST||1e9))el.classList.add("hl-later");
-  el.style.setProperty("--hc",color||"#9b7bff");el.style.setProperty("--hd",((i||0)*.08)+"s");
-  if(num!=null){el.classList.add("hl-full");el.insertAdjacentHTML("beforeend",`<i class="hl-x hl-ring"></i><i class="hl-x hl-ring b"></i><i class="hl-x hl-beam"></i><i class="hl-x hl-dot"></i><b class="hl-x hl-num">${ic?`<em class="hl-ic">${ic}</em>`:""}${num}</b>`);
-    el.addEventListener("click",()=>{document.querySelectorAll(".hl-full.hl-on").forEach(x=>x.classList.remove("hl-on"));el.classList.add("hl-on")});}
-  else{el.classList.add("hl-add");if(getComputedStyle(el).position==="static")el.style.position="relative";el.insertAdjacentHTML("afterbegin",`<i class="hl-x hl-ring"></i><i class="hl-x hl-ring b"></i><i class="hl-x hl-beam"></i>`);if(ic)el.insertAdjacentHTML("beforeend",`<em class="hl-x hl-badge">${ic}</em>`)}
-  return el;
-}
-/* 近い順のピンは最初 HOLO_FIRST（10）か所だけ。地図の下の「地図に あと10か所」で増やして、見えるピンが全部入るように引く */
-function holoMore(map,box){
-  if(!box)return;const host=box.parentElement;if(getComputedStyle(host).position==="static")host.style.position="relative";
-  let btn=host.querySelector(".hl-more");
-  const later=()=>[...box.querySelectorAll(".hl-full.hl-later:not(.out)")];
-  if(!btn){btn=document.createElement("button");btn.type="button";btn.className="hl-more";host.appendChild(btn);
-    btn.addEventListener("click",e=>{e.stopPropagation();const L=later().slice(0,10);
-      L.forEach((el,k)=>{el.style.setProperty("--hd",(k*.08)+"s");el.classList.remove("hl-later")});
-      const b=new maplibregl.LngLatBounds();box.querySelectorAll(".hl-full:not(.hl-later):not(.out)").forEach(el=>{const v=(el.dataset.ll||"").split(",").map(Number);if(v[0])b.extend(v)});
-      if(!b.isEmpty())map.fitBounds(b,{padding:{top:80,bottom:70,left:30,right:30},maxZoom:16.5,duration:1300});btn._upd()})}
-  btn._upd=()=>{const n=later().length;btn.hidden=!n;btn.innerHTML=`<b>＋</b>地図に あと${Math.min(10,n)}か所`};
-  btn._upd();
-}
-function holoOpen(box){
-  if(box&&!box.dataset.hlio&&window.IntersectionObserver){box.dataset.hlio="1";new IntersectionObserver(es=>es.forEach(e=>box.classList.toggle("hl-paused",!e.isIntersecting))).observe(box)}
-  if(!box||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  const host=box.parentElement||box;if(getComputedStyle(host).position==="static")host.style.position="relative";
-  box.classList.remove("hl-open");void box.offsetWidth;box.classList.add("hl-open");box.addEventListener("animationend",function f(e){if(e.target===box){box.classList.remove("hl-open");box.removeEventListener("animationend",f)}});
-  const s=document.createElement("div");s.className="hl-sweep";s.style.top=(box.offsetTop-60)+"px";host.appendChild(s);
-  s.animate([{top:(box.offsetTop-60)+"px"},{top:(box.offsetTop+box.offsetHeight)+"px"}],{duration:1400,delay:150,easing:"ease-out",fill:"forwards"}).onfinish=()=>s.remove();
-}
-/* 11/18 本物の色の地図（全部の立体地図で共通。mode 3＝近づくと航空写真の地面と屋根、壁は窓） */
-function holoReal(map,RMODE){RMODE=RMODE||3;if(map&&map.getContainer)holoTouch(map);
-  /* 11/18 アップ（z16.4〜17.4）で立体の建物をうすくして、航空写真の本物の建物を見せる（立体の形は地図データの目安で、本物とちがうことがあるため）。?bld=box で前のまま */
-  const HF=!/[?&]bld=box\b/.test(location.search);if(!map||!map.getStyle)return;
-  const set=(id,k,v)=>{if(map.getLayer(id))try{map.setPaintProperty(id,k,v)}catch(e){}};
-  set("background","background-color","#F1EEE8");
-  map.getStyle().layers.forEach(l=>{const id=l.id;
-    if(l.type==="fill"){
-      if(/residential/.test(id))set(id,"fill-color","#ECE7DF");
-      else if(/commercial|retail/.test(id))set(id,"fill-color","#F3E8DC");
-      else if(/industrial|railway/.test(id))set(id,"fill-color","#E6E3E0");
-      else if(/school|university|kindergarten/.test(id))set(id,"fill-color","#F4EBCF");
-      else if(/hospital/.test(id))set(id,"fill-color","#F6E0E0");
-      else if(/wood|forest/.test(id)){set(id,"fill-color","#A9CF97");set(id,"fill-opacity",1)}
-      else if(/park|grass|pitch|track|cemetery|meadow|scrub/.test(id)){set(id,"fill-color","#C8E3B4");set(id,"fill-opacity",1)}
-      else if(/farmland/.test(id)){set(id,"fill-color","#E3E8C4");set(id,"fill-opacity",1)}
-      else if(/water/.test(id))set(id,"fill-color","#9DCAEB");
-    }
-    if(l.type==="line"){
-      if(/waterway/.test(id))set(id,"line-color","#8FC1E6");
-      else if(/park_outline/.test(id))set(id,"line-color","#B5D6A0");
-      else if(/hatching/.test(id))set(id,"line-color","#D8D2C8");
-      else if(/rail/.test(id))set(id,"line-color",/hatch|dash/.test(id)?"#FFFFFF":"#8E8C94");
-      else if(/motorway/.test(id))set(id,"line-color",/casing/.test(id)?"#C9A24A":"#F6CF6E");
-      else if(/trunk|primary/.test(id))set(id,"line-color",/casing/.test(id)?"#D8BE86":"#FBE3A6");
-      else if(/_link/.test(id))set(id,"line-color",/casing/.test(id)?"#D8BE86":"#FBE9BC");
-      else if(/path|pedestrian|footway|cycle/.test(id))set(id,"line-color","#CFC6B8");
-      else if(/casing/.test(id))set(id,"line-color","#D3CDC4");
-      else if(/road|highway|bridge|tunnel/.test(id))set(id,"line-color","#FFFFFF");
-      if(/boundary/.test(id))set(id,"line-color","#B7A9C9");
-    }
-    if(l.type==="symbol"){
-      if(/water/.test(id))set(id,"text-color","#3D7AAE");
-      else if(/highway-name|road/.test(id))set(id,"text-color","#6E6458");
-      else if(/label_(city|town|state|country)/.test(id))set(id,"text-color","#3A3A48");
-      else set(id,"text-color","#4F4D5C");
-    }
-  });
-  /* 建物：外壁の色（白・ベージュ・グレー・れんが）、高いビルはガラスとコンクリート */
-  const hid=["%",["abs",["to-number",["coalesce",["id"],["get","render_height"],0],0]],6];
-  const WALL=["#F4F1EC","#E9E3D9","#DCD8D2","#EDE4D6","#E3DCD3","#D9CFC4"];
-  set("building","fill-color",["match",hid,0,WALL[0],1,WALL[1],2,WALL[2],3,WALL[3],4,WALL[4],WALL[5]]);
-  set("building","fill-outline-color","#C9C1B5");
-  set("w-bline","line-color","#B3AA9D");set("w-hnum","text-color","#8C8478");
-  try{
-    const mk=(name,wall,win,frame,cw,ch,wx,wy,ww,wh,roof)=>{if(map.hasImage(name))map.removeImage(name);const c=document.createElement("canvas");c.width=cw;c.height=ch;const g=c.getContext("2d");
-      g.fillStyle=wall;g.fillRect(0,0,cw,ch);
-      /* 壁のざらつき */for(let i=0;i<cw*ch/6;i++){g.fillStyle=`rgba(0,0,0,${Math.random()*.035})`;g.fillRect(Math.random()*cw|0,Math.random()*ch|0,1,1)}
-      g.fillStyle=frame;g.fillRect(wx-1,wy-1,ww+2,wh+2);
-      const gr=g.createLinearGradient(wx,wy,wx+ww,wy+wh);gr.addColorStop(0,win);gr.addColorStop(1,"#6F8FA8");g.fillStyle=gr;g.fillRect(wx,wy,ww,wh);
-      g.fillStyle="rgba(255,255,255,.45)";g.fillRect(wx,wy,Math.max(1,ww/4),wh);
-      g.fillStyle="rgba(0,0,0,.08)";g.fillRect(0,ch-2,cw,2);
-      map.addImage(name,g.getImageData(0,0,cw,ch),{pixelRatio:2})};
-    mk("w-tall","#D6D8DC","#A9C3D8","#EEF0F2",16,20,3,4,10,11);
-    mk("w-tall2","#C3CAD2","#8FB1CC","#E4E8EC",16,20,2,3,12,13);
-    mk("w-h0","#F2EEE7","#C6D2DA","#F8F6F2",28,28,10,10,7,7);
-    mk("w-h1","#E8E1D6","#C3CFD8","#F4F0EA",28,28,10,10,7,7);
-    mk("w-h2","#DEDAD4","#C0CCD5","#EEEBE7",28,28,10,10,7,7);
-    mk("w-h3","#ECE3D5","#C5D0D8","#F6F0E8",28,28,10,10,7,7);
-    mk("w-h4","#D8C4B2","#BFCAD2","#E9DDD1",28,28,10,10,7,7);
-  }catch(e){}
-  try{map.setLight({anchor:"map",color:"#FFF8EC",intensity:.38,position:[1.4,210,40]})}catch(e){}
-  try{map.setSky&&map.setSky({"sky-color":"#9CC9EE","horizon-color":"#E6EEF4","fog-color":"#EEF1F3","sky-horizon-blend":.5,"horizon-fog-blend":.55,"fog-ground-blend":.3})}catch(e){}
-  /* 近づいたときだけ、航空写真をうすく重ねる（遠くでは読まない＝通信量をふやさない） */
-  try{
-    if(!map.getSource("aph"))map.addSource("aph",{type:"raster",tiles:["https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"],tileSize:256,maxzoom:18});
-    const R3=RMODE===3,R2=R3||RMODE===2,PZ=R3?15:12.5;
-    if(!map.getLayer("aph"))map.addLayer({id:"aph",type:"raster",source:"aph",minzoom:R2?PZ:16,paint:{"raster-opacity":R2?["interpolate",["linear"],["zoom"],PZ,0,PZ+1,.92]:["interpolate",["linear"],["zoom"],16,0,17,.45,18,.6],"raster-saturation":R2?.05:-.15,"raster-contrast":R2?.05:0,"raster-fade-duration":300}},map.getLayer("building")?"building":undefined);
-    /* 学区の色など、ページが足した地図の層は写真の上に出す */
-    try{const L=map.getStyle().layers,ai=L.findIndex(l=>l.id==="aph"),base=(map.getLayer("building")||{}).source;
-      L.forEach((l,k)=>{if(k<ai&&l.source&&l.source!==base&&!["aph","photo"].includes(l.source)&&/fill|line/.test(l.type)&&map.getLayer("building"))try{map.moveLayer(l.id,"building")}catch(e){}})}catch(e){}
-    /* real=2：地面は航空写真の本物の色。道は写真が見えるよう半透明に、建物は屋根らしいグレーと外壁 */
-    if(R2){map.getStyle().layers.forEach(l=>{if(l.type==="line"&&/road|highway|bridge|tunnel|motorway|trunk|primary|secondary|tertiary|minor|service|path/.test(l.id)&&!/rail/.test(l.id)){try{map.setPaintProperty(l.id,"line-opacity",["interpolate",["linear"],["zoom"],PZ,1,PZ+1,/casing/.test(l.id)?0:.42])}catch(e){}}});
-      const hid=["%",["abs",["to-number",["coalesce",["id"],["get","render_height"],0],0]],6];
-      if(!R3){try{map.setPaintProperty("building-3d","fill-extrusion-pattern",undefined)}catch(e){}}
-      if(!R3)try{map.setPaintProperty("building-3d","fill-extrusion-color",["case",[">",["coalesce",["get","render_height"],0],20],["match",hid,0,"#9FA8B2",1,"#B4BAC0",2,"#8E9AA6",3,"#C2C4C4",4,"#A9B3BC","#B8B4AE"],["match",hid,0,"#C9C3BA",1,"#B9B4AD",2,"#D6CFC4",3,"#A79F96",4,"#C4B6A6","#BDBAB5"]]);map.setPaintProperty("building-3d","fill-extrusion-opacity",.93)}catch(e){}
-      /* real=3：壁は窓の模様のまま、屋根だけ無地のふたをのせる（アップでも箱に見えず、上から見ると屋根の色） */
-      if(R3){try{const b3=map.getLayer("building-3d");map.setPaintProperty("building-3d","fill-extrusion-opacity",HF?["interpolate",["linear"],["zoom"],16.4,1,17.4,.1]:1);
-        if(!map.getLayer("w-roof"))map.addLayer({id:"w-roof",type:"fill-extrusion",source:b3.source,"source-layer":b3.sourceLayer||"building",minzoom:PZ,filter:b3.filter||["all"],
-          paint:{"fill-extrusion-base":["max",0,["-",["coalesce",["get","render_height"],0],.4]],"fill-extrusion-height":["+",["coalesce",["get","render_height"],0],.15],
-          "fill-extrusion-color":["case",[">",["coalesce",["get","render_height"],0],20],["match",hid,0,"#C9CED3",1,"#D6D9DC",2,"#BFC6CD",3,"#DADBDA","#CDD1D5"],["match",hid,0,"#C8BFB4",1,"#D4CABD",2,"#B9B4AF",3,"#D9CDBE",4,"#C6C3BF","#DCD3C8"]],
-          "fill-extrusion-opacity":HF?["interpolate",["linear"],["zoom"],16.4,1,17.4,.1]:1,"fill-extrusion-vertical-gradient":false}},(map.getStyle().layers.find(l=>l.type==="symbol")||{}).id)}catch(e){console.log(e)}}
-    }
-  }catch(e){}
-}
-/* 11/18 指の反応：①地図を1回タップすると指1本で動かせる（はじめは2本指＝ページのスクロールをじゃましない）。地図が画面から出たら2本指にもどす
-   ②動かしている間はホログラムの動きを止める ③画面のきめ細かさを2倍までにして軽く */
-function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.getContainer();
-  try{map.setPixelRatio&&map.setPixelRatio(Math.min(window.devicePixelRatio||1,2))}catch(e){}
-  map.on("movestart",()=>box.classList.add("hl-moving"));map.on("moveend",()=>box.classList.remove("hl-moving"));
-  const cg=map.cooperativeGestures;if(!cg||!cg.isEnabled||!cg.isEnabled())return;
-  const msg=box.querySelector(".maplibregl-mobile-message");if(msg)msg.textContent="地図を1回タップすると、指1本で動かせます";
-  let on=false,tm;
-  const free=()=>{if(on)return;on=true;cg.disable();box.classList.add("hl-free");
-    let h=box.querySelector(".hl-touch");if(!h){h=document.createElement("div");h.className="hl-touch";box.appendChild(h)}
-    h.textContent="指1本で動かせます";h.classList.remove("out");clearTimeout(tm);tm=setTimeout(()=>h.classList.add("out"),1600)};
-  const lock=()=>{if(!on)return;on=false;cg.enable();box.classList.remove("hl-free")};
-  map.on("click",free);map.on("touchstart",e=>{if(e.originalEvent&&e.originalEvent.touches&&e.originalEvent.touches.length>1)free()});
-  if(window.IntersectionObserver)new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.35)lock()}),{threshold:[0,.35,.6]}).observe(box);
-}
-/* ==== /holo-map ==== */
-/*kaord*/(function(){var B=["長男","次男","三男","四男","五男"],G=["長女","次女","三女","四女","五女"];function kids(){try{return JSON.parse(localStorage.getItem("wolly.kidsg")||"[]")||[]}catch(e){return[]}}function paint(){var a=document.querySelector(".kidadd");if(!a)return;var k=kids(),m=k.filter(function(x){return x.g=="m"}).length,f=k.filter(function(x){return x.g=="f"}).length;var h=a.querySelector("[data-kanum]");if(h)h.textContent=k.length?(k.length+1)+"人目のお子さんを登録しよう":"お子さんを登録しよう";var bm=a.querySelector("[data-kidng=m]"),bf=a.querySelector("[data-kidng=f]");if(bm)bm.innerHTML="男の子<small>"+(B[m]||(m+1)+"人目の男の子")+"</small>";if(bf)bf.innerHTML="女の子<small>"+(G[f]||(f+1)+"人目の女の子")+"</small>"}function go(){var L=document.getElementById("kidList");paint();if(L)new MutationObserver(paint).observe(L,{childList:true})}if(document.readyState=="loading")document.addEventListener("DOMContentLoaded",go);else go();document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#kidAdd");if(!b)return;var n=kids().length;setTimeout(function(){if(kids().length>n){b.textContent="✓ 記録したよ！";b.classList.add("ka-ok");setTimeout(function(){b.textContent="✓ 記録する";b.classList.remove("ka-ok")},1800)}},60)},true)})();</script><!--/mpsafe-->
+        <div class="head"><div><div class="eyebrow">MY PAGE</div><h2 id="myTitle">マイページ登録</h2></div></div><!--mpsafe--><div class="mps" data-noicon><div class="mps-top"><span class="mps-ph"><i>📱</i><em>🔒</em></span><div><b>安心してね</b><p><span class="nbk">身長・体重などは、</span><span class="nbk">お使いのスマホの中だけに</span><span class="nbk">保存するよ。</span></p></div></div><div class="mps-g"><p class="mps-h"><i>📱</i>スマホの中だけ（どこにも送らない）</p><div class="mps-chips"><span>📏 身長・体重</span><span>🤝 くわしい支援のチェック</span><span>📅 スケジュール</span><span>🗑️ ゴミの日</span></div></div></div><script>/*kaord*/(function(){var B=["長男","次男","三男","四男","五男"],G=["長女","次女","三女","四女","五女"];function kids(){try{return JSON.parse(localStorage.getItem("wolly.kidsg")||"[]")||[]}catch(e){return[]}}function paint(){var a=document.querySelector(".kidadd");if(!a)return;var k=kids(),m=k.filter(function(x){return x.g=="m"}).length,f=k.filter(function(x){return x.g=="f"}).length;var h=a.querySelector("[data-kanum]");if(h)h.textContent=k.length?(k.length+1)+"人目のお子さんを登録しよう":"お子さんを登録しよう";var bm=a.querySelector("[data-kidng=m]"),bf=a.querySelector("[data-kidng=f]");if(bm)bm.innerHTML="男の子<small>"+(B[m]||(m+1)+"人目の男の子")+"</small>";if(bf)bf.innerHTML="女の子<small>"+(G[f]||(f+1)+"人目の女の子")+"</small>"}function go(){var L=document.getElementById("kidList");paint();if(L)new MutationObserver(paint).observe(L,{childList:true})}if(document.readyState=="loading")document.addEventListener("DOMContentLoaded",go);else go();document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#kidAdd");if(!b)return;var n=kids().length;setTimeout(function(){if(kids().length>n){b.textContent="✓ 記録したよ！";b.classList.add("ka-ok");setTimeout(function(){b.textContent="✓ 記録する";b.classList.remove("ka-ok")},1800)}},60)},true)})();</script><!--/mpsafe-->
         <div class="profile-card" id="profileCard"></div>
         <!--rv-html--><div class="rv" id="rvBox" hidden><p class="rv-h">マイページを登録すると、<br class="rv-br">こんなことができるよ</p><p class="rv-s">お子さんの生まれた年月を入れるだけで、いまやることと締め切りをお知らせするよ。</p><p class="rv-t">💡 もらい損ねがなくなるよ</p><div class="rv-loss"><div><i>💴</i><span><b>児童手当</b><small>生まれて15日以内に申請</small><em>おくれると、さかのぼってもらえないことがあるよ</em></span></div><div><i>🎁</i><span><b>妊婦のための支援給付（2回目）</b><small>子ども1人 5万円・生まれて4か月まで</small><em>申請しないと、もらえないよ</em></span></div><div><i>🎒</i><span><b>小学校の入学準備金</b><small>年長さんの秋に申請</small><em>時期が来たらお知らせするよ</em></span></div></div><p class="rv-more"><b>ここにのせたのは、ほんの一部だよ。</b>ぜんぶは登録したあと、ホームの<span class="rv-nb">「🔔 Wollyからのお知らせ」</span>と<span class="rv-nb">「💰 もらえるお金」</span>で確認できるよ。</p><p class="rv-t">✨ こんなページが見やすくなるよ</p><ul class="rv-ls"><li><i>🔔</i><span><b>お子さんの名前つきのお知らせ</b><small>予防接種<span class="rv-nb">（インフルエンザ・</span><span class="rv-nb">おたふくかぜも）</span>・健診・申込みの時期と締め切り</small></span></li><li><i>📍</i><span><b>ぜんぶ家から近い順に</b><small>病院・歯医者・薬局・保育園・公園・習い事…が、市全体 → 家から近い順に</small></span></li><li><i>💰</i><span><b>もらえるお金</b><small>お子さんの時期のページから開く</small></span></li><li><i>📏</i><span><b>すくすくメモ</b><small>いまの身長・体重のめやすと服のサイズ</small></span></li><li><i>📅</i><span><b>きょうの予定と天気</b><small>朝・昼・夜にホログラムでお知らせ</small></span></li></ul><button type="button" class="rv-go" data-rvtry>いちどやってみよう（30秒）</button><p class="rv-n">名前は空でもOK。入れたことは、あとからいつでも変えられるよ。</p></div><!--/rv-html-->
         <!--lr-html--><div class="lr" id="lrBox" hidden><p class="lr-h"><span class="lr-ic" aria-hidden="true">💬</span>LINEで友だちになって<br class="lr-br">登録してね</p><p class="lr-s">Wollyの公式LINEと友だちになると、スマホを変えても登録が消えないよ。Wollyからのお知らせも届くんだ。</p><a class="lr-go" id="lrGo" href="https://liff.line.me/2007823365-uKMWUp75?reg=1" rel="noopener">LINEで友だちになって登録</a><p class="lr-n">下の区やお子さんの年齢は、LINEなしでも「このスマホに保存」して使えるよ。</p></div><!--/lr-html--><form class="form" id="myForm" novalidate>
@@ -4123,7 +4162,7 @@ function holoTouch(map){if(!map||map._wtouch)return;map._wtouch=1;const box=map.
 </nav>
 
 <script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");/*app-fwd*/if(st&&/^\/?app(-demo)?\.html/.test(st)){try{sessionStorage.setItem("wolly.fwd",st.replace(/^\//,""))}catch(e){}var n=0,go=function(){var f=sessionStorage.getItem("wolly.fwd");if(!f)return;sessionStorage.removeItem("wolly.fwd");location.replace(f)},own=function(){window.liffReady=new Promise(function(res){var sc=document.createElement("script");sc.src="https://static.line-scdn.net/liff/edge/2/sdk.js";sc.onload=function(){try{liff.init({liffId:/fujimi/.test(location.pathname)?"2007823365-uKMWUp75":"2007823365-uKMWUp75"}).then(function(){res(true)},function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});return window.liffReady},w=function(){if(window.liffReady&&window.liffReady.then){window.liffReady.then(go,go);return}if(++n>15){own().then(go,go);return}setTimeout(w,100)};setTimeout(w,100)}/*/app-fwd*/if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
-<script>/*vcheck*/(function(){var V="12291117";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12291156";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6538,7 +6577,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12291117");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12291156");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -8271,7 +8310,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12291117" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12291156" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8295,7 +8334,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12291117`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12291156`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9602,8 +9641,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12291117").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12291117").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12291156").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12291156").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
@@ -9979,9 +10018,7 @@ window.wxrRun=run;
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){run();new MutationObserver(later).observe(document.body,{childList:true,subtree:true,characterData:true})});
 else{run();new MutationObserver(later).observe(document.body,{childList:true,subtree:true,characterData:true})}
 })();
-/*/wx-real*/</script
-
-<!--imgcalm--><style>/*imgcalm-css*/
+/*/wx-real*/</script><!--imgcalm--><style>/*imgcalm-css*/
 img.ic-w{opacity:0!important}
 img.ic-f{transition:opacity .45s ease!important}
 :where(.fimg){background-color:#F4F1FF}
@@ -10023,7 +10060,6 @@ function scan(n){if(!n||n.nodeType!==1)return;if(n.tagName==="IMG")take(n);else{
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="attributes"){var im=m.target;if(im.tagName==="IMG"){im._icx=0;take(im)}continue}for(var j=0;j<m.addedNodes.length;j++)scan(m.addedNodes[j])}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["src"]});
 document.querySelectorAll("img").forEach(function(im){if(im.complete&&im.src)SEEN.add(im.src)});
 })();</script><!--/imgcalm-->
->
 <!--check-mode--><style>
 .ckb{position:absolute;top:2px;left:2px;z-index:60;background:#FF2D7A;color:#fff;font:700 11px/1.3 system-ui,sans-serif;padding:1px 6px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.3);pointer-events:none;white-space:nowrap}
 .ckfix{position:fixed;left:8px;top:calc(8px + env(safe-area-inset-top,0px));z-index:99999;background:#FF2D7A;color:#fff;font:700 12px/1.4 system-ui,sans-serif;padding:3px 10px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.3);pointer-events:none;max-width:80vw}
