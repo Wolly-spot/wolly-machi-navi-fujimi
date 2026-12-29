@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:16:07+09:00",
+ "updatedAt": "2026-12-29T19:41:50+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -13,6 +13,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732780/image1.jpg",
    "date": "2026-12-28",
    "added": "2026-12-28T19:14:18+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3732308,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3732308.html",
+   "title": "⭐︎全品30%OFF⭐︎",
+   "shop": "aimerfeel",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732308/image1.jpg",
+   "date": "2026-12-27",
+   "added": "2026-12-29T19:41:50+09:00",
    "rank": 0
   },
   {
@@ -1117,6 +1129,18 @@
   },
   {
    "kind": "shop",
+   "id": 3732830,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3732830.html",
+   "title": "♡おすすめパールアイテム♡",
+   "shop": "LUPIS",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732830/image1.jpg",
+   "date": "2026-12-28",
+   "added": "2026-12-29T19:41:50+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
    "id": 3730125,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3730125.html",
    "title": "【ご入学・ご入社おめでとうございます！】 ORIHICAフレッシャーズ応援フェア開催中！",
@@ -1985,7 +2009,7 @@
    "kind": "event",
    "id": 3362854,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3362854.html",
-   "title": "【長期出店】話題のSIXPAD製品を実際にお試しいただける体験受注会を開催！",
+   "title": "話題のSIXPAD製品を実際にお試しいただける体験受注会を開催！",
    "shop": "",
    "cat": "おすすめ",
    "period": "2026/4/1(水)～2027/3/31(水) ※12/29～1/3 年末年始催事休業",
