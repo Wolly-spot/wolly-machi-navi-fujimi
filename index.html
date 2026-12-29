@@ -418,7 +418,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .page{opacity:0;transition:opacity .6s ease .1s;/*calm-home*/
   padding-bottom:calc(var(--tabbar) + 40px + env(safe-area-inset-bottom,0px))}
 body.is-ready .page{opacity:1;transform:none}
-body.calm-start .view.on{animation:none}/*calm-home*/
+body.calm-start .view.on{animation:none}
+.view.on.calm-seen{animation:none!important}/*calm2*//*calm-home*/
 .wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent)}
 
@@ -2138,7 +2139,19 @@ html[data-theme="dark"] .wxt{color:#d9d4ff}
 .gm-save{background:#5A5AEF;color:#fff}
 .gm-off{background:var(--accent-soft,#F1ECFF);color:#5A5AEF!important}
 .wxt.kesa-off{display:none!important}
-/*/kesa-css*//*chiiki-css*/
+/*/kesa-css*//*gny-css*/
+.gny{display:flex;align-items:center;gap:10px;margin:8px 2px 0;padding:9px 12px;border-radius:16px;background:linear-gradient(100deg,#FFF0F7,#F3EEFF 55%,#EAF6FF);border:1px solid #F1D9EC;color:#33365A;font-size:13px;text-decoration:none;box-shadow:0 6px 14px -10px rgba(90,90,239,.45)}
+.gny .gny-i{font-size:20px;line-height:1}.gny b{font-weight:500}.gny small{display:block;font-size:11px;color:#7A7D9C;margin-top:1px}
+.gny .gny-l{margin-left:auto;font-size:10px;padding:2px 7px;border-radius:99px;background:#FF5FA2;color:#fff;white-space:nowrap}
+.gny-pop h3{margin:0 0 4px}.gny-pop .gny-sub{font-size:12px;color:#6B6E8E;margin:0 0 12px}
+.gny-row{display:flex;gap:10px;align-items:flex-start;padding:10px 11px;margin:0 0 8px;border-radius:14px;background:#fff;border:1px solid #ECE8F7}
+.gny-row .gr-e{font-size:22px;line-height:1.1}.gny-row b{display:block;font-weight:500;font-size:14px}
+.gny-row .gr-d{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;font-size:12px}
+.gny-row .gr-d span{padding:3px 8px;border-radius:99px;background:#F4F1FF}.gny-row .gr-d span.gone{opacity:.5;text-decoration:line-through}
+.gny-row .gr-d span.nx{background:#FFE6F1;color:#C2306F}
+.gny-off{padding:10px 12px;border-radius:14px;background:#F6F7FA;font-size:13px;margin:4px 0 10px}
+.gny-note{font-size:11.5px;color:#6B6E8E;margin:10px 0 0;line-height:1.6}
+/*/gny-css*//*chiiki-css*/
 .ck{margin:0 0 18px;position:relative;border-radius:24px;padding:14px 14px 12px;background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(246,244,255,.92));
   box-shadow:0 0 0 1.5px rgba(255,255,255,.95),0 0 0 3px rgba(190,180,255,.35),0 16px 30px -22px rgba(60,50,140,.55)}
 .ck-h{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:4px}
@@ -4101,7 +4114,7 @@ html.mms-lock,html.mms-lock body{overflow:hidden}
 </nav>
 
 <script>/*deep-flat*/(function(){try{var u=new URL(location.href),st=u.searchParams.get("liff.state");/*app-fwd*/if(st&&/^\/?app(-demo)?\.html/.test(st)){try{sessionStorage.setItem("wolly.fwd",st.replace(/^\//,""))}catch(e){}var n=0,go=function(){var f=sessionStorage.getItem("wolly.fwd");if(!f)return;sessionStorage.removeItem("wolly.fwd");location.replace(f)},own=function(){window.liffReady=new Promise(function(res){var sc=document.createElement("script");sc.src="https://static.line-scdn.net/liff/edge/2/sdk.js";sc.onload=function(){try{liff.init({liffId:/fujimi/.test(location.pathname)?"2007823365-uKMWUp75":"2007823365-uKMWUp75"}).then(function(){res(true)},function(){res(false)})}catch(e){res(false)}};sc.onerror=function(){res(false)};document.head.appendChild(sc)});return window.liffReady},w=function(){if(window.liffReady&&window.liffReady.then){window.liffReady.then(go,go);return}if(++n>15){own().then(go,go);return}setTimeout(w,100)};setTimeout(w,100)}/*/app-fwd*/if(st){var q=new URLSearchParams(st.replace(/^[^?]*\?/,"").replace(/#.*$/,""));u.searchParams.delete("liff.state");q.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});var h=(st.match(/#.*$/)||[""])[0];history.replaceState(history.state,"",u.pathname+u.search+(h||u.hash))}if(/[?&]to=/.test(location.search))window.W_DEEP=1}catch(e){}})();/*/deep-flat*/</script>
-<script>/*vcheck*/(function(){var V="12291156";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
+<script>/*vcheck*/(function(){var V="12291214";if(/localhost|127\.0\.0\.1/.test(location.host)||V.indexOf("{")===0)return;function chk(){try{fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){t=(t||"").trim();if(!t||t===V)return;var k="wolly.vre";if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t);var u=new URL(location.href);u.searchParams.set("v",t);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();/*/vcheck*/</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -6516,7 +6529,7 @@ function openViewer(id,title){
   const v=$("#viewer");
   $("#vTitle").textContent=title||"";v.classList.remove("ready");
   /* 11/18 LINEの中のブラウザが前のページを覚えていて古いまま出ることがある → 公開のたびに変わる番号（?v=）を付けて、いつも新しいページを読む */
-  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12291156");
+  let u=PAGES_BASE+id.replace(/^[^?#]+/,m=>m+".html");u=u.replace(/^([^#]*)/,m=>m+(m.includes("?")?"&":"?")+"v=12291214");
   const f=freshFrame(u,title);
   f.onload=()=>{v.classList.add("ready");sendHome()};
   v.hidden=false;void v.offsetWidth;v.classList.add("on");viewerOpen=true;/*lk*/try{lkViewer(id)}catch(e){}
@@ -7450,6 +7463,8 @@ function gomiGet(){const o=gomiMan();if(o&&o.c===gomiCity())return o;const a=gom
 function gomiOn(d){const o=gomiGet();if(!o)return null;const C=GOMI_C[o.c];GOMI_K=C.k;C.k.forEach(k=>GOMI_COL[k[0]]=k[6]);
   const md=String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");if(C.x.includes(md))return [];
   const iso=d.getFullYear()+"-"+md,w=d.getDay(),sp=C.a[o.ai][2];return C.k.filter(k=>(sp[k[0]]||[]).some(v=>v===w||v===iso))}
+function gomiNyOff(){const o=gomiGet();if(!o)return "";const x=GOMI_C[o.c].x;if(!x.length)return "";const f=v=>+v.slice(0,2)+"/"+(+v.slice(3));return f(x[0])+"〜"+f(x[x.length-1])}
+function gomiNyNote(){const o=gomiGet();if(!o)return "";return o.c==="富士見市"?"富士見市の12/31の収集は、市のお知らせでたしかめてね。":""}
 /*/gomi-fujimi*/
 /* 警報・注意報（気象庁の新しい防災気象情報 r8。さいたま市=1110000） */
 const WARN_N={"02":"暴風雪警報","03":"大雨警報","04":"洪水警報","05":"暴風警報","06":"大雪警報","10":"大雨注意報","12":"大雪注意報","13":"風雪注意報","14":"雷注意報","15":"強風注意報","17":"融雪注意報","18":"洪水注意報","20":"濃霧注意報","21":"乾燥注意報","23":"低温注意報","24":"霜注意報","25":"着氷注意報","26":"着雪注意報","32":"暴風雪特別警報","33":"大雨特別警報","35":"暴風特別警報","36":"大雪特別警報"};
@@ -7714,7 +7729,34 @@ if(typeof wx2Paint==="function"){const _w2=wx2Paint;wx2Paint=function(){_w2.appl
 [300,2500,7000].forEach(ms=>setTimeout(kesaInit,ms));
 setInterval(kesaInit,20*60e3);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)kesaInit()});
-/*/kesa-js*//*chiiki-js*/
+/*/kesa-js*//*gny-js*/
+function gnyOn(t){t=t||new Date();const m=t.getMonth()+1,d=t.getDate();return (m===12&&d>=20)||(m===1&&d<=7)}
+function gnyYear(t){t=t||new Date();return t.getMonth()===11?t.getFullYear():t.getFullYear()-1}
+function gnyFmt(d){return `${d.getMonth()+1}/${d.getDate()}（${WD[d.getDay()]}）`}
+function gnyData(){const Y=gnyYear(),out=[];if(!gomiGet())return null;gomiOn(new Date(Y,11,31));
+  const K=(typeof GOMI_K!=="undefined"?GOMI_K:[]);
+  K.forEach(k=>{let last=null,first=null;
+    for(let i=31;i>=15;i--){const d=new Date(Y,11,i),g=gomiOn(d)||[];if(g.some(x=>x[0]===k[0])){last=d;break}}
+    for(let i=1;i<=20;i++){const d=new Date(Y+1,0,i),g=gomiOn(d)||[];if(g.some(x=>x[0]===k[0])){first=d;break}}
+    if(last||first)out.push({k,last,first})});
+  return out}
+function gnyHtml(){if(!gnyOn())return "";const L=gnyData();
+  return `<a class="gny" href="#" data-gny><span class="gny-i">🎍</span><span><b>年末年始のゴミの日</b><small>${L?"年内さいごと、年明けの日をチェック":"住所を入れると、あなたの地区の日がわかるよ"}</small></span><span class="gny-l">期間限定</span></a>`}
+function gnyPop(){const L=gnyData(),now=new Date();now.setHours(0,0,0,0);
+  let h=`<div class="gny-pop"><p class="rm-eb">NEW YEAR</p><h3>🎍 年末年始のゴミの日</h3>`;
+  if(!L){h+=`<p class="gny-off">マイページに区と町名を入れるか、ゴミの曜日をえらぶと、あなたの地区の年末年始の日がわかるよ。</p><a class="kn-go" href="#gomi" data-gny-set>ゴミの曜日をえらぶ ›</a></div>`;return h}
+  h+=`<p class="gny-sub">あなたの地区の収集日だよ。</p><div class="gny-off">🎍 ${esc((typeof gomiNyOff==="function"&&gomiNyOff())||"1/1〜1/3")} は、ゴミの収集はお休み</div>`;
+    L.forEach(r=>{const a=r.last,b=r.first,ga=a&&a<now;
+    h+=`<div class="gny-row"><span class="gr-e">${r.k[1]}</span><span><b>${esc(r.k[2])}</b><span class="gr-d">${a?`<span class="${ga?"gone":"nx"}">年内さいご ${gnyFmt(a)}</span>`:""}${b?`<span>年明け ${gnyFmt(b)}から</span>`:""}</span></span></div>`});
+  const nt=(typeof gomiNyNote==="function")?gomiNyNote():"";
+  h+=`<p class="gny-note">${nt?esc(nt)+"<br>":""}出すのは、いつもどおり朝のうちに。さいごは市のお知らせでもたしかめてね。</p></div>`;return h}
+function gnyPaint(){const el=document.getElementById("kesaCard");if(!el)return;let b=el.querySelector(".gny");const h=gnyHtml();
+  if(!h){if(b)b.remove();return}const t=document.createElement("div");t.innerHTML=h;const nb=t.firstElementChild;
+  if(b){if(b.outerHTML!==nb.outerHTML)b.replaceWith(nb)}else el.appendChild(nb)}
+{const _kr=kesaRender;kesaRender=function(){const r=_kr.apply(this,arguments);try{gnyPaint()}catch(e){}return r}}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-gny]");if(a){e.preventDefault();openPop(gnyPop(),"年末年始のゴミの日","holo");return}
+  if(e.target.closest("[data-gny-set]")){const x=document.querySelector("#rmOv [data-rmx]");if(x)x.click()}});
+/*/gny-js*//*chiiki-js*/
 /* ===== きょうの地域（11/26 見本） ===== */
 function ckHoli(d){return d.getDay()===0||(typeof SOS_HOLI!=="undefined"&&SOS_HOLI.includes(ymd(d)))}
 function ckStamp(iso){const t=new Date(iso);if(isNaN(t))return"";const n=new Date(),same=t.toDateString()===n.toDateString();
@@ -8248,7 +8290,7 @@ function acDesc(t,to){if(AC_D[t])return AC_D[t];
   return t+"のことを見られるよ。"}
 function acPeekOpen(a){acPeekClose(true);const ic=a.querySelector(".o").innerHTML,t=a.dataset.acn,k=a.style.getPropertyValue("--k");
   const d=acDesc(t,a.dataset.acto||"");const mp=acMp(t,a),ck=a.dataset.ack,ch=AC_IMG.has(ck)?ck:"";const w=document.createElement("div");w.id="acPeek";w.style.setProperty("--k",k);
-  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12291156" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
+  w.innerHTML=`<div class="acp-c" data-notel role="dialog" aria-label="${esc(t)}">${ch?`<img class="acp-ch" src="${PAGES_BASE}ac-img/ac_${ch}.webp?v=12291214" alt="" onerror="this.remove()">`:""}<span class="acp-o">${ic}</span><b>${esc(t)}</b>${acKnSay(a)}<p>${esc(d)}</p>${mp?`<p class="acp-mp"><i>👤</i>${esc(mp)}</p>`:""}<button type="button" class="acp-go" aria-label="ひらく">›</button><button type="button" class="acp-x">とじる</button></div>`;
   document.body.appendChild(w);w._a=a;requestAnimationFrame(()=>w.classList.add("on"));
   /*acpIn-js*/const im=w.querySelector(".acp-ch");if(im){const t0=performance.now(),go=()=>setTimeout(()=>im.classList.add("in"),Math.max(0,150-(performance.now()-t0)));im.complete&&im.naturalWidth?go():im.addEventListener("load",go)}
   w.addEventListener("click",e=>{if(e.target.closest(".acp-go")){const a=w._a;acPeekClose();acGo(a);return}if(e.target.closest(".acp-x")||!e.target.closest(".acp-c"))acPeekClose()})}
@@ -8272,7 +8314,7 @@ function acFlash(to){if(!to)return;setTimeout(()=>{const c=[...document.querySel
 function acReturn(){const y=acFrom?acFrom.y:0,to=acFrom&&acFrom.to,hl=acFrom&&acFrom.hl;acFrom=null;acPaint();if(viewerOpen&&sheetKind==="cats-all"){closeViewer();acFlash(to);return}
   closeViewer();const fin=()=>setTimeout(()=>{const sh=$("#sheet");if(sh)sh.scrollTop=y;acFlash(to)},80);if(hl){let k=0;const step=()=>{if((history.state&&history.state.acList)||location.hash==="#cats-all"||++k>12){removeEventListener("popstate",step);if(location.hash!=="#cats-all")location.hash="cats-all";fin();return}history.back()};addEventListener("popstate",step);history.back()}else{location.hash="cats-all";fin()}}
 /*acpPre*/ /* 12/20 一覧で見えている丸のMonちゃんを先に読んでおく（タップしたときにすぐ出るように） */
-const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12291156`}
+const acPreS=new Set();function acPre(ck){if(!ck||!AC_IMG.has(ck)||acPreS.has(ck))return;acPreS.add(ck);const i=new Image();i.decoding="async";i.src=`${PAGES_BASE}ac-img/ac_${ck}.webp?v=12291214`}
 let acPreIO=null;function acPreWatch(){const bs=document.querySelectorAll("#sheetBody .acb[data-ack]");if(!bs.length)return;if(!("IntersectionObserver" in window)){bs.forEach(b=>acPre(b.dataset.ack));return}
   if(acPreIO)acPreIO.disconnect();acPreIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){acPre(e.target.dataset.ack);acPreIO.unobserve(e.target)}}),{rootMargin:"200px 0px"});bs.forEach(b=>{if(!acPreS.has(b.dataset.ack))acPreIO.observe(b)})}
 new MutationObserver(()=>{if(sheetKind==="cats-all"){acPreWatch();try{ageFitPaint()}catch(e){}}}).observe(document.getElementById("sheetBody")||document.body,{childList:true});
@@ -9101,7 +9143,8 @@ let seen=false;try{seen=localStorage.getItem(SPL_KEY)===today;localStorage.setIt
 if((seen||window.W_DEEP)&&!location.hash.includes("splash")){done=true;splash.hidden=true;document.body.classList.add("is-ready")}
 else{document.body.classList.add("is-loading");leafShine();raf=requestAnimationFrame(tick)}
 })();
-/*calm-home*/(function(){var b=document.body;b.classList.add("calm-start");function off(){b.classList.remove("calm-start");removeEventListener("pointerdown",off,true);removeEventListener("keydown",off,true)}addEventListener("pointerdown",off,true);addEventListener("keydown",off,true);setTimeout(off,8000)})();
+/*calm2*/(function(){var mo=new MutationObserver(function(ms){ms.forEach(function(m){var v=m.target;if(v.classList.contains("calm-seen")&&!v.classList.contains("on"))v.classList.remove("calm-seen")})});document.querySelectorAll(".view").forEach(function(v){mo.observe(v,{attributes:true,attributeFilter:["class"]})})})();
+/*calm-home*/(function(){var b=document.body;b.classList.add("calm-start");function off(){document.querySelectorAll(".view.on").forEach(function(v){v.classList.add("calm-seen")});b.classList.remove("calm-start");/*calm2*/removeEventListener("pointerdown",off,true);removeEventListener("keydown",off,true)}addEventListener("pointerdown",off,true);addEventListener("keydown",off,true);setTimeout(off,8000)})();
 </script>
 
 
@@ -9579,8 +9622,8 @@ let RAWQ="";function setRaw(v){RAWQ=(v||"").normalize("NFKC").replace(NOISE,"").
 function qph(ws){const k=ws.join("|")+"#"+RAWQ;if(k===QPK&&QP)return QP;const list=ws.map(qk);const j=qk(RAWQ||ws.join(""));if(ws.length>1||RAWQ)list.push(j);QPK=k;QP={list,all:Math.max(3,j.length)};return QP}
 function load(){if(DATA)return Promise.resolve(DATA);
   const base=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?location.origin+"/pages/":"https://wolly-spot.github.io/wolly-machi-navi-fujimi/pages/";
-  const kp=fetch(base+"near-data/tel-kana.json?v=12291156").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
-  return Promise.all([fetch(base+"near-data/tel.json?v=12291156").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
+  const kp=fetch(base+"near-data/tel-kana.json?v=12291214").then(r=>r.json()).then(d=>{KANA=d}).catch(()=>{});
+  return Promise.all([fetch(base+"near-data/tel.json?v=12291214").then(r=>r.json()),kp]).then(([d])=>{DATA=d.map(r=>({n:r[0],t:r[1],c:r[2],w:r[3],ll:r[4]?[r[4],r[5]]:null,note:r[6]||"",key:nz(r[0]+" "+(r[6]||"")),nk:nz(r[0]),a:r[8]||"",u:r[9]||"",ky:r[7]?nz(r[7]):"",ph:(()=>{let q=phon(r[7]||toKana(r[0]));SYN.forEach(([a,b])=>q=q.replace(a,b));return q})()}));return DATA})
     .catch(()=>{DATA=[];return DATA})}
 /* 聞きとった文 → キーワード */
 function terms(text){let s=(text||"").normalize("NFKC").replace(NOISE," ");
