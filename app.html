@@ -10518,6 +10518,9 @@ function gateInit(){
   if(GQ==="0"){gOff();return}
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked"){gOn(GQ==="1"?"start":GQ);return}
   if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
+  /* 12/29 ホーム画面のアイコン（スタンドアロン）では出さない。アイコンの中のLINEログインはSafariにもどってしまい、アプリが覚えられず毎回出ていた（まなさん） */
+  var SA=(navigator.standalone===true)||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+  if(SA){lsS(EK,"1");return}
   if(friendOk()){setTimeout(function(){gCheck(true)},2500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
   gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
 }
