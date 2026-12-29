@@ -10249,6 +10249,7 @@ html.ad-gate body>div:has(>lui-alert),html.ad-gate lui-alert{position:relative;z
 .mr-x{display:block;width:100%;margin-top:6px;border:0;background:none;color:#6B6F8C;font-family:inherit;font-size:13px;padding:8px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.mr-card,.mr-st li,.mr-ov{transition:none}}
 @media (max-width:359px){.mps-c ul{font-size:10.5px}.mps-c b{font-size:15px}}
+#pairDone{position:fixed;inset:0;z-index:99990;background:rgba(40,42,80,.35);display:flex;align-items:center;justify-content:center;padding:24px}#pairDone .pd-c{background:#fff;border-radius:22px;padding:24px 20px;text-align:center;max-width:320px;box-shadow:0 18px 50px rgba(60,50,140,.25)}#pairDone b{font-size:17px}#pairDone p{margin:12px 0 18px;line-height:1.7;font-size:14px}#pairDone button{border:0;border-radius:99px;padding:11px 28px;background:linear-gradient(135deg,#FF5FA2,#B977FF);color:#fff;font:inherit;font-weight:500}
 </style>
 <script>/*appwork*/(function(){
 var API="https://script.google.com/macros/s/AKfycbwv5gVNmYIem_rxce3Zo50cPFtFQ2duU6PqFN61-bjXfDycVBzF3nqpSZwsPaLe26aFSQ/exec";
@@ -10263,6 +10264,19 @@ var D=null,at=0,busy=false;
 var INLINE=(/\bLine\//i.test(navigator.userAgent||"")&&/LIFF/i.test(navigator.userAgent||""));
 var LIFFID=FJ?"2007823365-uKMWUp75":"2007823365-Ckc0dnQW";
 var LK=FJ?"wollyF.linked":"wolly.linked";
+/* 12/29 ホーム画面のアイコン（Safariと別のアプリ）：LINEのログインはSafariにもどってしまうので、
+   アイコンが作ったでたらめな番号（PK）でサーバーにアクセストークンを10分あずけ、アイコンが受けとるときにサーバーが作る「この端末のカギ」（dk:、期限なし）を AK に覚える。まなさん「情報が共有されてない」 */
+var SA=/[?&]gate=sa\b/.test(location.search)||(navigator.standalone===true)||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+var AK=FJ?"wollyF.at":"wolly.at",PK=FJ?"wollyF.pair":"wolly.pair";
+function rid(){var c="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789",a=new Uint8Array(32),o="";crypto.getRandomValues(a);for(var i=0;i<32;i++)o+=c[a[i]%c.length];return o}
+function napi(action,payload,t){return fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:action,idToken:t||"",payload:payload||{}})}).then(function(x){return x.json()})}
+async function pairGet(){var pid=lsG(PK);if(!SA||!pid)return false;
+  try{var r=await napi("naviPairGet",{pid:pid});var t=r&&r.ok&&r.data&&r.data.token;
+    if(t){lsS(AK,t);lsS(PK,null);lsS(LK,"1");tap("アイコンにLINEのログインがとどいた");location.reload();return true}}catch(e){}
+  return false}
+document.addEventListener("visibilitychange",function(){if(!document.hidden)pairGet()});
+window.addEventListener("pageshow",function(){pairGet()});
+if(SA){var _pn=0,_pt=setInterval(function(){if(!lsG(PK)||++_pn>200){clearInterval(_pt);return}if(!document.hidden)pairGet()},3000)}  /* ログインの画面からもどったのに気づけないときも、3秒ごとに10分まで見る */
 function lsG(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsS(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
 function tap(t){try{wTap("Wollyアプリ："+t)}catch(e){}}
@@ -10272,10 +10286,19 @@ function bLiff(){if(window.liffReady)return window.liffReady;
   return window.liffReady}
 (function(){var q=new URLSearchParams(location.search);
   if(!INLINE&&!MOCK&&(lsG(LK)||(q.has("code")&&q.has("state"))||q.has("liff.state")))bLiff()})();
+(function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||INLINE||MOCK)return;
+  bLiff().then(async function(ok){if(!ok||!window.liff||!liff.isLoggedIn())return;var at=null;try{at=liff.getAccessToken()}catch(e){}if(!at)return;
+    try{var r=await napi("naviPairPut",{pid:pid},"at:"+at);if(!(r&&r.ok))return}catch(e){return}
+    tap("Safariでログインしてアイコンにわたした");
+    try{var u=new URL(location.href);u.searchParams.delete("pair");history.replaceState(null,"",u.toString())}catch(e){}
+    if(SA)return;
+    var d=document.createElement("div");d.id="pairDone";d.innerHTML='<div class="pd-c"><b>✅ LINEにログインできたよ</b><p>ホーム画面の<br><b>アイコンにもどってね</b>。<br>登録した内容が、アイコンのアプリにも出るよ。</p><button type="button">とじる</button></div>';
+    d.querySelector("button").onclick=function(){d.remove()};
+    var add=function(){document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add)})})();
 function link(where){tap("LINEでつなぐを押した");
   bLiff().then(function(ok){if(!ok||!window.liff){alert("LINEにつなげなかったよ。電波のよいところで、もう一度ためしてね");return}
-    try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);lsS(LK,"1");liff.login({redirectUri:u.toString()})}catch(e){}})}
-function unlink(){tap("LINEとのつながりを切った");lsS(LK,null);lsS(FJ?"wollyF.everok":"wolly.everok",null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
+    try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);if(SA){var pid=rid();lsS(PK,pid);u.searchParams.set("pair",pid)}lsS(LK,"1");liff.login({redirectUri:u.toString()})}catch(e){}})}
+function unlink(){tap("LINEとのつながりを切った");if(lsG(AK))napi("naviPairForget",{},lsG(AK)).catch(function(){});lsS(LK,null);lsS(AK,null);lsS(PK,null);lsS(FJ?"wollyF.everok":"wolly.everok",null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
 function mu(q){return MEM+"?"+q+(FJ?"&area=fujimi":"")}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function el(h){var d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
@@ -10286,6 +10309,7 @@ function relogin(){try{var k="wolly.relog",l=+sessionStorage.getItem(k)||0;if(Da
   var u=new URL(location.href);["code","state","liffClientId","liffRedirectUri","liffIsEscapedFromApp"].forEach(function(x){u.searchParams.delete(x)});u.hash=location.hash;
   tap("LINEのログインが切れたので、もう一度ログイン");try{liff.logout()}catch(e){}liff.login({redirectUri:u.toString()});return true}catch(e){return false}}
 async function token(){
+  if(SA&&!INLINE&&lsG(AK)){var lo=false;try{if(window.liffReady)await window.liffReady;lo=!!(window.liff&&liff.isLoggedIn&&liff.isLoggedIn())}catch(e){}if(!lo)return lsG(AK)}
   try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){if(!INLINE&&expired()){var ak=null;try{ak=liff.getAccessToken()}catch(e){}if(ak)return "at:"+ak;  /* 12/28 1時間で切れるIDトークンのかわりに、30日つかえるLINEのアクセストークン（ログインしなおさない） */
     if(relogin())await new Promise(function(){});return null}var t=liff.getIDToken()||null;if(t&&!INLINE&&!lsG(LK)){lsS(LK,"1");tap("LINEとつながった")}return t}}catch(e){}
   return null}
@@ -10307,7 +10331,7 @@ async function call(action,payload){
   var idToken=await token();if(!idToken){var e=new Error("noline");e.code="noline";throw e}
   var r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"user",action:action,idToken:idToken,payload:payload||{}})});
   var o=await r.json();
-  if(!o.ok&&o.code==="auth"&&!INLINE){lsS(LK,null);try{liff.logout()}catch(x){}var e3=new Error("noline");e3.code="noline";throw e3}
+  if(!o.ok&&o.code==="auth"&&!INLINE){lsS(LK,null);lsS(AK,null);try{liff.logout()}catch(x){}var e3=new Error("noline");e3.code="noline";throw e3}
   if(!o.ok){var e2=new Error(o.error||"うまくいかなかったよ");e2.code=o.code;throw e2}return o.data}
 var SC={"採用":"#FF5FA2","選考中":"#B977FF","不採用":"#9AA0C0","就業済み":"#9AA0C0","キャンセル":"#9AA0C0","欠勤":"#9AA0C0"};
 function hd(){return '<div class="wk-hd"><div><b>お仕事</b><small>スキマバイトのことは、ぜんぶここでできるよ</small></div></div>'}
@@ -10519,8 +10543,7 @@ function gateInit(){
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked"){gOn(GQ==="1"?"start":GQ);return}
   if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
   /* 12/29 ホーム画面のアイコン（スタンドアロン）では出さない。アイコンの中のLINEログインはSafariにもどってしまい、アプリが覚えられず毎回出ていた（まなさん） */
-  var SA=GQ==="sa"||(navigator.standalone===true)||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
-  if(SA){lsS(EK,"1");return}
+  if(SA){if(lsG(AK)||lsG(PK)){lsS(EK,"1");return}gOn("start");return}  /* アイコン：まだLINEとつないでいないときだけ1回。つないだら（AK）もう出さない */
   if(friendOk()){setTimeout(function(){gCheck(true)},2500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
   gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
 }
