@@ -10652,6 +10652,9 @@ async function gCheck(quiet){
 }
 function relinkBar(){if(INLINE||SA||lsG(AK)||document.getElementById("relink"))return;
   token().then(function(t){if(t||lsG(AK))return;
+    /* 12/31 まなさん「友だちなんだから、ログインはなし」：ボタンを待たずに自動でLINEにつなぎなおす（スマホはLINEアプリで自動ログイン＝一瞬で戻る）。1日1回まで。だめだったときだけ帯 */
+    var RK=FJ?"wollyF.autorelink":"wolly.autorelink",lt=+lsG(RK)||0;
+    if(Date.now()-lt>864e5){lsS(RK,String(Date.now()));tap("共有が止まっていたので自動でつなぎなおした");link("");return}
     var d=el('<div id="relink"><span>💚 LINEとの共有が止まっているよ。<b>あと1回だけ</b>つなぐと、ずっと共有されるよ</span><button type="button" data-wklink="">LINEでつなぐ</button></div>');
     document.body.appendChild(d);tap("共有が止まっている帯を出した")}).catch(function(){})}
 function gateInit(){
