@@ -10375,13 +10375,13 @@ var SA=/[?&]gate=sa\b/.test(location.search)||(navigator.standalone===true)||(wi
 var AK=FJ?"wollyF.at":"wolly.at",PK=FJ?"wollyF.pair":"wolly.pair";
 function rid(){var c="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789",a=new Uint8Array(32),o="";crypto.getRandomValues(a);for(var i=0;i<32;i++)o+=c[a[i]%c.length];return o}
 function napi(action,payload,t){return fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({app:"navi",action:action,idToken:t||"",payload:payload||{}})}).then(function(x){return x.json()})}
-async function pairGet(){var pid=lsG(PK);if(!SA||!pid)return false;
+async function pairGet(){var pid=lsG(PK);if(INLINE||!pid)return false;
   try{var r=await napi("naviPairGet",{pid:pid});var t=r&&r.ok&&r.data&&r.data.token;
-    if(t){lsS(AK,t);lsS(PK,null);lsS(LK,"1");tap("アイコンにLINEのログインがとどいた");location.reload();return true}}catch(e){}
+    if(t){lsS(AK,t);lsS(PK,null);lsS(LK,"1");tap("LINEからこの端末のカギがとどいた");var _b=document.getElementById("relink");if(_b)_b.remove();location.reload();return true}}catch(e){}
   return false}
 document.addEventListener("visibilitychange",function(){if(!document.hidden)pairGet()});
 window.addEventListener("pageshow",function(){pairGet()});
-if(SA){var _pn=0,_pt=setInterval(function(){if(!lsG(PK)||++_pn>200){clearInterval(_pt);return}if(!document.hidden)pairGet()},3000)}  /* ログインの画面からもどったのに気づけないときも、3秒ごとに10分まで見る */
+if(!INLINE){var _pn=0,_pt=setInterval(function(){if(!lsG(PK)||++_pn>200){clearInterval(_pt);return}if(!document.hidden)pairGet()},3000)}  /* ログインの画面からもどったのに気づけないときも、3秒ごとに10分まで見る */
 function lsG(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsS(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
 function tap(t){try{wTap("Wollyアプリ："+t)}catch(e){}}
@@ -10391,6 +10391,17 @@ function bLiff(){if(window.liffReady)return window.liffReady;
   return window.liffReady}
 (function(){var q=new URLSearchParams(location.search);
   if(!INLINE&&!MOCK&&(lsG(LK)||(q.has("code")&&q.has("state"))||q.has("liff.state")))bLiff()})();
+/* 12/31 まなさん「友だちなんだから、ログインはなし」：アイコン・Safariの「LINEでつなぐ」は、LINEアプリのLIFF（もうログインずみ）を開くだけ。
+   LINEの中のこのページが ?pair= を受けて、LINEのIDトークンでサーバーにわたす → もどるとアイコン・Safariがカギ（dk:）を受けとる */
+(function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||!INLINE||MOCK||!/^[A-Za-z0-9]{24,64}$/.test(pid))return;
+  var tries=0;(async function go(){var t=null;try{t=await token()}catch(e){}
+    if(!t){if(++tries<20)setTimeout(go,500);return}
+    try{var r=await napi("naviPairPut",{pid:pid},t);if(!(r&&r.ok))return}catch(e){return}
+    tap("LINEの中でカギをわたした");
+    try{var u=new URL(location.href);u.searchParams.delete("pair");history.replaceState(null,"",u.toString())}catch(e){}
+    var d=document.createElement("div");d.id="pairDone";d.innerHTML='<div class="pd-c"><b>✅ LINEとつながったよ</b><p>ホーム画面の<b>Wollyアプリ</b>（またはSafari）に<br><b>もどってね</b>。<br>登録した内容が、そっちにも出るよ。</p><button type="button">とじる</button></div>';
+    d.querySelector("button").onclick=function(){d.remove()};
+    var add=function(){document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add)})()})();
 (function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||INLINE||MOCK)return;
   bLiff().then(async function(ok){if(!ok||!window.liff||!liff.isLoggedIn())return;var at=null;try{at=liff.getAccessToken()}catch(e){}if(!at)return;
     try{var r=await napi("naviPairPut",{pid:pid},"at:"+at);if(!(r&&r.ok))return}catch(e){return}
@@ -10401,6 +10412,7 @@ function bLiff(){if(window.liffReady)return window.liffReady;
     d.querySelector("button").onclick=function(){d.remove()};
     var add=function(){document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add)})})();
 function link(where){tap("LINEでつなぐを押した");
+  if(!INLINE&&!MOCK){var pid=rid();lsS(PK,pid);lsS(LK,"1");location.href="https://liff.line.me/"+LIFFID+"/app.html?pair="+pid;return}  /* 12/31 ログインの画面は出さない：LINEアプリを開くだけ */
   bLiff().then(function(ok){if(!ok||!window.liff){alert("LINEにつなげなかったよ。電波のよいところで、もう一度ためしてね");return}
     try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);if(SA){var pid=rid();lsS(PK,pid);u.searchParams.set("pair",pid)}lsS(LK,"1");liff.login({redirectUri:u.toString()})}catch(e){}})}
 function unlink(){tap("LINEとのつながりを切った");if(lsG(AK))napi("naviPairForget",{},lsG(AK)).catch(function(){});lsS(LK,null);lsS(AK,null);lsS(PK,null);lsS(FJ?"wollyF.everok":"wolly.everok",null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
@@ -10625,10 +10637,10 @@ function gHtml(st){
     +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEでブロックを解除する</a><button type="button" class="gt-sub" data-gre>解除したよ（もう一度確かめる）</button>';
   if(st==="notyet")return head+'<b class="gt-t">あと1つだけ！<br>公式LINEと友だちになってね</b><p class="gt-p">「'+OANAME+'」と友だちになると、<br>ぜんぶ見られるよ（無料）。</p>'
     +'<a class="gt-btn" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEで友だちになる</a><button type="button" class="gt-sub" data-gre>友だちになったよ（もう一度確かめる）</button>';
-  if(FJ&&st==="start")return head+'<b class="gt-t">2つだけで、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになって、<br>LINEでログインしてね（無料）。</p>'+perks
-    +'<a class="gt-btn gt-st" href="'+OA+'" target="_blank" rel="noopener" data-gadd><i>1</i>LINEで友だちになる</a><p class="gt-ar">▼</p><button type="button" class="gt-btn gt-st" data-wklink="gate"><i>2</i>LINEでログインして見る</button><p class="gt-p gt-sm">もう友だちの人は、2だけでOKだよ。</p><a class="gt-sub" href="video/app-start.mp4" target="_blank" rel="noopener">▶ はじめ方の動画を見る（30秒）</a>'+note;  /* 12/29 富士見は入りやすく（まなさん）：LINEログインでは富士見の友だち追加が出ないので、先に友だちになってもらう */
+  if(FJ&&st==="start")return head+'<b class="gt-t">2つだけで、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになって、<br>LINEをひらいてつないでね（無料）。</p>'+perks
+    +'<a class="gt-btn gt-st" href="'+OA+'" target="_blank" rel="noopener" data-gadd><i>1</i>LINEで友だちになる</a><p class="gt-ar">▼</p><button type="button" class="gt-btn gt-st" data-wklink="gate"><i>2</i>LINEをひらいてつなぐ</button><p class="gt-p gt-sm">もう友だちの人は、2だけでOKだよ。ログインはいらないよ。</p><a class="gt-sub" href="video/app-start.mp4" target="_blank" rel="noopener">▶ はじめ方の動画を見る（30秒）</a>'+note;  /* 12/29 富士見は入りやすく（まなさん）：LINEログインでは富士見の友だち追加が出ないので、先に友だちになってもらう */
   return head+'<b class="gt-t">公式LINEと友だちになると、<br>ぜんぶ見られるよ</b><p class="gt-p">「'+OANAME+'」と友だちになってね。<br>使うのは無料だよ。</p><p class="gt-p"><b>もう友だちの人は、下のボタンで<br>LINEにログインするだけだよ。</b></p>'+perks
-    +'<button type="button" class="gt-btn" data-wklink="gate">LINEでログインして見る</button><a class="gt-sub" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEのアプリで友だちになる ›</a><a class="gt-sub" href="video/app-start.mp4" target="_blank" rel="noopener">▶ はじめ方の動画を見る（30秒）</a>'+note;
+    +'<button type="button" class="gt-btn" data-wklink="gate">LINEをひらいてつなぐ</button><a class="gt-sub" href="'+OA+'" target="_blank" rel="noopener" data-gadd>LINEのアプリで友だちになる ›</a><a class="gt-sub" href="video/app-start.mp4" target="_blank" rel="noopener">▶ はじめ方の動画を見る（30秒）</a>'+note;
 }
 function gDraw(st){GST=st;var c=document.getElementById('adGateCard');if(c)c.innerHTML=gHtml(st)}
 function gOn(st){
@@ -10654,8 +10666,8 @@ function relinkBar(){if(INLINE||SA||lsG(AK)||document.getElementById("relink"))r
   token().then(function(t){if(t||lsG(AK))return;
     /* 12/31 まなさん「友だちなんだから、ログインはなし」：ボタンを待たずに自動でLINEにつなぎなおす（スマホはLINEアプリで自動ログイン＝一瞬で戻る）。1日1回まで。だめだったときだけ帯 */
     var RK=FJ?"wollyF.autorelink":"wolly.autorelink",lt=+lsG(RK)||0;
-    if(Date.now()-lt>864e5){lsS(RK,String(Date.now()));tap("共有が止まっていたので自動でつなぎなおした");link("");return}
-    var d=el('<div id="relink"><span>💚 LINEとの共有が止まっているよ。<b>あと1回だけ</b>つなぐと、ずっと共有されるよ</span><button type="button" data-wklink="">LINEでつなぐ</button></div>');
+    /* 自動でLINEへ飛ばすのはやめた（iPhoneはボタンを押したときしかLINEアプリが開かない） */
+    var d=el('<div id="relink"><span>💚 LINEの登録を、ここにも出そう！<b>ボタンを押すとLINEが一瞬ひらくよ</b>（ログインはいらないよ）</span><button type="button" data-wklink="">LINEとつなぐ</button></div>');
     document.body.appendChild(d);tap("共有が止まっている帯を出した")}).catch(function(){})}
 function gateInit(){
   if(GQ==="0"){gOff();return}
