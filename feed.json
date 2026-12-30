@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:20:00+09:00",
+ "updatedAt": "2026-12-30T19:15:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -65,19 +65,6 @@
    "area": "ふじみ野市",
    "src": "イオンタウンふじみ野",
    "url": "https://www.aeontown.co.jp/fujimino/event/detail/261218_1.html"
-  },
-  {
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3719444/image1.jpg",
-   "ai": false,
-   "added": "2026-12-20T08:20:00+09:00",
-   "id": "e-lalaport-saison-1226",
-   "kind": "point",
-   "title": "セゾン会員に買物券が当たるかも（12/26〜30）",
-   "desc": "期間中のレシートで応募できるよ。セゾンカード会員限定だよ。",
-   "date": "2026-12-26",
-   "area": "富士見市",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3719444.html"
   },
   {
    "id": "e-aeon-oshogatsu-chusen-0102",
@@ -286,18 +273,6 @@
    "added": "2026-12-12T08:20:00+09:00"
   },
   {
-   "id": "s-aeon-saimatsu-kanshaday",
-   "kind": "coupon",
-   "title": "イオンタウンふじみ野の歳末感謝デー（12/29・30）",
-   "desc": "イオンゴールドカード払いで5%OFF。12月は2日続けてだよ。",
-   "date": "2026-12-29",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261208-2.html",
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/261208_3.jpg",
-   "ai": false,
-   "added": "2026-12-13T10:55:00+09:00"
-  },
-  {
    "id": "s-lalaport-gatefesta-popup",
    "kind": "event",
    "title": "ららぽーと富士見にガトーフェスタハラダ（1/5〜）",
@@ -382,18 +357,6 @@
    "added": "2026-12-25T08:30:00+09:00"
   },
   {
-   "id": "s-araiseimen-toshikoshi-yasumi",
-   "kind": "info",
-   "title": "鶴瀬東の新井製麺所、今年の年越しそばはお休み",
-   "desc": "2026年は年越しそばの販売をお休みするんだって。予定してた人は気をつけてね。",
-   "date": "2026-12",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/26/araiseimenjyo-2/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4145.jpeg",
-   "ai": false,
-   "added": "2026-12-26T19:20:00+09:00"
-  },
-  {
    "id": "s-lalaport-orihica-sale-0106",
    "kind": "coupon",
    "title": "ららぽーと富士見のORIHICAで最大70%OFF（1/6〜19）",
@@ -428,6 +391,30 @@
    "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/6b0fe3ce.jpg",
    "ai": false,
    "added": "2026-12-30T08:20:00+09:00"
+  },
+  {
+   "id": "s-lalaport-hasamiyaki-0109",
+   "kind": "event",
+   "title": "ららぽーと富士見に波佐見焼が大集合（1/9〜21）",
+   "desc": "ふだん使いの器やおしゃれな食器がそろうよ。1F 3COINS+plus前だよ。",
+   "date": "2027-01-09",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733854.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733854/image1.jpg",
+   "ai": false,
+   "added": "2026-12-30T19:15:00+09:00"
+  },
+  {
+   "id": "s-lalaport-liege-sucre-0115",
+   "kind": "event",
+   "title": "ワッフルとカヌレのお店が期間限定出店（1/15〜24）",
+   "desc": "ベルギーワッフルやカヌレがならぶよ。おやつや手みやげにどうぞ。",
+   "date": "2027-01-15",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733869.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733869/image1.jpg",
+   "ai": false,
+   "added": "2026-12-30T19:15:00+09:00"
   }
  ],
  "news": [

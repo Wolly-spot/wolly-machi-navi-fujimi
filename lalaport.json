@@ -1,8 +1,59 @@
 {
- "updatedAt": "2026-12-30T08:16:14+09:00",
+ "updatedAt": "2026-12-30T19:13:48+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "event",
+   "id": 3733869,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733869.html",
+   "title": "【期間限定】ベルギーワッフル専門店「Liege」＆カヌレ専門店「SUCRE」が期間限定出店！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2027/1/15(金)～1/24(日)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3733869/image1.jpg",
+   "date": "",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3733854,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733854.html",
+   "title": "【期間限定】産地直送！魅力あふれる波佐見焼が大集合！",
+   "shop": "",
+   "cat": "お得情報",
+   "period": "2027/1/9(土)～1/21(木)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3733854/image1.jpg",
+   "date": "",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "event",
+   "id": 3733798,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733798.html",
+   "title": "【期間限定】STELLA BEAUTE（ステラボーテ）リフトブラシ体験会開催！",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2027/1/5(火)～1/11(月祝)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3733798/image1.jpg",
+   "date": "",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3733168,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3733168.html",
+   "title": "⭐︎スペシャルセール⭐︎",
+   "shop": "bijou SOPHIA",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3733168/image1.jpg",
+   "date": "2026-12-29",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 0
+  },
   {
    "kind": "shop",
    "id": 3732780,
@@ -76,6 +127,18 @@
    "rank": 0
   },
   {
+   "kind": "shop",
+   "id": 3730351,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3730351.html",
+   "title": "THE KISS★【期間限定】年末年始SALE開催中！",
+   "shop": "THE KISS",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3730351/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 0
+  },
+  {
    "kind": "event",
    "id": 3729570,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570.html",
@@ -98,18 +161,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3729285/image1.jpg",
    "date": "2026-12-25",
    "added": "2026-12-25T06:36:35+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3728973,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728973.html",
-   "title": "ハンズクラブアプリ会員様限定5％OFF",
-   "shop": "ハンズ",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728973/image1.jpg",
-   "date": "2026-12-25",
-   "added": "2026-12-25T23:26:46+09:00",
    "rank": 0
   },
   {
@@ -413,19 +464,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3720685/image1.jpg",
    "date": "2026-12-16",
    "added": "2026-12-17T06:37:02+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
-   "id": 3719444,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3719444.html",
-   "title": "三井ショッピングパークカード《セゾン》会員様限定！ 総額100万円のお買物・お食事券プレゼント！ ららぽ de ステップアップ",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "レシート対象期間：2026年12月26日（土）～12月30日（水）、引換期間： 2026年12月29日（火）・12月30日（水）",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3719444/image1.jpg",
-   "date": "",
-   "added": "2026-12-18T19:14:16+09:00",
    "rank": 0
   },
   {
@@ -997,6 +1035,30 @@
   },
   {
    "kind": "shop",
+   "id": 3734096,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734096.html",
+   "title": "セール人気アイテム♪",
+   "shop": "KATOJI",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734096/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
+   "id": 3733299,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3733299.html",
+   "title": "♡ PINK-latte 卒服コレクション入荷中 ♡",
+   "shop": "PINK-latte",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3733299/image1.jpg",
+   "date": "2026-12-28",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 1
+  },
+  {
+   "kind": "shop",
    "id": 3727038,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3727038.html",
    "title": "【KATOJI Winter Exclusive Fair 2027】",
@@ -1126,6 +1188,44 @@
    "date": "2026-07-16",
    "added": "2026-11-30T09:53:10+09:00",
    "rank": 1
+  },
+  {
+   "kind": "event",
+   "id": 3734559,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3734559.html",
+   "title": "【お知らせ】2027年1月1日(元日) 各エントランス開放時間について",
+   "shop": "",
+   "cat": "その他イベント",
+   "period": "2026/12/26(土)～2027/1/4(月)",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3734559/image1.jpg",
+   "date": "",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3734081,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734081.html",
+   "title": "♡Bridal Fair♡",
+   "shop": "bijou SOPHIA",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734081/image1.jpg",
+   "date": "2026-12-29",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "event",
+   "id": 3733895,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733895.html",
+   "title": "「ReFa EPI W COOL」を実際にお試しいただける体験販売会を開催！",
+   "shop": "",
+   "cat": "おすすめ",
+   "period": "2027/1/6(水)～3/31(水) ※2/1(月)､2(火)を除く",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3733895/image1.jpg",
+   "date": "",
+   "added": "2026-12-30T19:13:48+09:00",
+   "rank": 2
   },
   {
    "kind": "shop",
