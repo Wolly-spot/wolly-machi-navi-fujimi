@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:13:48+09:00",
+ "updatedAt": "2026-12-31T06:34:49+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -279,7 +279,7 @@
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726450.html",
    "title": "【期間限定】現代のライフスタイルに寄り添う自然の温もり「木の器」 ヨロズスクエア POP UP SHOP",
    "shop": "",
-   "cat": "お得情報",
+   "cat": "終了間近",
    "period": "2026/12/26(土)～2027/1/7(木) ※1/1（元日）はお休み",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3726450/image1.jpg",
    "date": "",
@@ -589,19 +589,6 @@
   },
   {
    "kind": "event",
-   "id": 3708220,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708220.html",
-   "title": "【クリスマス特別出店】横浜発の人気スイーツブランド「横浜バニラ」がららぽーと富士見クリスマスシーズンに初登場！！",
-   "shop": "",
-   "cat": "終了間近",
-   "period": "2026/12/11(金)～12/30(水)",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3708220/image1.jpg",
-   "date": "",
-   "added": "2026-12-10T19:15:22+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "event",
    "id": 3708219,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219.html",
    "title": "期間限定 ポップアップ ガトーフェスタ ハラダ",
@@ -623,30 +610,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopguide/2745192/image1.jpg",
    "date": "2026-12-26",
    "added": "2026-12-26T06:45:35+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3707838,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707838.html",
-   "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
-   "shop": "Zoff",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707838/image1.jpg",
-   "date": "2026-12-26",
-   "added": "2026-12-26T09:36:29+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3707787,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707787.html",
-   "title": "2本目から20%OFF！",
-   "shop": "Zoff",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707787/image1.jpg",
-   "date": "2026-12-26",
-   "added": "2026-12-26T10:34:30+09:00",
    "rank": 0
   },
   {
@@ -1290,18 +1253,6 @@
   },
   {
    "kind": "shop",
-   "id": 3729199,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3729199.html",
-   "title": "＼2日間連続！ペテモの歳末お客さま感謝デー／",
-   "shop": "PETEMO",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3729199/image1.jpg",
-   "date": "2026-12-24",
-   "added": "2026-12-24T19:19:55+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
    "id": 3728466,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728466.html",
    "title": "メガネ生活を快適に。Zoffの「くもり止め＆除菌グッズ」",
@@ -1658,18 +1609,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3705174/image1.jpg",
    "date": "2026-12-01",
    "added": "2026-12-02T16:20:55+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3704770,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3704770.html",
-   "title": "【ステンレス素材】おすすめのネックレス❤︎",
-   "shop": "LUPIS",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3704770/image1.jpg",
-   "date": "2026-11-30",
-   "added": "2026-12-02T20:51:45+09:00",
    "rank": 2
   },
   {
@@ -2531,6 +2470,18 @@
   {
    "kind": "pickup",
    "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/stylista324",
+   "title": "きれいめとカジュアルのバランスが決まる！アウター×トップス2コーデ",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/f7c24ba8-d92e-4cda-8b8b-d3f4ae951b6e.jpg?width=984&height=628",
+   "date": "2026-12-29",
+   "added": "2026-12-31T06:34:49+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/stylista323",
    "title": "アーガイルやドットで冬らしく♪初心者さんでも挑戦しやすい大人の柄コーデ4選",
    "shop": "",
@@ -2610,18 +2561,6 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/e7e7b941-524d-46e4-8f75-5d670fe3437a.jpg?width=984&height=628",
    "date": "2026-12-25",
    "added": "2026-12-23T06:35:48+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/2026122401",
-   "title": "気分で選ぶ、2つのオールインワン",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/714073f5-4ddf-4ecb-9e77-9d40f2053f7a.jpg?width=984&height=628",
-   "date": "2026-12-22",
-   "added": "2026-12-25T06:36:35+09:00",
    "rank": 2
   },
   {
