@@ -10394,9 +10394,9 @@ function bLiff(){if(window.liffReady)return window.liffReady;
 /* 12/31 まなさん「友だちなんだから、ログインはなし」：アイコン・Safariの「LINEでつなぐ」は、LINEアプリのLIFF（もうログインずみ）を開くだけ。
    LINEの中のこのページが ?pair= を受けて、LINEのIDトークンでサーバーにわたす → もどるとアイコン・Safariがカギ（dk:）を受けとる */
 (function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||!INLINE||MOCK||!/^[A-Za-z0-9]{24,64}$/.test(pid))return;
-  var tries=0;(async function go(){var t=null;try{t=await token()}catch(e){}
-    if(!t){if(++tries<20)setTimeout(go,500);return}
-    try{var r=await napi("naviPairPut",{pid:pid},t);if(!(r&&r.ok))return}catch(e){return}
+  var tries=0;tap("LINEの中でつなぐページをひらいた");(async function go(){var t=null;try{t=await token()}catch(e){}
+    if(!t){if(++tries<20)setTimeout(go,500);else tap("LINEの中でトークンがとれなかった");return}
+    try{var r=await napi("naviPairPut",{pid:pid},t);if(!(r&&r.ok)){tap("LINEの中でカギをわたせなかった");return}}catch(e){tap("LINEの中でカギをわたせなかった");return}
     tap("LINEの中でカギをわたした");
     try{var u=new URL(location.href);u.searchParams.delete("pair");history.replaceState(null,"",u.toString())}catch(e){}
     var d=document.createElement("div");d.id="pairDone";d.innerHTML='<div class="pd-c"><b>✅ LINEとつながったよ</b><p>ホーム画面の<b>Wollyアプリ</b>（またはSafari）に<br><b>もどってね</b>。<br>登録した内容が、そっちにも出るよ。</p><button type="button">とじる</button></div>';
@@ -10412,7 +10412,9 @@ function bLiff(){if(window.liffReady)return window.liffReady;
     d.querySelector("button").onclick=function(){d.remove()};
     var add=function(){document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add)})})();
 function link(where){tap("LINEでつなぐを押した");
-  if(!INLINE&&!MOCK){var pid=rid();lsS(PK,pid);lsS(LK,"1");location.href="https://liff.line.me/"+LIFFID+"/app.html?pair="+pid;return}  /* 12/31 ログインの画面は出さない：LINEアプリを開くだけ */
+  if(!INLINE&&!MOCK){var pid=rid();lsS(PK,pid);lsS(LK,"1");var w="https://liff.line.me/"+LIFFID+"/app.html?pair="+pid;
+    if(SA){location.href="line://app/"+LIFFID+"/app.html?pair="+pid;setTimeout(function(){if(!document.hidden){tap("LINEアプリがひらかなかった（liff.line.meへ）");location.href=w}},2500);return}  /* 12/31 アイコンの中では https のリンクだとLINEアプリが開かず中の画面になるので、line:// で開く */
+    location.href=w;return}  /* 12/31 ログインの画面は出さない：LINEアプリを開くだけ */
   bLiff().then(function(ok){if(!ok||!window.liff){alert("LINEにつなげなかったよ。電波のよいところで、もう一度ためしてね");return}
     try{var u=new URL(location.href);u.hash="";u.search="";if(where)u.searchParams.set("to",where);if(SA){var pid=rid();lsS(PK,pid);u.searchParams.set("pair",pid)}lsS(LK,"1");liff.login({redirectUri:u.toString()})}catch(e){}})}
 function unlink(){tap("LINEとのつながりを切った");if(lsG(AK))napi("naviPairForget",{},lsG(AK)).catch(function(){});lsS(LK,null);lsS(AK,null);lsS(PK,null);lsS(FJ?"wollyF.everok":"wolly.everok",null);try{if(window.liff&&liff.logout)liff.logout()}catch(e){}D=null;WU=null;mpLinkDraw();}
@@ -10662,7 +10664,7 @@ async function gCheck(quiet){
     if(!quiet)tap("友だちか確かめられなかった（見せる）");if(!quiet)gOff();   /* LINEの返事がないときは、とじこめない */
   }catch(e){if(!quiet)gOff()}
 }
-function relinkBar(){if(INLINE||SA||lsG(AK)||document.getElementById("relink"))return;
+function relinkBar(){if(INLINE||lsG(AK)||document.getElementById("relink"))return;
   token().then(function(t){if(t||lsG(AK))return;
     /* 12/31 まなさん「友だちなんだから、ログインはなし」：ボタンを待たずに自動でLINEにつなぎなおす（スマホはLINEアプリで自動ログイン＝一瞬で戻る）。1日1回まで。だめだったときだけ帯 */
     var RK=FJ?"wollyF.autorelink":"wolly.autorelink",lt=+lsG(RK)||0;
@@ -10674,7 +10676,7 @@ function gateInit(){
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked"){gOn(GQ==="1"?"start":GQ);return}
   if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
   /* 12/29 ホーム画面のアイコン（スタンドアロン）では出さない。アイコンの中のLINEログインはSafariにもどってしまい、アプリが覚えられず毎回出ていた（まなさん） */
-  if(SA){if(lsG(AK)||lsG(PK)){lsS(EK,"1");return}gOn("start");return}  /* アイコン：まだLINEとつないでいないときだけ1回。つないだら（AK）もう出さない */
+  if(SA){if(lsG(AK)){lsS(EK,"1");return}if(lsG(PK)||lsG(EK)){lsS(EK,"1");setTimeout(relinkBar,1500);return}gOn("start");return}  /* 12/31 つなぎかけ（PK）で止まっていても、まだカギがなければ帯を出す（まなさん「名前出ない」） */  /* アイコン：まだLINEとつないでいないときだけ1回。つないだら（AK）もう出さない */
   if(friendOk()){setTimeout(function(){gCheck(true)},2500);setTimeout(relinkBar,3500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
   gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
 }
