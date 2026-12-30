@@ -10399,14 +10399,19 @@ function bLiff(){if(window.liffReady)return window.liffReady;
 /* 12/31 まなさん「友だちなんだから、ログインはなし」：アイコン・Safariの「LINEでつなぐ」は、LINEアプリのLIFF（もうログインずみ）を開くだけ。
    LINEの中のこのページが ?pair= を受けて、LINEのIDトークンでサーバーにわたす → もどるとアイコン・Safariがカギ（dk:）を受けとる */
 (function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||!INLINE||MOCK||!/^[A-Za-z0-9]{24,64}$/.test(pid))return;
-  var tries=0;ptap("LINEの中でつなぐページをひらいた");(async function go(){var t=null;try{t=await token()}catch(e){}
-    if(!t){if(++tries<20)setTimeout(go,500);else ptap("LINEの中でトークンがとれなかった");return}
-    try{var r=await napi("naviPairPut",{pid:pid},t);if(!(r&&r.ok)){ptap("LINEの中でカギをわたせなかった");return}}catch(e){ptap("LINEの中でカギをわたせなかった");return}
+  var tries=0;ptap("LINEの中でつなぐページをひらいた");
+  var d=document.createElement("div");d.id="pairDone";var box=function(h){d.innerHTML='<div class="pd-c">'+h+'<button type="button">とじる</button></div>';d.querySelector("button").onclick=function(){d.remove()}};
+  box('<b>⏳ つないでいるよ…</b><p>このまま少しまってね。</p>');
+  var add=function(){if(!d.parentNode)document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add);
+  var fail=function(why){ptap(why);box('<b>うまくつながらなかったよ</b><p>Wollyアプリにもどって、<br>もう一度「LINEとつなぐ」を押してね。</p>')};
+  (async function go(){var t=null;try{t=await token()}catch(e){}
+    if(!t){try{if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){var a=liff.getAccessToken();if(a)t="at:"+a}}catch(e){}}  /* IDトークンがまだなら、LINEのアクセストークンで */
+    if(!t){if(++tries<40)setTimeout(go,500);else fail("LINEの中でトークンがとれなかった");return}
+    var r=null;try{r=await napi("naviPairPut",{pid:pid},t)}catch(e){}
+    if(!(r&&r.ok)){fail("LINEの中でカギをわたせなかった："+String(r&&r.error||"通信").slice(0,30));return}
     ptap("LINEの中でカギをわたした");
     try{var u=new URL(location.href);u.searchParams.delete("pair");history.replaceState(null,"",u.toString())}catch(e){}
-    var d=document.createElement("div");d.id="pairDone";d.innerHTML='<div class="pd-c"><b>✅ LINEとつながったよ</b><p>ホーム画面の<b>Wollyアプリ</b>（またはSafari）に<br><b>もどってね</b>。<br>登録した内容が、そっちにも出るよ。</p><button type="button">とじる</button></div>';
-    d.querySelector("button").onclick=function(){d.remove()};
-    var add=function(){document.body.appendChild(d)};if(document.body)add();else document.addEventListener("DOMContentLoaded",add)})()})();
+    box('<b>✅ LINEとつながったよ</b><p>ホーム画面の<b>Wollyアプリ</b>（またはSafari）に<br><b>もどってね</b>。<br>登録した内容が、そっちにも出るよ。<br>もう、つなぎなおさなくていいよ。</p>')})()})();
 (function(){var q=new URLSearchParams(location.search),pid=q.get("pair");if(!pid||INLINE||MOCK)return;
   bLiff().then(async function(ok){if(!ok||!window.liff||!liff.isLoggedIn()){ptap("pairつき：LINEにログインしていなかった");return}var at=null;try{at=liff.getAccessToken()}catch(e){}if(!at)return;
     try{var r=await napi("naviPairPut",{pid:pid},"at:"+at);if(!(r&&r.ok))return}catch(e){return}
