@@ -10310,6 +10310,9 @@ setInterval(function(){if(AB&&AB.classList.contains("on")&&AT&&((AT!==window&&(!
 html.ad-gate,html.ad-gate body{overscroll-behavior:none}
 html.ad-gate .rm-ov,html.ad-gate #scrim,html.ad-gate .scrim{display:none!important}
 html.ad-gate body>div:has(>lui-alert),html.ad-gate lui-alert{position:relative;z-index:9700}
+#relink{position:fixed;z-index:9400;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom,0px));max-width:440px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:16px;background:#fff;border:2px solid #06C755;box-shadow:0 8px 24px rgba(6,199,85,.22);font-size:12.5px;line-height:1.5;color:#33365A}
+#relink span{flex:1}#relink b{color:#06C755}
+#relink button{flex:none;border:0;border-radius:999px;background:#06C755;color:#fff;font-weight:800;font-size:13px;padding:9px 14px}
 #adGate{position:fixed;inset:0;z-index:9500;pointer-events:none}
 .gt-veil{position:absolute;left:0;right:0;bottom:0;height:72%;pointer-events:auto;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
   background:linear-gradient(180deg,rgba(248,246,255,0) 0%,rgba(248,246,255,.78) 22%,rgba(248,246,255,.94) 48%);
@@ -10410,10 +10413,15 @@ function expired(){try{var d=liff.getDecodedIDToken();return !d||!d.exp||d.exp*1
 function relogin(){try{var k="wolly.relog",l=+sessionStorage.getItem(k)||0;if(Date.now()-l<120000)return false;sessionStorage.setItem(k,String(Date.now()));
   var u=new URL(location.href);["code","state","liffClientId","liffRedirectUri","liffIsEscapedFromApp"].forEach(function(x){u.searchParams.delete(x)});u.hash=location.hash;
   tap("LINEのログインが切れたので、もう一度ログイン");try{liff.logout()}catch(e){}liff.login({redirectUri:u.toString()});return true}catch(e){return false}}
+/* 12/31 一度LINEとつないだら、Safariでも「この端末のカギ」（dk:、期限なし）をもらって覚える。ログインが切れても、ずっと共有（まなさん「友だちなら最初からしっかり共有」） */
+var _kq=false;
+async function keyGet(at){if(_kq||INLINE||MOCK||lsG(AK)||!at)return;_kq=true;
+  try{var pid=rid();var r=await napi("naviPairPut",{pid:pid},"at:"+at);if(!(r&&r.ok))return;
+    var g=await napi("naviPairGet",{pid:pid});var t=g&&g.ok&&g.data&&g.data.token;if(t){lsS(AK,t);lsS(LK,"1");tap("この端末のカギをもらった（Safari）");var b=document.getElementById("relink");if(b)b.remove()}}catch(e){}}
 async function token(){
-  if(SA&&!INLINE&&lsG(AK)){var lo=false;try{if(window.liffReady)await window.liffReady;lo=!!(window.liff&&liff.isLoggedIn&&liff.isLoggedIn())}catch(e){}if(!lo)return lsG(AK)}
-  try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){if(!INLINE&&expired()){var ak=null;try{ak=liff.getAccessToken()}catch(e){}if(ak)return "at:"+ak;  /* 12/28 1時間で切れるIDトークンのかわりに、30日つかえるLINEのアクセストークン（ログインしなおさない） */
-    if(relogin())await new Promise(function(){});return null}var t=liff.getIDToken()||null;if(t&&!INLINE&&!lsG(LK)){lsS(LK,"1");tap("LINEとつながった")}return t}}catch(e){}
+  if(!INLINE&&lsG(AK)){var lo=false;try{if(window.liffReady)await window.liffReady;lo=!!(window.liff&&liff.isLoggedIn&&liff.isLoggedIn())}catch(e){}if(!lo)return lsG(AK)}
+  try{if(window.liffReady)await window.liffReady;if(window.liff&&liff.isLoggedIn&&liff.isLoggedIn()){if(!INLINE&&expired()){var ak=null;try{ak=liff.getAccessToken()}catch(e){}if(ak){keyGet(ak);return "at:"+ak}  /* 12/28 1時間で切れるIDトークンのかわりに、30日つかえるLINEのアクセストークン（ログインしなおさない） */
+    if(relogin())await new Promise(function(){});return null}var t=liff.getIDToken()||null;if(t&&!INLINE){try{keyGet(liff.getAccessToken())}catch(e){}}if(t&&!INLINE&&!lsG(LK)){lsS(LK,"1");tap("LINEとつながった")}return t}}catch(e){}
   return null}
 /* 見本のデータ（手元の確かめ用 ?wkmock=1 のときだけ） */
 var MK={user:{registered:true,memberId:"M-0001",name:"テスト 花子"},
@@ -10642,13 +10650,17 @@ async function gCheck(quiet){
     if(!quiet)tap("友だちか確かめられなかった（見せる）");if(!quiet)gOff();   /* LINEの返事がないときは、とじこめない */
   }catch(e){if(!quiet)gOff()}
 }
+function relinkBar(){if(INLINE||SA||lsG(AK)||document.getElementById("relink"))return;
+  token().then(function(t){if(t||lsG(AK))return;
+    var d=el('<div id="relink"><span>💚 LINEとの共有が止まっているよ。<b>あと1回だけ</b>つなぐと、ずっと共有されるよ</span><button type="button" data-wklink="">LINEでつなぐ</button></div>');
+    document.body.appendChild(d);tap("共有が止まっている帯を出した")}).catch(function(){})}
 function gateInit(){
   if(GQ==="0"){gOff();return}
   if(GQ==="1"||GQ==="notyet"||GQ==="check"||GQ==="blocked"){gOn(GQ==="1"?"start":GQ);return}
   if(INLINE||MOCK||/localhost|127\.0\.0\.1/.test(location.host))return;
   /* 12/29 ホーム画面のアイコン（スタンドアロン）では出さない。アイコンの中のLINEログインはSafariにもどってしまい、アプリが覚えられず毎回出ていた（まなさん） */
   if(SA){if(lsG(AK)||lsG(PK)){lsS(EK,"1");return}gOn("start");return}  /* アイコン：まだLINEとつないでいないときだけ1回。つないだら（AK）もう出さない */
-  if(friendOk()){setTimeout(function(){gCheck(true)},2500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
+  if(friendOk()){setTimeout(function(){gCheck(true)},2500);setTimeout(relinkBar,3500);return}  /* 12/28 友だちでも開くたびにうしろで確かめる（ブロックしたら、その場で表面だけに） */
   gOn(lsG(LK)?"check":"start");if(lsG(LK))gCheck();
 }
 window.addEventListener('scroll',function(){if(GATE&&window.scrollY>GLIM)window.scrollTo(0,GLIM)},{passive:true});
