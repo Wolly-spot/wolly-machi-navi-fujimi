@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:20:00+09:00",
+ "updatedAt": "2027-01-01T08:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -224,6 +224,18 @@
   }
  ],
  "shops": [
+  {
+   "id": "s-2027-newopen-matome",
+   "kind": "open",
+   "title": "2027年にオープン予定のお店・施設まとめ",
+   "desc": "1/15トナリエにロレインブロウ、夏はニトリふじみ野店だよ",
+   "date": "2027-01",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2027/01/01/2027newopen/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4654.jpeg",
+   "ai": false,
+   "added": "2027-01-01T08:20:00+09:00"
+  },
   {
    "id": "s-nenmatsu-eigyou-2026",
    "kind": "info",
