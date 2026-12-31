@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:17:49+09:00",
+ "updatedAt": "2026-12-31T19:13:31+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -233,18 +233,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3729285/image1.jpg",
    "date": "2026-12-25",
    "added": "2026-12-25T06:36:35+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3728960,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3728960.html",
-   "title": "今年一年の感謝を込めて「年末祭」を開催中です",
-   "shop": "ハンズ",
-   "cat": "チラシ情報",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3728960/image1.jpg",
-   "date": "2026-12-24",
-   "added": "2026-12-24T19:19:55+09:00",
    "rank": 0
   },
   {
@@ -734,18 +722,6 @@
   },
   {
    "kind": "shop",
-   "id": 3708050,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3708050.html",
-   "title": "先行セール",
-   "shop": "BOSS",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopguide/2745192/image1.jpg",
-   "date": "2026-12-26",
-   "added": "2026-12-26T06:45:35+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3707842,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707842.html",
    "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
@@ -1226,18 +1202,6 @@
   },
   {
    "kind": "shop",
-   "id": 3709571,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3709571.html",
-   "title": "【モンチッチ×ピンクラテ】",
-   "shop": "PINK-latte",
-   "cat": "限定",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3709571/image1.jpg",
-   "date": "2026-12-04",
-   "added": "2026-12-07T20:46:51+09:00",
-   "rank": 1
-  },
-  {
-   "kind": "shop",
    "id": 3685872,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3685872.html",
    "title": "柔らかな抱っこ紐♪",
@@ -1661,18 +1625,6 @@
   },
   {
    "kind": "shop",
-   "id": 3711507,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3711507.html",
-   "title": "Disney Cupsule Collection販売決定！",
-   "shop": "TAKEO KIKUCHI",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3711507/image1.jpg",
-   "date": "2026-12-01",
-   "added": "2026-12-06T19:14:00+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
    "id": 3710717,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3710717.html",
    "title": "【Wallabee GTX 】メンズ・ウィメンズともに展開スタート！",
@@ -1753,18 +1705,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3706425/image1.jpg",
    "date": "2026-12-02",
    "added": "2026-12-02T16:20:55+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3705306,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3705306.html",
-   "title": "Disney Cupsule Collection販売決定！",
-   "shop": "TAKEO KIKUCHI",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3705306/image1.jpg",
-   "date": "2026-12-01",
-   "added": "2026-12-02T20:51:45+09:00",
    "rank": 2
   },
   {
