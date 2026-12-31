@@ -1,8 +1,68 @@
 {
- "updatedAt": "2026-12-31T08:12:35+09:00",
+ "updatedAt": "2026-12-31T18:17:49+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
+  {
+   "kind": "shop",
+   "id": 3734980,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734980.html",
+   "title": "タオル詰め放題チャレンジ！",
+   "shop": "ハンズ",
+   "cat": "ショップイベント",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734980/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3734973,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734973.html",
+   "title": "立体シールよりどり5点お楽しみセレクト",
+   "shop": "ハンズ",
+   "cat": "ショップイベント",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734973/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3734893,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734893.html",
+   "title": "2027年 HAPPY BAG（福袋）販売のお知らせ！",
+   "shop": "Classical Elf",
+   "cat": "福袋",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734893/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3734738,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734738.html",
+   "title": "【1月限定】新春SpecialValuableCardのお知らせ",
+   "shop": "トータルセラピー",
+   "cat": "限定",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734738/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3734679,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734679.html",
+   "title": "新年も！ハンズクラブアプリ会員様限定5％OFFキャンペーン",
+   "shop": "ハンズ",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734679/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
   {
    "kind": "event",
    "id": 3733869,
@@ -100,6 +160,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732129/image1.png",
    "date": "2026-12-26",
    "added": "2026-12-26T22:52:44+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3731801,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3731801.html",
+   "title": "『とっとこハム太郎』の限定アイテムが新登場！",
+   "shop": "サンキューマート",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3731801/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-31T18:17:49+09:00",
    "rank": 0
   },
   {
@@ -312,6 +384,30 @@
   },
   {
    "kind": "shop",
+   "id": 3725526,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725526.html",
+   "title": "【期間限定】人気のフェルナンダの香りアイテムがレジにて20%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725526/image1.jpg",
+   "date": "2026-12-26",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3725500,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725500.html",
+   "title": "ウィンターセール開催中！2点以上ご購入で更に10%OFF！",
+   "shop": "Afternoon Tea HOME & LIVING",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3725500/image1.jpg",
+   "date": "2026-12-28",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3725068,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3725068.html",
    "title": "【あと3日！】1F北海道うまいもの館にて「白い恋人」を販売！",
@@ -380,6 +476,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723983/image1.jpg",
    "date": "2026-12-28",
    "added": "2026-12-29T11:17:51+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3723491,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723491.html",
+   "title": "「サンエックスユニバース」の限定アイテムが新登場！",
+   "shop": "サンキューマート",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723491/image1.jpg",
+   "date": "2026-12-18",
+   "added": "2026-12-31T18:17:49+09:00",
    "rank": 0
   },
   {
@@ -541,6 +649,30 @@
   },
   {
    "kind": "shop",
+   "id": 3714807,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3714807.html",
+   "title": "くつろぎも収納も叶えてくれるソファ",
+   "shop": "LOWYA",
+   "cat": "コーディネート",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3714807/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3713278,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3713278.html",
+   "title": "『初売りSALE』を開催します！",
+   "shop": "Style",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3713278/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
    "id": 3712530,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3712530.html",
    "title": "年末年始の憩いに、人気のお茶のセットを。",
@@ -610,6 +742,30 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopguide/2745192/image1.jpg",
    "date": "2026-12-26",
    "added": "2026-12-26T06:45:35+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3707842,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707842.html",
+   "title": "SALE期間中、フレームやサングラスが20％～50％OFFに！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707842/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 0
+  },
+  {
+   "kind": "shop",
+   "id": 3707797,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707797.html",
+   "title": "2本目から20%OFF！",
+   "shop": "Zoff",
+   "cat": "キャンペーン・セール",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707797/image1.jpg",
+   "date": "2026-12-31",
+   "added": "2026-12-31T18:17:49+09:00",
    "rank": 0
   },
   {
@@ -685,18 +841,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3701658/image1.png",
    "date": "",
    "added": "2026-11-30T10:52:09+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3697650,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3697650.html",
-   "title": "12月月替わりセール",
-   "shop": "ニトリEXPRESS",
-   "cat": "キャンペーン・セール",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3697650/image1.jpg",
-   "date": "2026-11-27",
-   "added": "2026-11-30T09:53:10+09:00",
    "rank": 0
   },
   {
@@ -1153,6 +1297,18 @@
    "rank": 1
   },
   {
+   "kind": "shop",
+   "id": 3734787,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3734787.html",
+   "title": "クラシックなチェルシーブーツをスペシャルプライスで。",
+   "shop": "クラークス",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3734787/image1.jpg",
+   "date": "2026-12-30",
+   "added": "2026-12-31T18:17:49+09:00",
+   "rank": 2
+  },
+  {
    "kind": "event",
    "id": 3734559,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3734559.html",
@@ -1200,6 +1356,18 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3732830/image1.jpg",
    "date": "2026-12-28",
    "added": "2026-12-29T19:41:50+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "shop",
+   "id": 3730719,
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3730719.html",
+   "title": "SmaPla今週のおすすめ！",
+   "shop": "SmaPla",
+   "cat": "おすすめ",
+   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3730719/image1.jpg",
+   "date": "2026-12-28",
+   "added": "2026-12-31T18:17:49+09:00",
    "rank": 2
   },
   {
