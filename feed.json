@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:20:00+09:00",
+ "updatedAt": "2027-01-01T19:20:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -26,32 +26,6 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3663140/image1.jpg",
    "ai": false,
    "added": "2026-12-13T19:15:00+09:00"
-  },
-  {
-   "id": "e-aeon-mochitsuki-0101",
-   "kind": "kids",
-   "title": "お子さま餅つき大会（1/1）",
-   "desc": "元日にイオンタウンで子どもの餅つきだよ。親子でお正月を楽しんでね",
-   "date": "2027-01-01",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_2.html",
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img2.jpg",
-   "ai": false,
-   "added": "2026-12-19T08:14:07+09:00"
-  },
-  {
-   "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261217/img1.jpg",
-   "ai": false,
-   "added": "2026-12-20T08:20:00+09:00",
-   "id": "e-aeon-bingo-0101",
-   "kind": "mall",
-   "title": "お正月のおたのしみビンゴ大会（1/1）",
-   "desc": "元日にイオンタウンでビンゴ大会があるよ。くわしくはページを見てね。",
-   "date": "2027-01-01",
-   "area": "ふじみ野市",
-   "src": "イオンタウンふじみ野",
-   "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_1.html"
   },
   {
    "img": "https://www.aeontown.co.jp/_statics_cms/fujimino/event/detail/261218/img1.jpg",
@@ -221,6 +195,19 @@
    "img": "https://kitain.net/wp/wp-content/uploads/2021/06/03-jan.jpg",
    "ai": false,
    "added": "2026-12-31T19:20:00+09:00"
+  },
+  {
+   "id": "e-mizuko-misanga-0116",
+   "kind": "facility",
+   "title": "水子貝塚で組みひもミサンガ作り（1/16）",
+   "desc": "古代の組みひもでミサンガを作るよ。材料費100円、小学生以上だよ。",
+   "date": "2027-01-16",
+   "area": "富士見市",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/event/muse-land.html",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-mizuko-misanga-0116.jpg",
+   "ai": true,
+   "added": "2027-01-01T19:20:00+09:00"
   }
  ],
  "shops": [
@@ -235,18 +222,6 @@
    "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4654.jpeg",
    "ai": false,
    "added": "2027-01-01T08:20:00+09:00"
-  },
-  {
-   "id": "s-nenmatsu-eigyou-2026",
-   "kind": "info",
-   "title": "ららぽーと・イオンタウンなど年末年始の営業時間",
-   "desc": "大みそかは早じまいのお店が多いよ。トナリエは元日お休み。買い物前にチェックしてね。",
-   "date": "2026-12-31",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/27/shopping/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4541-e1798187977569.jpeg",
-   "ai": false,
-   "added": "2026-12-27T07:40:00+09:00"
   },
   {
    "id": "s-machouse-aeon-close",
@@ -415,6 +390,18 @@
    "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733869/image1.jpg",
    "ai": false,
    "added": "2026-12-30T19:15:00+09:00"
+  },
+  {
+   "id": "s-lalaport-pecora-kitchencar",
+   "kind": "event",
+   "title": "ららぽーと富士見にピザとパスタのキッチンカー",
+   "desc": "PECORAが1/2・3・9〜11などに来るよ。お買い物のお昼にどうぞ。",
+   "date": "2027-01-02",
+   "src": "ららぽーと富士見",
+   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386.html",
+   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
+   "ai": false,
+   "added": "2027-01-01T19:20:00+09:00"
   }
  ],
  "news": [
@@ -495,19 +482,6 @@
    "ai": true,
    "important": false,
    "added": "2026-12-16T19:20:00+09:00"
-  },
-  {
-   "id": "n-miyoshi-gomi-nenmatsu",
-   "kind": "mama",
-   "title": "三芳町 年末年始のごみの日",
-   "desc": "年末年始は収集日が変わるよ。出す前に確かめてね",
-   "date": "2026-12-18",
-   "src": "三芳町",
-   "url": "https://www.town.saitama-miyoshi.lg.jp/life/gomi/nenmatsu_nenshi_gomi.html",
-   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-miyoshi-gomi-nenmatsu.jpg",
-   "ai": true,
-   "important": false,
-   "added": "2026-12-19T08:14:07+09:00"
   },
   {
    "id": "n-fujimino-jinken-kouen-0206",
@@ -599,6 +573,19 @@
    "ai": true,
    "important": true,
    "added": "2026-12-30T08:20:00+09:00"
+  },
+  {
+   "id": "n-fujimi-moneyplan-0314",
+   "kind": "mama",
+   "title": "結婚・子育てのお金の講座（3/14）無料",
+   "desc": "教育資金や住まいのお金をFPに聞けるよ。〆3/10、先着20人だよ。",
+   "date": "2027-03-14",
+   "src": "富士見市",
+   "url": "https://www.city.fujimi.saitama.jp/event/naiyo/other/kekkonnseikatukouza.html",
+   "img": "",
+   "ai": false,
+   "important": false,
+   "added": "2027-01-01T19:20:00+09:00"
   }
  ]
 }
