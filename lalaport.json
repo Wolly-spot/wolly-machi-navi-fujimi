@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:29:53+09:00",
+ "updatedAt": "2027-01-02T06:35:13+09:00",
  "src": "ららぽーと富士見 公式サイト",
  "page": "https://mitsui-shopping-park.com/lalaport/fujimi/",
  "items": [
@@ -225,18 +225,6 @@
   },
   {
    "kind": "shop",
-   "id": 3731218,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3731218.html",
-   "title": "毎年大人気の AZUL BY MOUSSY の福袋が今年も登場！！",
-   "shop": "AZUL BY MOUSSY",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3731218/image1.jpg",
-   "date": "2026-12-25",
-   "added": "2026-12-25T23:26:46+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
    "id": 3731153,
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3731153.html",
    "title": "huf® LUCKY DRAW CAMPAIGN",
@@ -265,7 +253,7 @@
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570.html",
    "title": "※1/1先着人数到達のため終了※40分以内に席を譲ってくれた方に＞キャッシュレス決済限定 お買物・お食事券 500円分プレゼント！",
    "shop": "",
-   "cat": "お得情報",
+   "cat": "終了間近",
    "period": "2027/1/1(元日)～1/3(日)",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3729570/image1.jpg",
    "date": "",
@@ -477,18 +465,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723983/image1.jpg",
    "date": "2026-12-28",
    "added": "2026-12-29T11:17:51+09:00",
-   "rank": 0
-  },
-  {
-   "kind": "shop",
-   "id": 3723491,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3723491.html",
-   "title": "「サンエックスユニバース」の限定アイテムが新登場！",
-   "shop": "サンキューマート",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3723491/image1.jpg",
-   "date": "2026-12-18",
-   "added": "2026-12-31T18:17:49+09:00",
    "rank": 0
   },
   {
@@ -1208,7 +1184,7 @@
    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729545.html",
    "title": "新春「2日間合計 1,000本引き抽選会」開催！",
    "shop": "",
-   "cat": "その他イベント",
+   "cat": "終了間近",
    "period": "2027/1/2(土)～1/3(日)",
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/event/3729545/image1.jpg",
    "date": "",
@@ -1489,18 +1465,6 @@
    "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707979/image1.jpg",
    "date": "2026-12-26",
    "added": "2026-12-26T10:34:30+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "shop",
-   "id": 3707889,
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/shopnews/3707889.html",
-   "title": "両面累進設計の「遠近両用レンズ ハイクラスタイプレンズ」",
-   "shop": "Zoff",
-   "cat": "おすすめ",
-   "img": "https://mitsui-shopping-park.com/resize/450_600/lalaport/fujimi/shopnews/3707889/image1.jpg",
-   "date": "2026-12-12",
-   "added": "2026-12-12T21:47:32+09:00",
    "rank": 2
   },
   {
@@ -2014,6 +1978,18 @@
   {
    "kind": "pickup",
    "id": 0,
+   "url": "https://mitsui-shopping-park.com/ec/feature/2027010101",
+   "title": "【2027年】12星座別ラッキーカラーで運気UP！新年に迎える開運アイテム",
+   "shop": "",
+   "cat": "特集",
+   "img": "https://mitsui-shopping-park.com/ec/medias/ba620024-3f08-4a7a-ae1a-3655a20e8289.jpg?width=984&height=628",
+   "date": "2026-12-31",
+   "added": "2027-01-02T06:35:13+09:00",
+   "rank": 2
+  },
+  {
+   "kind": "pickup",
+   "id": 0,
    "url": "https://mitsui-shopping-park.com/ec/feature/11degrees_outfits",
    "title": "【気温11度の服装】最高・最低気温別！「失敗しない防寒」と「オシャレ」を叶えるコーデ",
    "shop": "",
@@ -2033,18 +2009,6 @@
    "img": "https://mitsui-shopping-park.com/ec/medias/f7c24ba8-d92e-4cda-8b8b-d3f4ae951b6e.jpg?width=984&height=628",
    "date": "2026-12-29",
    "added": "2026-12-31T06:34:49+09:00",
-   "rank": 2
-  },
-  {
-   "kind": "pickup",
-   "id": 0,
-   "url": "https://mitsui-shopping-park.com/ec/feature/stylista323",
-   "title": "アーガイルやドットで冬らしく♪初心者さんでも挑戦しやすい大人の柄コーデ4選",
-   "shop": "",
-   "cat": "特集",
-   "img": "https://mitsui-shopping-park.com/ec/medias/8b082337-1bc1-461f-887f-a89a1e93caf1.jpg?width=984&height=628",
-   "date": "2026-12-24",
-   "added": "2026-12-26T06:45:35+09:00",
    "rank": 2
   },
   {
