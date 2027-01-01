@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T19:20:00+09:00",
+ "updatedAt": "2027-01-02T12:00:00+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -284,18 +284,6 @@
    "added": "2026-12-19T08:14:07+09:00"
   },
   {
-   "id": "s-lalaport-kinoutsuwa-popup",
-   "kind": "event",
-   "title": "ららぽーと富士見に「木の器」のPOP UP（12/26〜）",
-   "desc": "曲げわっぱやお椀など木の器が並ぶよ。1/7まで（1/1はお休み）。",
-   "date": "2026-12-26",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726450.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3726450/image1.jpg",
-   "ai": false,
-   "added": "2026-12-23T19:15:00+09:00"
-  },
-  {
    "id": "s-lalaport-shochinosuke-close",
    "kind": "info",
    "title": "ららぽーと富士見の「承知の助」1/11閉店",
@@ -392,19 +380,44 @@
    "added": "2026-12-30T19:15:00+09:00"
   },
   {
-   "id": "s-lalaport-pecora-kitchencar",
-   "kind": "event",
-   "title": "ららぽーと富士見にピザとパスタのキッチンカー",
-   "desc": "PECORAが1/2・3・9〜11などに来るよ。お買い物のお昼にどうぞ。",
-   "date": "2027-01-02",
-   "src": "ららぽーと富士見",
-   "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386.html",
-   "img": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386/image1.jpg",
+   "id": "s-with-ah-fujimino-0119",
+   "kind": "open",
+   "title": "ふじみ野市大原に動物病院 1/19開院",
+   "desc": "開院前の1/16〜18は内覧会（予約なし・無料）だよ。",
+   "date": "2027-01-19",
+   "src": "ウィズ動物病院",
+   "url": "https://www.with-ah.jp/1546/",
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/s-with-ah-fujimino-0119.jpg",
+   "ai": true,
+   "added": "2027-01-02T12:00:00+09:00"
+  },
+  {
+   "id": "s-lorrainebrow-tonarie-0115",
+   "kind": "open",
+   "title": "トナリエふじみ野にまつ毛・眉毛のお店（1/15）",
+   "desc": "1階にロレインブロウが1/15オープン予定だよ。",
+   "date": "2027-01-15",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2027/01/01/2027newopen/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4654.jpeg",
    "ai": false,
-   "added": "2027-01-01T19:20:00+09:00"
+   "added": "2027-01-02T12:00:00+09:00"
   }
  ],
  "news": [
+  {
+   "id": "n-fujimi-citymarathon-kisei-0110",
+   "kind": "safety",
+   "title": "1/10 シティマラソンで交通規制",
+   "desc": "びん沼・南畑のあたりは8:30〜13時ごろ車が通りにくいよ。バス停にも注意してね。",
+   "date": "2027-01-10",
+   "src": "号外NET 富士見市・ふじみ野市",
+   "url": "https://fujimi-fujimino.goguynet.jp/2027/01/02/citymarathon/",
+   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4697.jpeg",
+   "ai": false,
+   "important": true,
+   "added": "2027-01-02T12:00:00+09:00"
+  },
   {
    "id": "n-nenmatsu-touban-shounika-2026",
    "kind": "kosodate",
@@ -482,19 +495,6 @@
    "ai": true,
    "important": false,
    "added": "2026-12-16T19:20:00+09:00"
-  },
-  {
-   "id": "n-fujimino-jinken-kouen-0206",
-   "kind": "mama",
-   "title": "木山裕策さんの講演会（2/6）無料",
-   "desc": "ステラ・ウェストで。申込み順で、未就学児の一時保育もあるよ。",
-   "date": "2027-02-06",
-   "src": "号外NET 富士見市・ふじみ野市",
-   "url": "https://fujimi-fujimino.goguynet.jp/2026/12/22/sterawestkouenkai/",
-   "img": "https://fujimi-fujimino.goguynet.jp/wp-content/uploads/sites/130/2026/12/IMG_4487.jpeg",
-   "ai": false,
-   "important": false,
-   "added": "2026-12-22T19:20:00+09:00"
   },
   {
    "id": "n-fujimi-gomi-nenmatsu",
@@ -582,7 +582,7 @@
    "date": "2027-03-14",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/event/naiyo/other/kekkonnseikatukouza.html",
-   "img": "",
+   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
    "ai": false,
    "important": false,
    "added": "2027-01-01T19:20:00+09:00"
