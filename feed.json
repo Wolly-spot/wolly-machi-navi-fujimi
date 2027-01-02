@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:00:00+09:00",
+ "updatedAt": "2027-01-02T19:12:38+09:00",
  "events": [
   {
    "id": "e-lalaport-illumination-2026",
@@ -208,6 +208,19 @@
    "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/e-mizuko-misanga-0116.jpg",
    "ai": true,
    "added": "2027-01-01T19:20:00+09:00"
+  },
+  {
+   "id": "e-aeon-ema-0111",
+   "kind": "mall",
+   "title": "イオンタウンで絵馬に願いごと（〜1/11）",
+   "desc": "親子で今年の願いを絵馬に書いてみてね。1/11までだよ。",
+   "date": "2027-01-11",
+   "area": "ふじみ野市",
+   "src": "イオンタウンふじみ野",
+   "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023461",
+   "img": "https://www.aeontown.co.jp/chuzai/uploads/images/resized/0x0/aeontown/000083/000083/8b3f016b.png",
+   "ai": false,
+   "added": "2027-01-02T19:12:38+09:00"
   }
  ],
  "shops": [
@@ -582,8 +595,8 @@
    "date": "2027-03-14",
    "src": "富士見市",
    "url": "https://www.city.fujimi.saitama.jp/event/naiyo/other/kekkonnseikatukouza.html",
-   "img": "https://www.city.fujimi.saitama.jp/images/ogp-logo.png",
-   "ai": false,
+   "img": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/img/feed/n-fujimi-moneyplan-0314.jpg",
+   "ai": true,
    "important": false,
    "added": "2027-01-01T19:20:00+09:00"
   }
